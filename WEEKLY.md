@@ -21,7 +21,7 @@ every 6 hours and download the new content by themselves. Nothing else in the re
    `Yangi to‘plam: <t> (+16 so‘z)` and push to `main`. Never force-push.
 
 If a step fails and cannot be fixed, push nothing: a half-finished pack must never reach the apps.
-Never edit or delete existing lessons, packs or audio, `src/app.html` or `android/`.
+Never edit or delete existing lessons, packs or audio, `src/app.html`, `android/` or `apk/`.
 
 ## Pack format
 

@@ -2,6 +2,7 @@
 
 «Ingliz tili — noldan» Android ilovasi uchun darslar va yangilanishlar.
 
+- **Ilovani yuklab olish:** [Ingliz-tili-noldan.apk](https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/raw/main/apk/Ingliz-tili-noldan.apk) (Android, 1.1).
 - Ilova **`www/`** papkasidan o‘zi yangilanadi: internet bo‘lsa har 6 soatda tekshiradi, faqat o‘zgargan
   fayllarni yuklab oladi va har birini tekshiradi.
 - Har hafta yangi **16 so‘zlik to‘plam** avtomatik qo‘shiladi (qanday qilinishi — [WEEKLY.md](WEEKLY.md)).

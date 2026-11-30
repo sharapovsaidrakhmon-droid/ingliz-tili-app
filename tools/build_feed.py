@@ -10,7 +10,7 @@ Steps: src/app.html + src/course.json -> www/index.html (offline app flavour), n
 import base64, glob, hashlib, json, os, re, shutil, subprocess, sys
 from common import BUILD, SRC, WWW, audio_keys, load_course, read_audio_js
 
-DEFAULT_APK = "apk 2 https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/releases/latest"
+DEFAULT_APK = "apk 2 https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/raw/main/apk/Ingliz-tili-noldan.apk"
 
 
 def page(course):

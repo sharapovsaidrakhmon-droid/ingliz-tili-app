@@ -1,5 +1,5 @@
 version 3
-apk 2 https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/releases/latest
+apk 2 https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/raw/main/apk/Ingliz-tili-noldan.apk
 f 88b1859fd41275827e1c180e67302fe231d138e4af4464574bbdf55cc3fa29b1 520418 audio/abc.js
 f 5e848ec23b4908d8e08f6beec5becef6b496b3b8cc5c704717f10613cf6cc34d 133814 audio/l1.js
 f 0ce60f5ebcd9a6938cb0c98dcb74ef5becb1366fb506523ad9287994cfda20bb 188120 audio/l10.js
