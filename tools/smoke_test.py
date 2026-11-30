@@ -1,5 +1,6 @@
 """Open www/index.html in headless Chrome like the Android app does and work through a pack:
 learn it, pass its test, and check it is marked as mastered with no page errors.
+Packs need a subscription in the app; the test switches it on with window.__ingliz_test_pro.
 
   python3 tools/smoke_test.py p11
 """
@@ -79,7 +80,7 @@ chrome = next((p for p in ["/usr/bin/google-chrome", shutil.which("chromium") or
 with sync_playwright() as p:
     br = p.chromium.launch(**({"executable_path": chrome} if chrome else {}))
     ctx = br.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
-    ctx.add_init_script("window.AndroidApp = {info: () => '{\"content\":0,\"code\":2}', checkUpdate: () => {}, reload: () => {}, copy: () => {}, load: () => '', store: () => {}};")
+    ctx.add_init_script("window.__ingliz_test_pro = true; window.AndroidApp = {info: () => '{\"content\":0,\"code\":2}', checkUpdate: () => {}, reload: () => {}, copy: () => {}, load: () => '', store: () => {}};")
     page = ctx.new_page()
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.goto("file://" + os.path.join(WWW, "index.html")); page.wait_for_timeout(800)

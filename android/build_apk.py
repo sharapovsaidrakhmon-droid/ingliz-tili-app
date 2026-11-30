@@ -1,17 +1,15 @@
-"""Build the offline Android APK from the web build in /home/claude/app/dist."""
+"""Build the offline Android APK. Its bundled lessons are an exact copy of www/ in the GitHub repo
+(built by tools/build_feed.py there), so a fresh install starts at the feed's current content version."""
 import glob, json, os, secrets, shutil, subprocess, sys
 
 ROOT = "/home/claude/android"
-DIST = "/home/claude/app/dist"
+FEED = "/home/claude/ingliz-tili-app/www"
 PROJ = f"{ROOT}/proj"
 BT = f"{ROOT}/sdk/build-tools/35.0.0"
 PLAT = f"{ROOT}/sdk/platforms/android-34/android.jar"
 B = f"{ROOT}/build"
 OUT = f"{ROOT}/IngilizTili.apk"
-VERSION_CODE, VERSION_NAME = "2", "1.1"
-# Course content version. Bump it (and publish feed/www) to update installed apps over the internet.
-CONTENT_VERSION = 2
-APK_PAGE = "https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/releases/latest"
+VERSION_CODE, VERSION_NAME = "3", "1.2"
 
 def run(*cmd, **kw):
     r = subprocess.run(cmd, capture_output=True, text=True, **kw)
@@ -19,41 +17,12 @@ def run(*cmd, **kw):
         print("FAILED:", " ".join(cmd)[:200]); print(r.stdout[-3000:]); print(r.stderr[-3000:]); sys.exit(1)
     return r.stdout
 
-# 1) web assets for offline use
+# 1) the lessons: the update feed, unchanged (manifest.txt included)
 www = f"{PROJ}/assets/www"
-shutil.rmtree(f"{www}/audio", ignore_errors=True); os.makedirs(f"{www}/audio")
-html = open(f"{DIST}/index.html", encoding="utf-8").read()
-links = ['<link rel="preconnect" href="https://fonts.googleapis.com">\n',
-         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n']
-for l in links:
-    assert html.count(l) == 1, l
-    html = html.replace(l, "")
-start = html.index('<link href="https://fonts.googleapis.com/css2')
-end = html.index(">", start) + 1
-html = html[:start] + ('<style>@font-face{font-family:"Lexend";src:url(fonts/lexend.woff2) format("woff2");font-weight:100 900;font-display:swap}'
-                       '@font-face{font-family:"Caveat";src:url(fonts/caveat.woff2) format("woff2");font-weight:400 700;font-display:swap}</style>') + html[end:]
-assert html.count("const IS_APP = /*APP*/false;") == 1
-html = html.replace("const IS_APP = /*APP*/false;", "const IS_APP = true;")
-assert "fonts.googleapis" not in html
-open(f"{www}/index.html", "w", encoding="utf-8").write(html)
-n = 0
-for p in sorted(glob.glob(f"{DIST}/audio/*.json")):
-    j = open(p).read(); json.loads(j)
-    open(f"{www}/audio/{os.path.basename(p)[:-5]}.js", "w").write("__A(" + j + ");\n"); n += 1
-print("assets: index.html +", n, "audio bundles")
-
-# manifest.txt: what the updater compares against the feed (sha-256 + size of every file)
-import hashlib
-lines = [f"version {CONTENT_VERSION}", f"apk {VERSION_CODE} {APK_PAGE}"]
-for p in sorted(glob.glob(f"{www}/**/*", recursive=True)):
-    rel = os.path.relpath(p, www)
-    if os.path.isfile(p) and rel != "manifest.txt":
-        data = open(p, "rb").read()
-        lines.append(f"f {hashlib.sha256(data).hexdigest()} {len(data)} {rel}")
-open(f"{www}/manifest.txt", "w").write("\n".join(lines) + "\n")
-print("manifest:", len(lines) - 2, "files, content version", CONTENT_VERSION)
-# the same folder, ready to publish as the update feed
-shutil.rmtree(f"{ROOT}/feed/www", ignore_errors=True); shutil.copytree(www, f"{ROOT}/feed/www")
+shutil.rmtree(www, ignore_errors=True); shutil.copytree(FEED, www)
+mf = open(f"{www}/manifest.txt").read().splitlines()
+assert mf[0].startswith("version ") and "IS_APP = true;" in open(f"{www}/index.html", encoding="utf-8").read()
+print("assets: copied from the feed,", mf[0], "-", len([l for l in mf if l.startswith("f ")]), "files")
 
 # 2) compile resources, link manifest + assets
 shutil.rmtree(B, ignore_errors=True)

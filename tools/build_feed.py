@@ -72,6 +72,12 @@ def main():
 
     mpath = os.path.join(WWW, "manifest.txt")
     old = open(mpath).read().splitlines() if os.path.exists(mpath) else []
+    # compare with the last committed manifest, so an earlier rebuild without --bump cannot hide a change
+    try:
+        old = subprocess.run(["git", "-C", os.path.dirname(WWW), "show", "HEAD:www/manifest.txt"],
+                             capture_output=True, text=True, check=True).stdout.splitlines() or old
+    except Exception:
+        pass
     version = next((int(l.split()[1]) for l in old if l.startswith("version ")), 1)
     apk = next((l for l in old if l.startswith("apk ")), DEFAULT_APK)
     files = []

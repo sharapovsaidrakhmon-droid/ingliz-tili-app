@@ -5,8 +5,10 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -21,6 +23,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.util.UUID;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /** A full-screen WebView that runs the course offline and updates its content from the internet when it can. */
@@ -33,6 +36,30 @@ public class MainActivity extends Activity {
     private WebView web;
     private Updater updater;
     private final AtomicBoolean busy = new AtomicBoolean(false);
+    private String deviceId;
+
+    /**
+     * The phone's subscription ID: 8 Crockford base32 characters (XXXX-XXXX) from a hash of ANDROID_ID, which stays the
+     * same for this app on this phone, also after a reinstall. Subscription codes are signed for this ID.
+     */
+    synchronized String deviceId() {
+        if (deviceId != null) return deviceId;
+        String raw = null;
+        try {
+            raw = Settings.Secure.getString(getContentResolver(), Settings.Secure.ANDROID_ID);
+        } catch (Exception ignored) {
+        }
+        if (raw == null || raw.isEmpty() || "9774d56d682e549c".equals(raw)) {
+            SharedPreferences p = getSharedPreferences("lic", MODE_PRIVATE);
+            raw = p.getString("rnd", null);
+            if (raw == null) {
+                raw = UUID.randomUUID().toString();
+                p.edit().putString("rnd", raw).apply();
+            }
+        }
+        deviceId = Ids.fromRaw(raw);
+        return deviceId;
+    }
 
     @Override
     protected void onCreate(Bundle state) {
@@ -190,6 +217,26 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void store(String json) {
             if (json != null && json.length() < 2000000) getSharedPreferences("progress", MODE_PRIVATE).edit().putString("s", json).apply();
+        }
+
+        @JavascriptInterface
+        public String deviceId() {
+            return MainActivity.this.deviceId();
+        }
+
+        /** Text on the clipboard, so a subscription code can be pasted with one tap. */
+        @JavascriptInterface
+        public String paste() {
+            try {
+                ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+                if (cm == null || !cm.hasPrimaryClip()) return "";
+                ClipData c = cm.getPrimaryClip();
+                if (c == null || c.getItemCount() == 0) return "";
+                CharSequence t = c.getItemAt(0).coerceToText(MainActivity.this);
+                return t == null ? "" : t.toString();
+            } catch (Exception e) {
+                return "";
+            }
         }
 
         @JavascriptInterface

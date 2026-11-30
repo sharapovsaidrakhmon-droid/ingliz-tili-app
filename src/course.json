@@ -2050,5 +2050,13 @@
     "Is the watermelon sweet?|Yes, it's very sweet.|Tarvuz shirinmi?|Ha, juda shirin.|It's a big melon.;No, I'm not."
    ]
   }
- ]
+ ],
+ "shop": {
+  "free": 10,
+  "tg": "",
+  "price": {
+   "m": 25000,
+   "y": 200000
+  }
+ }
 }
