@@ -517,7 +517,7 @@ function subHtml() {
   <div class="substat${st.on ? '' : ' off'}">${esc(st.t)}</div>
   <ul class="perks"><li>Yana ${LS.length - SHOP.free} ta dars (A1–A2): dialoglar, testlar, erkin muloqot</li><li>${PK.length} ta so‘z to‘plami — ${words} ta qo‘shimcha so‘z</li><li>Har hafta 16 ta yangi so‘z — o‘zi yuklanadi</li></ul>
   <div class="prices"><div><b>${som(SHOP.price.m)}</b><span>1 oy</span></div><div class="best"><b>${som(SHOP.price.y)}</b><span>1 yil · 8 oy narxida</span></div></div>
-  <ol class="how"><li>ID raqamingizni nusxalang.</li><li>${SHOP.tg ? 'Telegram’da sotuvchiga yuboring' : 'Ilovani sizga bergan odamga yuboring'} va Click yoki Payme orqali to‘lang.</li><li>Kelgan kodni pastga joylab, «Faollashtirish»ni bosing.</li></ol>
+  <ol class="how"><li>ID raqamingizni nusxalang.</li><li>${SHOP.tg ? esc(SHOP.tgHow || 'Telegram’da sotuvchiga yuboring') : 'Ilovani sizga bergan odamga yuboring'} va Click yoki Payme orqali to‘lang.</li><li>Kelgan kodni pastga joylab, «Faollashtirish»ni bosing.</li></ol>
   <div class="idbox"><div><span>Sizning ID</span><b>${deviceId()}</b></div><button class="chip" data-act="copyid">Nusxa olish</button></div>
   ${SHOP.tg ? '<button class="btn" data-act="tgsub">Telegram orqali obuna olish</button>' : ''}
   <textarea class="code lic" id="licin" placeholder="IT1.…" aria-label="Obuna kodi" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
@@ -1179,7 +1179,8 @@ const ACT = {
   copyid: () => copyText(deviceId()).then(ok => toast(ok ? `ID nusxalandi: ${deviceId()}` : `ID: ${deviceId()}`)),
   tgsub: () => {
     const msg = `Salom! «Ingliz tili — noldan» ilovasiga obuna olmoqchiman. ID: ${deviceId()}`;
-    copyText(msg).then(() => { toast('Xabar nusxalandi — Telegram’da joylab yuboring.'); setTimeout(() => { location.href = 'https://t.me/' + encodeURIComponent(String(SHOP.tg).replace(/^@/, '')); }, 600); });
+    const url = /^https:\/\/t\.me\//.test(SHOP.tg) ? SHOP.tg : 'https://t.me/' + encodeURIComponent(String(SHOP.tg).replace(/^@/, ''));
+    copyText(msg).then(() => { toast('ID’li xabar nusxalandi — Telegram’da joylab yuboring.'); setTimeout(() => { location.href = url; }, 900); });
   },
   pastelic: () => { let t = ''; try { t = String(NATIVE.paste() || ''); } catch (e) {} const el = $('#licin'); if (el) el.value = t; if (t) ACT.activate(); else toast('Buferda matn yo‘q. Kodni nusxalab, qayta urinib ko‘ring.'); },
   activate: () => {
