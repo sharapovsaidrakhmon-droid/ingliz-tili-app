@@ -1,0 +1,122 @@
+[
+ {
+  "t": "Meva va sabzavotlar",
+  "e": "Fruit and vegetables",
+  "after": "l16",
+  "idea": "pear, grapes, watermelon, melon, cucumber, garlic, peach, apricot, cherry, lemon, cabbage, pepper, pumpkin, plum, fresh, ripe, sour, kilo, banana, strawberry, beans"
+ },
+ {
+  "t": "Bank va pul",
+  "e": "Bank and money",
+  "after": "l21",
+  "idea": "transfer, loan, save, spend, borrow, owe, interest, ATM, budget, balance, coin, deposit, withdraw, credit, debt, fee, wallet, cashier, exchange rate, savings"
+ },
+ {
+  "t": "Elektr va santexnika",
+  "e": "Electricity and plumbing",
+  "after": "l22",
+  "idea": "wire, socket, switch, light bulb, cable, fuse, tap, sink, toilet, shower, leak, boiler, heater, plug, pump, valve, electrician, plumber, drain, meter"
+ },
+ {
+  "t": "Sport va o‘yinlar",
+  "e": "Sports and games",
+  "after": "l22",
+  "idea": "ball, team, player, win, score, goal, match, coach, chess, game, stadium, champion, referee, race, jump, throw, kick, catch, prize, boxing"
+ },
+ {
+  "t": "Biznes va savdo",
+  "e": "Business and trade",
+  "after": "l35",
+  "idea": "supplier, profit, invoice, stock, partner, deal, cost, loss, income, goods, wholesale, retail, brand, sample, export, import, tax, owner, competitor"
+ },
+ {
+  "t": "Avtomobil",
+  "e": "The car",
+  "after": "l22",
+  "idea": "engine, tyre, brake, steering wheel, fuel, garage, mechanic, seat belt, speed, gear, horn, licence, headlight, boot, crash, spare part, accelerate, overtake"
+ },
+ {
+  "t": "Ijtimoiy tarmoqlar va video",
+  "e": "Social media and video",
+  "after": "l23",
+  "idea": "post, channel, subscribe, follower, comment, like, camera, record, edit, views, viewer, content, thumbnail, title, subscriber, notification, trend, link, profile, audience"
+ },
+ {
+  "t": "Uy ishlari",
+  "e": "Housework",
+  "after": "l27",
+  "idea": "sweep, iron, dust, mop, tidy, laundry, dishes, rubbish, vacuum, fold, hang, broom, bucket, sponge, soap, wipe, scrub, chores, towel, dirty"
+ },
+ {
+  "t": "Sog‘liq va dorixona",
+  "e": "Health and the pharmacy",
+  "after": "l33",
+  "idea": "tablet, pill, pain, prescription, dose, healthy, rest, plaster, cream, bandage, injection, allergy, temperature, thermometer, syrup, vitamin, sore throat, pharmacist, recover, nurse"
+ },
+ {
+  "t": "Maktab va o‘qish",
+  "e": "School and studying",
+  "after": "l19",
+  "idea": "lesson, homework, exam, notebook, pen, pencil, page, study, test, mark, class, board, ruler, rubber, dictionary, subject, pupil, grade, timetable, answer"
+ },
+ {
+  "t": "Shahar joylari",
+  "e": "Places in town",
+  "after": "l24",
+  "idea": "post office, library, cinema, bakery, square, bridge, factory, police station, museum, petrol station, playground, mall, theatre, fountain, crossroads, embassy, gym, stadium, zoo"
+ },
+ {
+  "t": "O‘lchov va shakllar",
+  "e": "Measures and shapes",
+  "after": "l17",
+  "idea": "metre, centimetre, kilogram, litre, length, width, height, weight, square, circle, triangle, line, half, double, gram, ton, round, flat, thick, thin"
+ },
+ {
+  "t": "Vaqt iboralari",
+  "e": "Time words",
+  "after": "l29",
+  "idea": "already, still, yet, sometimes, during, since, until, recently, nowadays, once, twice, daily, weekly, monthly, forever, meanwhile, finally, suddenly, lately, ever"
+ },
+ {
+  "t": "Ish qidirish",
+  "e": "Looking for a job",
+  "after": "l35",
+  "idea": "CV, experience, skill, employee, hire, apply, shift, full-time, part-time, career, team, vacancy, employer, promotion, resign, qualification, training, overtime"
+ },
+ {
+  "t": "Mehmondorchilik",
+  "e": "Guests and hospitality",
+  "after": "l30",
+  "idea": "guest, host, invite, welcome, gift, celebrate, birthday, wedding, party, neighbour, enjoy, dessert, toast, congratulations, holiday, feast, sweets, invitation, pour"
+ },
+ {
+  "t": "Bog‘ va dehqonchilik",
+  "e": "Garden and farming",
+  "after": "l27",
+  "idea": "farm, field, seed, plant, grow, soil, harvest, tractor, farmer, goat, grass, fence, crop, wheat, cotton, orchard, greenhouse, dig, spade"
+ },
+ {
+  "t": "Favqulodda holatlar",
+  "e": "Emergencies",
+  "after": "l33",
+  "idea": "emergency, ambulance, fire, police, accident, injured, danger, careful, safe, stuck, lost, hurry, exit, alarm, rescue, bleeding, faint, earthquake, flood, fire engine"
+ },
+ {
+  "t": "Xarakter va odatlar",
+  "e": "Character and habits",
+  "after": "l38",
+  "idea": "kind, honest, lazy, hard-working, friendly, polite, rude, brave, shy, calm, funny, serious, patient, clever, habit, generous, selfish, proud, jealous, reliable"
+ },
+ {
+  "t": "Kompyuter bilan ishlash",
+  "e": "Working on a computer",
+  "after": "l23",
+  "idea": "keyboard, mouse, folder, save, delete, print, type, copy, paste, login, update, laptop, attach, backup, settings, restart, install"
+ },
+ {
+  "t": "Sayohatga tayyorgarlik",
+  "e": "Getting ready to travel",
+  "after": "l36",
+  "idea": "suitcase, visa, pack, guide, journey, abroad, border, customs, booking, arrive, depart, souvenir, backpack, tourist, sightseeing, delay, insurance, currency, guidebook"
+ }
+]
