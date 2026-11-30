@@ -1,0 +1,184 @@
+"""Local end-to-end test: wrangler dev (local D1) + a fake Telegram API that records every call."""
+import base64, datetime, http.server, json, os, re, signal, subprocess, sys, threading, time, urllib.parse, urllib.request
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+
+BOT = os.path.dirname(os.path.abspath(__file__))
+B32, NEVER = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', 0xFFFF
+def day_number(d): return (d - datetime.date(2026, 1, 1)).days
+def bytes_to_id(b):
+    n = int.from_bytes(b, 'big'); s = ''.join(B32[(n >> (5 * (7 - i))) & 31] for i in range(8))
+    return s[:4] + '-' + s[4:]
+os.environ['NO_PROXY'] = os.environ['no_proxy'] = '127.0.0.1,localhost'
+ENV = {k: v for k, v in os.environ.items() if k.lower() not in ('http_proxy', 'https_proxy', 'all_proxy')}
+W = 'http://127.0.0.1:8787'
+PORT = [8787]
+TODAY = day_number((datetime.datetime.now(datetime.UTC) + datetime.timedelta(hours=5)).date())
+CALLS = []
+FAILS = []
+
+
+def check(name, cond, info=''):
+    print(('PASS ' if cond else 'FAIL ') + name + ('' if cond else f'  [{str(info)[:300]}]'))
+    if not cond: FAILS.append(name)
+
+
+class FakeTelegram(http.server.BaseHTTPRequestHandler):
+    protocol_version = 'HTTP/1.1'
+    mid = 1000
+    def log_message(self, *a): pass
+    def do_POST(self):
+        n = int(self.headers.get('content-length') or 0)
+        body = json.loads(self.rfile.read(n) or b'{}')
+        m = re.match(r'^/bot([^/]+)/(\w+)$', self.path)
+        token, method = m.group(1), m.group(2)
+        CALLS.append({'token': token, 'method': method, 'p': body})
+        FakeTelegram.mid += 1
+        res = {'getMe': {'id': 1, 'is_bot': True, 'username': 'test_obuna_bot'}}.get(method, {'message_id': FakeTelegram.mid} if method.startswith('send') else True)
+        out = json.dumps({'ok': token.startswith('123456:'), 'result': res}).encode()
+        self.send_response(200); self.send_header('content-type', 'application/json'); self.send_header('content-length', str(len(out))); self.end_headers(); self.wfile.write(out)
+
+
+def req(path, data=None, headers=None, form=False):
+    h = dict(headers or {})
+    if data is not None and not form: data = json.dumps(data).encode(); h['content-type'] = 'application/json'
+    if form: data = urllib.parse.urlencode(data).encode(); h['content-type'] = 'application/x-www-form-urlencoded'
+    for attempt in range(4):   # the local dev proxy sometimes answers 503 while it settles; Telegram retries such deliveries too
+        r = urllib.request.Request(W + path, data=data, headers=h, method='POST' if data is not None else 'GET')
+        try:
+            with urllib.request.urlopen(r, timeout=20) as resp: return resp.status, resp.read().decode()
+        except urllib.error.HTTPError as e:
+            if e.code == 503 and attempt < 3: time.sleep(1); continue
+            return e.code, e.read().decode()
+
+
+def d1(sql):
+    out = subprocess.run(['npx', 'wrangler', 'd1', 'execute', 'ingliz-obuna', '--local', '--json', '--command', sql], cwd=BOT, capture_output=True, text=True, env=ENV)
+    time.sleep(1.0)  # let the CLI release the local SQLite file before the dev server writes to it
+    try: return json.loads(out.stdout[out.stdout.index('['):])[0]['results']
+    except Exception: print(out.stdout[-500:], out.stderr[-500:]); raise
+
+
+def since(i): return CALLS[i:]
+def sent_to(calls, uid, method='sendMessage'): return [c['p'] for c in calls if c['method'] == method and c['p'].get('chat_id') == uid]
+
+
+def decode(code, pub):
+    u = base64.urlsafe_b64decode(code[4:] + '=' * (-len(code[4:]) % 4)); p, sig = u[:9], u[9:]
+    Ed25519PublicKey.from_public_bytes(base64.urlsafe_b64decode(pub + '=' * (-len(pub) % 4))).verify(sig, b'INGLIZ-OBUNA-1' + p)
+    return {'exp': p[1] * 256 + p[2], 'plan': p[3], 'did': bytes_to_id(p[4:9])}
+
+
+srv = http.server.ThreadingHTTPServer(('127.0.0.1', 9999), FakeTelegram)
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+subprocess.run(['rm', '-rf', f'{BOT}/.wrangler/state'])
+subprocess.run(['npx', 'wrangler', 'd1', 'execute', 'ingliz-obuna', '--local', '--file', 'schema.sql'], cwd=BOT, capture_output=True, env=ENV)
+d1("INSERT INTO cfg(k, v) VALUES('setup_key', 'TESTKEY123')")
+def start_dev(log):
+    global W
+    port = PORT[0]; PORT[0] += 1; W = f'http://127.0.0.1:{port}'
+    p = subprocess.Popen(['npx', 'wrangler', 'dev', '--local', '--port', str(port), '--var', 'TG_API:http://127.0.0.1:9999', '--var', 'TEST_HOOKS:1'], cwd=BOT, stdout=open(log, 'w'), stderr=subprocess.STDOUT, env=ENV, start_new_session=True)
+    ok = 0
+    for _ in range(90):
+        try:
+            if req('/')[0] == 200:
+                ok += 1
+                if ok >= 2: break
+        except Exception: pass
+        time.sleep(1)
+    time.sleep(2)   # let the runtime settle: early requests can hit a restart
+    return p
+def stop_dev(p):
+    try: os.killpg(p.pid, signal.SIGTERM)
+    except ProcessLookupError: pass
+    p.wait(); subprocess.run(['pkill', '-f', 'workerd']); time.sleep(1.5)
+dev = start_dev('/tmp/wrangler.log')
+try:
+    s, b = req('/init?k=TESTKEY123'); pub = json.loads(b)['pub']
+    check('init makes the bot key', s == 200 and len(pub) == 43, b)
+    check('setup needs the key', req('/setup?k=wrong')[0] == 404 and req('/setup')[0] == 404)
+    s, b = req('/setup?k=TESTKEY123'); check('setup form', s == 200 and 'name="token"' in b, s)
+    s, b = req('/setup', {'k': 'TESTKEY123', 'token': '999:bad', 'card': 'x'}, form=True)
+    check('malformed token refused', 'noto‘g‘ri' in b)
+    i = len(CALLS)
+    s, b = req('/setup', {'k': 'TESTKEY123', 'token': '123456:ABCDEFGHIJKLMNOPQRSTUVWXYZabcdef123', 'card': '8600 1111 2222 3333 — Said Sh.', 'price_m': '25000', 'price_y': '200000'}, form=True)
+    cfgv = {r['k']: r['v'] for r in d1("SELECT k, v FROM cfg WHERE k IN ('wh_secret', 'admin_code', 'bot', 'card')")}
+    hook = [c['p'] for c in since(i) if c['method'] == 'setWebhook']
+    check('setup connects the bot', 'Bot ishlayapti' in b and cfgv.get('bot') == 'test_obuna_bot' and hook and hook[0]['secret_token'] == cfgv['wh_secret'] and hook[0]['url'].endswith('/tg'), b[:200])
+    check('admin link on the success page', f"t.me/test_obuna_bot?start=admin_{cfgv['admin_code']}" in b)
+    with urllib.request.urlopen(W + '/info', timeout=20) as r: info, acao = json.loads(r.read()), r.headers.get('access-control-allow-origin')
+    check('/info tells the app the bot name (CORS open)', info == {'bot': 'test_obuna_bot', 'pub': pub, 'ready': True} and acao == '*', (info, acao))
+    H = {'X-Telegram-Bot-Api-Secret-Token': cfgv['wh_secret']}
+    upd = lambda u: req('/tg', u, H)
+    msg = lambda uid, text=None, **kw: {'message': dict({'message_id': 1, 'from': {'id': uid, 'first_name': 'U', 'username': f'user{uid}'}, 'chat': {'id': uid, 'type': 'private'}}, **({'text': text} if text else {}), **kw)}
+    cb = lambda uid, data, message=None: {'callback_query': {'id': 'q', 'from': {'id': uid}, 'data': data, 'message': message or {'message_id': 5, 'chat': {'id': uid}, 'text': 'x'}}}
+
+    check('webhook without the secret is refused', req('/tg', msg(5, '/start'))[0] == 403)
+    i = len(CALLS); upd(msg(100, f"/start admin_{cfgv['admin_code']}"))
+    check('seller becomes admin with one tap', any('admini bo‘ldingiz' in p['text'] for p in sent_to(since(i), 100)), [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:160]) for c in since(i)] + [cfgv.get('admin_code')])
+    i = len(CALLS); upd(msg(666, '/admin wrongcode'))
+    check('wrong admin code refused', any('noto‘g‘ri' in p['text'] for p in sent_to(since(i), 666)))
+
+    i = len(CALLS); upd(msg(200, '/start K7Q2M9XD'))
+    p = sent_to(since(i), 200)
+    check('app link: bot reads the ID and shows tariffs', p and 'K7Q2-M9XD' in p[0]['text'] and p[0]['reply_markup']['inline_keyboard'][0][0]['callback_data'] == 'plan:m', p)
+    i = len(CALLS); upd(cb(200, 'plan:m'))
+    p = sent_to(since(i), 200)
+    check('tariff → order with card and price', p and 'Buyurtma №1' in p[0]['text'] and '8600 1111 2222 3333' in p[0]['text'] and '25 000 so‘m' in p[0]['text'], p)
+    i = len(CALLS); upd(msg(200, photo=[{'file_id': 'small'}, {'file_id': 'big'}], caption='chek'))
+    ph = sent_to(since(i), 100, 'sendPhoto')
+    check('receipt goes to the seller with ✅/❌', ph and ph[0]['photo'] == 'big' and 'Buyurtma №1' in ph[0]['caption'] and ph[0]['reply_markup']['inline_keyboard'][0][0]['callback_data'] == 'ok:1', ph)
+    check('customer told the receipt arrived', any('Chek qabul qilindi' in x['text'] for x in sent_to(since(i), 200)))
+    i = len(CALLS); upd(cb(200, 'ok:1'))
+    check('customer cannot approve himself', not any('IT1.' in x['text'] for x in sent_to(since(i), 200)))
+    adm_msg = {'message_id': 77, 'chat': {'id': 100}, 'photo': [{'file_id': 'big'}], 'caption': ph[0]['caption']}
+    i = len(CALLS); upd(cb(100, 'ok:1', adm_msg))
+    code_msgs = [x['text'] for x in sent_to(since(i), 200) if 'IT1.' in x['text']]
+    code = re.search(r'IT1\.[A-Za-z0-9_-]{98}', code_msgs[0]).group(0) if code_msgs else ''
+    d = decode(code, pub) if code else {}
+    check('✅ sends a genuine code for 1 month', d == {'exp': TODAY + 30, 'plan': 1, 'did': 'K7Q2-M9XD'}, d)
+    check('seller message marked approved', any(c['method'] == 'editMessageCaption' and 'Tasdiqlandi' in c['p']['caption'] for c in since(i)))
+    i = len(CALLS); upd(cb(100, 'ok:1', adm_msg))
+    check('second tap does not send another code', not any('IT1.' in x['text'] for x in sent_to(since(i), 200)))
+
+    upd(msg(200, 'K7Q2-M9XD')); upd(cb(200, 'plan:y')); upd(msg(200, document={'file_id': 'pdf1', 'mime_type': 'application/pdf'}))
+    i = len(CALLS); upd(cb(100, 'ok:2', {'message_id': 78, 'chat': {'id': 100}, 'document': {'file_id': 'pdf1'}, 'caption': 'c'}))
+    code2 = re.search(r'IT1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 200))).group(0)
+    check('renewal: 1 year added after the current end', decode(code2, pub)['exp'] == TODAY + 30 + 365)
+
+    upd(msg(300, 'ID: AB12-CD34 iltimos')); upd(cb(300, 'plan:m')); upd(msg(300, photo=[{'file_id': 'p3'}]))
+    i = len(CALLS); upd(cb(100, 'no:3', {'message_id': 79, 'chat': {'id': 100}, 'photo': [{'file_id': 'p3'}], 'caption': 'c'}))
+    check('❌ tells the customer and sends no code', any('tasdiqlanmadi' in x['text'] for x in sent_to(since(i), 300)) and not any('IT1.' in x['text'] for x in sent_to(since(i), 300)))
+
+    i = len(CALLS); upd(msg(100, '/stat'))
+    t = sent_to(since(i), 100)[0]['text']
+    check('/stat shows this month', '225 000 so‘m' in t and '(2 ta)' in t and 'Faol obunalar: 1' in t, t)
+    i = len(CALLS); upd(msg(100, '/kod ZZZZ-1234 7kun'))
+    k = re.search(r'IT1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 100))).group(0)
+    check('/kod makes a 7-day gift code', decode(k, pub) == {'exp': TODAY + 7, 'plan': 100, 'did': 'ZZZZ-1234'})
+    i = len(CALLS); upd(msg(200, '/stat'))
+    check('customers cannot use admin commands', not any('Shu oy' in x['text'] for x in sent_to(since(i), 200)))
+    upd(msg(100, '/karta 9860 4444 5555 6666 — Said Sh.'))
+    i = len(CALLS); upd(msg(400, 'S8K8-1CGY')); upd(cb(400, 'plan:m'))
+    check('/karta changes the card customers see', any('9860 4444 5555 6666' in x['text'] for x in sent_to(since(i), 400)))
+    oid = d1("SELECT id FROM orders WHERE uid = 400 AND status = 'new'")[0]['id']; i = len(CALLS); upd(cb(400, f'cancel:{oid}'))
+    check('customer can cancel an order', any('bekor qilindi' in x['text'] for x in sent_to(since(i), 400)), [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:200]) for c in since(i)])
+
+    # reminders: stop the dev server while the test row is written, so two processes never share the local database
+    stop_dev(dev)
+    now_ms = int(time.time() * 1000)
+    d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src) VALUES({now_ms}, 500, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot'), ({now_ms}, 100, 'WWWW-3333', 'admin', 0, {TODAY + 3}, 'x', 'admin')")
+    dev = start_dev('/tmp/wrangler2.log')
+    i = len(CALLS); print('scheduled:', req('/__scheduled')); time.sleep(2)
+    print('calls after cron:', [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:160]) for c in since(i)])
+    print('db sales:', d1('SELECT did, uid, src, exp FROM sales'))
+    r1 = [x for x in sent_to(since(i), 500) if '3 kun qoldi' in x['text']]
+    gift = [x for x in sent_to(since(i), 100) if '3 kun qoldi' in x['text']]
+    i = len(CALLS); req('/__scheduled'); time.sleep(2)
+    check('reminder 3 days before the end, only once', len(r1) == 1 and r1[0]['reply_markup']['inline_keyboard'] and not sent_to(since(i), 500), r1)
+    check('no reminder for gift codes', not gift)
+    check('the bot never echoes the token in messages', not any('123456:ABC' in json.dumps(c['p']) for c in CALLS))
+    json.dump({'pub': pub, 'code': code}, open('/tmp/bot_test_out.json', 'w'))
+finally:
+    stop_dev(dev); srv.shutdown()
+print('ALL PASS' if not FAILS else f'{len(FAILS)} FAILED: {FAILS}')
+sys.exit(1 if FAILS else 0)

@@ -1,0 +1,12 @@
+name = "ingliz-obuna-bot"
+main = "dist/worker.js"
+no_bundle = true
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ingliz-obuna"
+database_id = "6aebbbd1-b181-4fa9-92fa-b58c45d8c0cf"
+
+[triggers]
+crons = ["7 4 * * *"]
