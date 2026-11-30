@@ -149,6 +149,18 @@ try:
     i = len(CALLS); upd(cb(100, 'no:3', {'message_id': 79, 'chat': {'id': 100}, 'photo': [{'file_id': 'p3'}], 'caption': 'c'}))
     check('❌ tells the customer and sends no code', any('tasdiqlanmadi' in x['text'] for x in sent_to(since(i), 300)) and not any('IT1.' in x['text'] for x in sent_to(since(i), 300)))
 
+    i = len(CALLS); upd(msg(600, '/start AB12CD34_y'))
+    p = sent_to(since(i), 600)
+    check('tariff chosen in the app: the bot goes straight to the order', len(p) == 1 and 'Buyurtma №' in p[0]['text'] and '1 yil' in p[0]['text'] and '200 000 so‘m' in p[0]['text'] and 'AB12-CD34' in p[0]['text'] and '9860' not in p[0]['text'] and p[0]['reply_markup']['inline_keyboard'][0][0]['callback_data'] == 'plans', p)
+    i = len(CALLS); upd(cb(600, 'plans'))
+    p = sent_to(since(i), 600)
+    check('«Tarifni o‘zgartirish» shows the tariffs again', p and p[0]['reply_markup']['inline_keyboard'][0][0]['callback_data'] == 'plan:m', p)
+    i = len(CALLS); upd(cb(600, 'plan:m'))
+    p = sent_to(since(i), 600)
+    check('switching tariff replaces the unpaid order', p and '1 oy' in p[0]['text'] and '25 000 so‘m' in p[0]['text'] and len(d1("SELECT id FROM orders WHERE uid = 600 AND status = 'new'")) == 1, p)
+    i = len(CALLS); upd(msg(700, '/start ZZZZZZZZ_q'))
+    check('an unknown tariff in the link falls back to the tariff buttons', any('Tarifni tanlang' in x['text'] for x in sent_to(since(i), 700)), [c['p'] for c in since(i)])
+
     i = len(CALLS); upd(msg(100, '/stat'))
     t = sent_to(since(i), 100)[0]['text']
     check('/stat shows this month', '225 000 so‘m' in t and '(2 ta)' in t and 'Faol obunalar: 1' in t, t)

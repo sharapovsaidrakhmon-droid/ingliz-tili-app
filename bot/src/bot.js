@@ -126,6 +126,12 @@ async function handle(env, c, u) {
   if (am) return makeAdmin(env, c, uid, am[1]);
   if (admin && /^\/(stat|kod|karta|yordam|help)(\s|$)/.test(text)) return adminCmd(env, c, uid, text);
   if (m.photo || (m.document && /^(image\/|application\/pdf)/.test(m.document.mime_type || ''))) return onReceipt(env, c, m, uid);
+  const sp = text.match(/^\/start\s+([0-9A-Za-z]{8})_([0-9A-Za-z]{1,8})\s*$/), spId = sp && findId(sp[1]);
+  if (spId) {
+    if (!plans(c)[sp[2]]) return askPlan(env, c, uid, uname, spId);   /* a tariff this bot does not know: let the customer pick */
+    await saveUser(env, uid, spId, uname);
+    return newOrder(env, c, uid, sp[2]);
+  }
   const id = findId(text);
   if (id) return askPlan(env, c, uid, uname, id);
   const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
@@ -133,11 +139,29 @@ async function handle(env, c, u) {
   return send(env, c, uid, 'Assalomu alaykum! Bu — «Ingliz tili — noldan» ilovasining obuna boti.\n\nIlovadagi «Obuna» bo‘limidan <b>ID raqamingizni</b> nusxalab, shu yerga yuboring (masalan: <code>K7Q2-M9XD</code>).' + (admin ? '\n\n' + HELP : ''));
 }
 
-async function askPlan(env, c, uid, uname, did) {
-  await env.DB.prepare('INSERT INTO users(uid, did, uname, updated) VALUES(?1, ?2, ?3, ?4) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, uname = excluded.uname, updated = excluded.updated').bind(uid, did, uname || '', Date.now()).run();
+const saveUser = (env, uid, did, uname) => env.DB.prepare('INSERT INTO users(uid, did, uname, updated) VALUES(?1, ?2, ?3, ?4) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, uname = excluded.uname, updated = excluded.updated').bind(uid, did, uname || '', Date.now()).run();
+async function renewNote(env, did) {
   const last = await lastExp(env, did);
-  const note = last === NEVER ? '\nBu ID’da muddatsiz obuna bor.' : last !== null && last >= today() ? `\nHozirgi obunangiz ${fmtDay(last)} gacha — yangi muddat shundan keyin qo‘shiladi.` : '';
+  return last === NEVER ? '\nBu ID’da muddatsiz obuna bor.' : last !== null && last >= today() ? `\nHozirgi obunangiz ${fmtDay(last)} gacha — yangi muddat shundan keyin qo‘shiladi.` : '';
+}
+
+async function askPlan(env, c, uid, uname, did) {
+  await saveUser(env, uid, did, uname);
+  const note = await renewNote(env, did);
   return send(env, c, uid, `«Ingliz tili — noldan» obunasi\nID: <code>${esc(did)}</code>${note}\n\nObuna bilan 38 ta dars, barcha so‘z to‘plamlari va har hafta yangi so‘zlar ochiladi.\nTarifni tanlang:`, planKb(c));
+}
+
+/* one open order per customer: a new one replaces the unpaid one */
+async function newOrder(env, c, uid, key) {
+  const P = plans(c)[key];
+  const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
+  if (!P || !user || !user.did) return send(env, c, uid, 'Avval ilovadagi ID raqamingizni yuboring.');
+  if (!c.card) return send(env, c, uid, `To‘lov hali sozlanmagan. Iltimos, kanalimizga yozing: ${CHANNEL}`);
+  const now = Date.now();
+  await env.DB.prepare("UPDATE orders SET status = 'cancelled', updated = ?2 WHERE uid = ?1 AND status = 'new'").bind(uid, now).run();
+  const r = await env.DB.prepare("INSERT INTO orders(uid, uname, did, plan, amount, status, created, updated) VALUES(?1, ?2, ?3, ?4, ?5, 'new', ?6, ?6) RETURNING id").bind(uid, user.uname || '', user.did, key, P.amt, now).first();
+  const note = await renewNote(env, user.did);
+  return send(env, c, uid, `Buyurtma №${r.id}: ${P.name} — <b>${som(P.amt)}</b>\nID: <code>${esc(user.did)}</code>${note}\n\nTo‘lov uchun karta:\n<code>${esc(c.card)}</code>\n\nClick yoki Payme orqali o‘tkazing, keyin <b>chek rasmini (skrinshot)</b> shu yerga yuboring.`, {inline_keyboard: [[{text: 'Tarifni o‘zgartirish', callback_data: 'plans'}, {text: 'Bekor qilish', callback_data: 'cancel:' + r.id}]]});
 }
 
 async function onReceipt(env, c, m, uid) {
@@ -158,16 +182,12 @@ async function onReceipt(env, c, m, uid) {
 async function onCallback(env, c, q) {
   const uid = q.from.id, data = q.data || '';
   const ans = text => tg(env, c, 'answerCallbackQuery', {callback_query_id: q.id, text: text || ''});
-  if (data.startsWith('plan:')) {
-    const key = data.slice(5), P = plans(c)[key];
-    const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
+  if (data.startsWith('plan:')) { await ans(); return newOrder(env, c, uid, data.slice(5)); }
+  if (data === 'plans') {
     await ans();
-    if (!P || !user || !user.did) return send(env, c, uid, 'Avval ilovadagi ID raqamingizni yuboring.');
-    if (!c.card) return send(env, c, uid, `To‘lov hali sozlanmagan. Iltimos, kanalimizga yozing: ${CHANNEL}`);
-    const now = Date.now();
-    await env.DB.prepare("UPDATE orders SET status = 'cancelled', updated = ?2 WHERE uid = ?1 AND status = 'new'").bind(uid, now).run();
-    const r = await env.DB.prepare("INSERT INTO orders(uid, uname, did, plan, amount, status, created, updated) VALUES(?1, ?2, ?3, ?4, ?5, 'new', ?6, ?6) RETURNING id").bind(uid, user.uname || '', user.did, key, P.amt, now).first();
-    return send(env, c, uid, `Buyurtma №${r.id}: ${P.name} — <b>${som(P.amt)}</b>\nID: <code>${esc(user.did)}</code>\n\nTo‘lov uchun karta:\n<code>${esc(c.card)}</code>\n\nClick yoki Payme orqali o‘tkazing, keyin <b>chek rasmini (skrinshot)</b> shu yerga yuboring.`, {inline_keyboard: [[{text: 'Bekor qilish', callback_data: 'cancel:' + r.id}]]});
+    const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
+    if (!user || !user.did) return send(env, c, uid, 'Avval ilovadagi ID raqamingizni yuboring.');
+    return send(env, c, uid, `ID: <code>${esc(user.did)}</code>\nTarifni tanlang:`, planKb(c));
   }
   if (data.startsWith('cancel:')) {
     await env.DB.prepare("UPDATE orders SET status = 'cancelled', updated = ?3 WHERE id = ?1 AND uid = ?2 AND status IN ('new', 'check')").bind(+data.slice(7) || 0, uid, Date.now()).run();

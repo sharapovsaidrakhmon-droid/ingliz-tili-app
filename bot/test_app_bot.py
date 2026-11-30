@@ -57,18 +57,38 @@ try:
         check('bot not ready: channel steps, link and button shown', all(x in t for x in ['Obuna olish tartibi', '«AI_ÕQUVCHI» kanali', '💬', 'Click yoki Payme', 't.me/+14xYpjFw0Hs3NDUy']) and page.locator('#view [data-act=tgsub]').inner_text() == 'Telegram kanaliga o‘tish', t[:600])
         check('the link itself opens the channel', page.locator('#view .tgbox a').get_attribute('href') == 'https://t.me/+14xYpjFw0Hs3NDUy')
         page.click('#view [data-act=copytg]'); page.wait_for_timeout(200)
+        prices = lambda where: [(x.get_attribute('data-v'), x.get_attribute('aria-checked'), x.inner_text()) for x in page.locator(where + ' [data-act=plan]').all()]
+        pr = prices('#view')
+        check('1 oy is selected by default', [(a, b) for a, b, _ in pr] == [('m', 'true'), ('y', 'false')] and pr[0][2].replace('\u00a0', ' ').startswith('25 000') and '✓ 1 oy' in pr[0][2], pr)
+        page.click('#view [data-act=plan][data-v=y]'); page.wait_for_timeout(150)
+        pr = prices('#view')
+        check('tapping 1 yil selects it (and only it)', [(a, b) for a, b, _ in pr] == [('m', 'false'), ('y', 'true')] and '✓' in pr[1][2] and '✓' not in pr[0][2], pr)
+        page.click('#view [data-act=plan][data-v=m]'); page.wait_for_timeout(150)
+        pr = prices('#view')
+        check('tapping 1 oy selects it again', [(a, b) for a, b, _ in pr] == [('m', 'true'), ('y', 'false')], pr)
         check('the link can be copied', page.evaluate('window.__copied') == 'https://t.me/+14xYpjFw0Hs3NDUy' and 'nusxalandi' in page.locator('#toast').inner_text())
         page.click('#view [data-act=tgsub]'); page.wait_for_timeout(500)
         copied = page.evaluate('window.__copied') or ''
         page.wait_for_timeout(2200)
         check('bot not ready: button goes to the channel with the ID copied', went and went[-1].startswith('https://t.me/+14xYpjFw0Hs3NDUy') and DID in copied, (went, copied))
+        check('the copied message names the tariff (1 oy)', '1 oylik' in copied and '25' in copied, copied)
+        page.goto(PAGE); page.wait_for_timeout(600); tab_sub()
+        page.click('#view [data-act=plan][data-v=y]'); page.wait_for_timeout(150)
+        page.click('#view [data-act=tgsub]'); page.wait_for_timeout(500)
+        copied = page.evaluate('window.__copied') or ''
+        page.wait_for_timeout(2200)
+        check('…and 1 yil when that is picked', '1 yillik' in copied and '200' in copied, copied)
 
         page.goto(PAGE); page.wait_for_timeout(600)
         info['body'] = {'bot': 'test_obuna_bot', 'pub': out['pub'], 'ready': True}
         t = sheet_sub()
         check('bot ready: the sheet redraws with the bot steps', 'bot ochiladi' in t and '💬' not in t and 'Savollar uchun kanalimiz' in t, t[:600])
         went.clear(); page.click('#sheet [data-act=tgsub]'); page.wait_for_timeout(800)
-        check('button opens the bot with this phone’s ID', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD'], went)
+        check('button opens the bot with this phone’s ID and the tariff (1 oy)', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD_m'], went)
+        page.goto(PAGE); page.wait_for_timeout(600); t = sheet_sub()
+        page.click('#sheet [data-act=plan][data-v=y]'); page.wait_for_timeout(150)
+        went.clear(); page.click('#sheet [data-act=tgsub]'); page.wait_for_timeout(800)
+        check('…and with 1 yil when that is picked', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD_y'], went)
 
         page.goto(PAGE); page.wait_for_timeout(600)
         ctx.unroute(BOT_URL)
@@ -76,7 +96,7 @@ try:
         t = tab_sub()
         check('offline: the remembered bot is used straight away', 'bot ochiladi' in t, t[:200])
         went.clear(); page.click('#view [data-act=tgsub]'); page.wait_for_timeout(800)
-        check('offline: button still opens the bot', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD'], went)
+        check('offline: button still opens the bot', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD_m'], went)
 
         page.goto(PAGE); page.wait_for_timeout(600)
         tab_sub()
