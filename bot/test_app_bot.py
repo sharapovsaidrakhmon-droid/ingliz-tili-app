@@ -54,16 +54,19 @@ try:
             return page.locator('#sheet').inner_text()
 
         t = tab_sub()
-        check('bot not ready: old steps, button still there', 'ID raqamingizni nusxalang' in t and page.locator('#view [data-act=tgsub]').count() == 1, t[:300])
+        check('bot not ready: channel steps, link and button shown', all(x in t for x in ['Obuna olish tartibi', '«AI_ÕQUVCHI» kanali', '💬', 'Click yoki Payme', 't.me/+14xYpjFw0Hs3NDUy']) and page.locator('#view [data-act=tgsub]').inner_text() == 'Telegram kanaliga o‘tish', t[:600])
+        check('the link itself opens the channel', page.locator('#view .tgbox a').get_attribute('href') == 'https://t.me/+14xYpjFw0Hs3NDUy')
+        page.click('#view [data-act=copytg]'); page.wait_for_timeout(200)
+        check('the link can be copied', page.evaluate('window.__copied') == 'https://t.me/+14xYpjFw0Hs3NDUy' and 'nusxalandi' in page.locator('#toast').inner_text())
         page.click('#view [data-act=tgsub]'); page.wait_for_timeout(500)
         copied = page.evaluate('window.__copied') or ''
-        page.wait_for_timeout(1500)
+        page.wait_for_timeout(2200)
         check('bot not ready: button goes to the channel with the ID copied', went and went[-1].startswith('https://t.me/+14xYpjFw0Hs3NDUy') and DID in copied, (went, copied))
 
         page.goto(PAGE); page.wait_for_timeout(600)
         info['body'] = {'bot': 'test_obuna_bot', 'pub': out['pub'], 'ready': True}
         t = sheet_sub()
-        check('bot ready: the sheet redraws with the bot steps', 'bot ochiladi' in t and 'ID raqamingizni nusxalang' not in t, t[:300])
+        check('bot ready: the sheet redraws with the bot steps', 'bot ochiladi' in t and '💬' not in t and 'Savollar uchun kanalimiz' in t, t[:600])
         went.clear(); page.click('#sheet [data-act=tgsub]'); page.wait_for_timeout(800)
         check('button opens the bot with this phone’s ID', went == ['https://t.me/test_obuna_bot?start=K7Q2M9XD'], went)
 
@@ -82,7 +85,7 @@ try:
         check('a code signed by the bot activates in the app', 'Obuna faollashtirildi' in toast, toast)
         t = sheet_sub()
         check('subscription shown as active', 'Obunangiz faol' in t, t[:200])
-        page.screenshot(path='/tmp/app_sub_bot.png')
+        page.goto(PAGE); page.wait_for_timeout(400); page.evaluate("localStorage.removeItem('ingliz-noldan-1:bot')")
         check('no page errors', not errors, errors)
         br.close()
 finally:

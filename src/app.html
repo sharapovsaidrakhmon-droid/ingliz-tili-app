@@ -343,6 +343,12 @@ a.btn{text-decoration:none}
 .idbox{display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px dashed var(--cover);border-radius:14px;padding:10px 12px 10px 14px;margin:14px 0}
 .idbox span{display:block;color:var(--mute);font-size:13px}
 .idbox b{font:700 21px/1.25 ui-monospace,Menlo,Consolas,monospace;letter-spacing:1px}
+.tgbox{border-style:solid;border-color:var(--line);margin-top:-4px;flex-wrap:wrap}
+.tgbox>div{flex:1 1 230px;min-width:0}
+.tgbox b{font-size:17px;letter-spacing:0;overflow-wrap:anywhere}
+.tgbox a{color:var(--cover);text-decoration:underline;text-underline-offset:3px}
+.tgbox .chip{margin-left:auto}
+.howt{margin:16px 0 0;font-weight:700}
 .code.lic{min-height:78px;margin-top:10px}
 </style>
 </head>
@@ -462,6 +468,7 @@ const nextLesson = () => LS.find(L => stage(L.id) < 3) || null;
    Free: the alphabet and lessons 1..SHOP.free. Later lessons and every vocabulary pack need an active code.
    The web version has no restrictions. */
 const SHOP = Object.assign({free: 10, tg: '', price: {m: 25000, y: 200000}}, C.shop || {});
+const tgUrl = () => !SHOP.tg ? '' : /^https:\/\/t\.me\//.test(SHOP.tg) ? SHOP.tg : 'https://t.me/' + encodeURIComponent(String(SHOP.tg).replace(/^@/, ''));
 const LIC_KEYS = ['jMwATKBVOAQArZl4a2xkEVv_0_JERiKlbe9H71avNsQ', 'H11D4uGe17XLsR7AP3iBlS1ukOJF1TB-hksvMsDCZDc'];   /* the seller's own key, then the sales bot's */
 const B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', LIC_CTX = 'INGLIZ-OBUNA-1', NEVER = 0xFFFF;
 const b64uBytes = s => { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; };
@@ -524,15 +531,20 @@ function subStatus() {
 }
 function subHtml() {
   const st = subStatus(), canPaste = !!(NATIVE && NATIVE.paste), words = PK.reduce((n, P) => n + P.words.length, 0);
+  const tg = tgUrl(), chan = SHOP.tgName ? `«${esc(SHOP.tgName)}» kanali` : 'Telegram kanalimiz';
   return `<div class="shh"><span class="hand">Obuna</span><h2>${st.on ? 'Obunangiz faol' : 'Barcha darslarni oching'}</h2></div>
   <div class="substat${st.on ? '' : ' off'}">${esc(st.t)}</div>
   <ul class="perks"><li>Yana ${LS.length - SHOP.free} ta dars (A1–A2): dialoglar, testlar, erkin muloqot</li><li>${PK.length} ta so‘z to‘plami — ${words} ta qo‘shimcha so‘z</li><li>Har hafta 16 ta yangi so‘z — o‘zi yuklanadi</li></ul>
   <div class="prices"><div><b>${som(SHOP.price.m)}</b><span>1 oy</span></div><div class="best"><b>${som(SHOP.price.y)}</b><span>1 yil · 8 oy narxida</span></div></div>
+  <p class="howt">Obuna olish tartibi:</p>
   ${BOTN
-    ? '<ol class="how"><li>Pastdagi «Telegram orqali obuna olish»ni bosing — bot ochiladi va ID’ingizni o‘zi oladi.</li><li>Tarifni tanlang, Click yoki Payme orqali to‘lang va chek rasmini botga yuboring.</li><li>Bot yuborgan kodni pastga joylab, «Faollashtirish»ni bosing.</li></ol>'
-    : `<ol class="how"><li>ID raqamingizni nusxalang.</li><li>${SHOP.tg ? esc(SHOP.tgHow || 'Telegram’da sotuvchiga yuboring') : 'Ilovani sizga bergan odamga yuboring'} va Click yoki Payme orqali to‘lang.</li><li>Kelgan kodni pastga joylab, «Faollashtirish»ni bosing.</li></ol>`}
+    ? '<ol class="how"><li>Pastdagi <b>«Telegram orqali obuna olish»</b>ni bosing — bot ochiladi va ID’ingizni o‘zi oladi.</li><li>Tarifni tanlang, Click yoki Payme orqali to‘lang va chek rasmini botga yuboring.</li><li>Bot yuborgan kodni pastga joylab, <b>«Faollashtirish»</b>ni bosing.</li></ol>'
+    : tg
+      ? `<ol class="how"><li>Pastdagi <b>«Telegram kanaliga o‘tish»</b> tugmasini bosing — ${chan} ochiladi. ID raqamingiz yozilgan xabar o‘zi nusxalanadi.</li><li>Kanalga qo‘shiling, so‘ng kanal pastidagi <b>💬</b> (xabar yozish) tugmasini bosing va nusxalangan xabarni joylab yuboring.</li><li>Sizga to‘lov uchun karta raqami yoziladi. Click yoki Payme orqali to‘lang (1 oy — ${som(SHOP.price.m)}, 1 yil — ${som(SHOP.price.y)}) va chek rasmini (skrinshot) o‘sha yerga yuboring.</li><li>Sizga obuna kodi yuboriladi. Uni pastdagi maydonga joylab, <b>«Faollashtirish»</b>ni bosing.</li></ol>`
+      : '<ol class="how"><li>ID raqamingizni nusxalang.</li><li>Ilovani sizga bergan odamga yuboring va Click yoki Payme orqali to‘lang.</li><li>Kelgan kodni pastga joylab, «Faollashtirish»ni bosing.</li></ol>'}
   <div class="idbox"><div><span>Sizning ID</span><b>${deviceId()}</b></div><button class="chip" data-act="copyid">Nusxa olish</button></div>
-  ${BOTN || SHOP.tg || SHOP.bot ? '<button class="btn" data-act="tgsub">Telegram orqali obuna olish</button>' : ''}
+  ${tg ? `<div class="idbox tgbox"><div><span>${BOTN ? 'Savollar uchun kanalimiz' : 'Kanal havolasi — bosing, Telegram ochiladi'}</span><b><a href="${esc(tg)}">${esc(tg.replace(/^https:\/\//, ''))}</a></b></div><button class="chip" data-act="copytg">Nusxa olish</button></div>` : ''}
+  ${BOTN || tg || SHOP.bot ? `<button class="btn" data-act="tgsub">${BOTN || !tg ? 'Telegram orqali obuna olish' : 'Telegram kanaliga o‘tish'}</button>` : ''}
   <textarea class="code lic" id="licin" placeholder="IT1.…" aria-label="Obuna kodi" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
   <div class="row2">${canPaste ? '<button class="btn ghost" data-act="pastelic">Joylashtirish</button>' : ''}<button class="btn" data-act="activate">Faollashtirish</button></div>`;
 }
@@ -1195,13 +1207,14 @@ const ACT = {
     botInfo().then(v => { const el = $('#licin'); if (v !== was && el && !el.value) openSheet(subHtml()); });
   },
   copyid: () => copyText(deviceId()).then(ok => toast(ok ? `ID nusxalandi: ${deviceId()}` : `ID: ${deviceId()}`)),
+  copytg: () => { const u = tgUrl(); copyText(u).then(ok => toast(ok ? 'Kanal havolasi nusxalandi.' : u)); },
   tgsub: () => {
     const open = bot => {
       if (bot) { location.href = `https://t.me/${bot}?start=${deviceId().replace('-', '')}`; return; }
-      if (!SHOP.tg) return toast('Hozir obuna boti ishlamayapti. Birozdan keyin qayta urinib ko‘ring.');
+      const url = tgUrl();
+      if (!url) return toast('Hozir obuna boti ishlamayapti. Birozdan keyin qayta urinib ko‘ring.');
       const msg = `Salom! «Ingliz tili — noldan» ilovasiga obuna olmoqchiman. ID: ${deviceId()}`;
-      const url = /^https:\/\/t\.me\//.test(SHOP.tg) ? SHOP.tg : 'https://t.me/' + encodeURIComponent(String(SHOP.tg).replace(/^@/, ''));
-      copyText(msg).then(() => { toast('ID’li xabar nusxalandi — Telegram’da joylab yuboring.'); setTimeout(() => { location.href = url; }, 900); });
+      copyText(msg).then(() => { toast('ID’li xabar nusxalandi — kanalda 💬 tugmasini bosib, joylab yuboring.'); setTimeout(() => { location.href = url; }, 1500); });
     };
     if (BOTN || !SHOP.bot) return open(BOTN);
     toast('Telegram ochilmoqda…');
