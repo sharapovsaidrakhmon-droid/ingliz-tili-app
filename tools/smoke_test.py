@@ -36,14 +36,14 @@ def answer(page):
         target = None
     if b.locator(".opt").count():
         opts = b.locator(".opt"); texts = [opts.nth(i).inner_text().split("\n")[-1].strip() for i in range(opts.count())]
-        opts.nth(next(i for i, t in enumerate(texts) if t in target)).click(); return
+        opts.nth(next(i for i, t in enumerate(texts) if t in target)).click(); return "q"
     if b.locator(".mi").count():
         left = page.locator(".match .col").nth(0).locator(".mi"); right = page.locator(".match .col").nth(1).locator(".mi")
         rt = [right.nth(i).inner_text().strip() for i in range(right.count())]
         for i in range(left.count()):
             en = left.nth(i).inner_text().strip(); uz = [u for u in WORDS[en] if u in rt][0]
             left.nth(i).click(); right.nth(rt.index(uz)).click()
-        return
+        return "q"
     if page.locator("#bank").count():
         en = SENTS[page.locator(".srcs p").inner_text().strip()]
         for t in [re.sub(r"^[^A-Za-z0-9']+|[^A-Za-z0-9']+$", "", t) for t in en.split(" ")]:
@@ -51,20 +51,26 @@ def answer(page):
             tiles = page.locator("#bank .tile:not(.used)")
             for i in range(tiles.count()):
                 if tiles.nth(i).inner_text().strip() == t: tiles.nth(i).click(); break
-        page.click("#chk"); return
+        page.click("#chk"); return "q"
     if page.locator("#tin").count():
-        page.fill("#tin", ID2EN[b.locator(".sbtn[data-act=sayw]").get_attribute("data-v")]); page.click("#chk"); return
+        page.fill("#tin", ID2EN[b.locator(".sbtn[data-act=sayw]").get_attribute("data-v")]); page.click("#chk"); return "q"
     if page.locator("#stFoot .btn[data-act=next]").count():
-        page.click("#stFoot .btn[data-act=next]")
+        page.click("#stFoot .btn[data-act=next]"); return "next"
+    return "unknown"
 
 
-def run_session(page):
+def run_session(page, name):
+    stuck = 0
     for _ in range(200):
-        if page.locator(".done").count(): return True
-        answer(page); page.wait_for_timeout(40)
-        if page.locator("#stFoot .btn[data-act=next]").count() and not page.locator(".done").count():
+        if page.locator("#stBody > .done").count(): return True
+        kind = answer(page); page.wait_for_timeout(40)
+        if kind != "next" and page.locator("#stFoot .btn[data-act=next]").count() and not page.locator("#stBody > .done").count():
             page.click("#stFoot .btn[data-act=next]")
+        stuck = stuck + 1 if kind == "unknown" else 0
+        if stuck > 5: break
         page.wait_for_timeout(30)
+    page.screenshot(path=os.path.join(os.path.dirname(WWW), "build", f"smoke_{name}.png"))
+    print(f"{name} did not finish; screen saved to build/smoke_{name}.png; step text:", page.locator("#stBody").inner_text()[:300])
     return False
 
 
@@ -85,9 +91,11 @@ with sync_playwright() as p:
     print("pack row shown and open:", ok)
     if ok:
         row.scroll_into_view_if_needed(); row.click(); page.wait_for_timeout(200); page.click(".shf .btn"); page.wait_for_timeout(300)
-        learned = run_session(page)
-        page.click("#stFoot .btn[data-act=test]"); page.wait_for_timeout(300)
-        tested = run_session(page)
+        learned = run_session(page, "learn")
+        tested = False
+        if learned:
+            page.click("#stFoot .btn[data-act=test]"); page.wait_for_timeout(300)
+            tested = run_session(page, "test")
         st = page.evaluate("JSON.parse(localStorage.getItem('ingliz-noldan-1')).lv")
         ok = learned and tested and st.get(pid) == 3
         print("learn + test done, pack mastered:", ok, "| audio loaded:", page.locator(f"script[src='audio/{pid}.js']").count() == 1)

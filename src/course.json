@@ -2014,6 +2014,41 @@
     "Do you have any animals?|Yes, we have a cat and two chickens.|Uy hayvonlaringiz bormi?|Ha, mushugimiz va ikkita tovug‘imiz bor.|Yes, it's a big tree.;No, I'm not an animal.",
     "Where do you like to go in summer?|I like to go to the mountains.|Yozda qayerga borishni yoqtirasiz?|Tog‘ga borishni yoqtiraman.|I like summer.;It's sunny."
    ]
+  },
+  {
+   "id": "p11",
+   "after": "l16",
+   "t": "Meva va sabzavotlar",
+   "e": "Fruit and vegetables",
+   "tip": "Bozorda: **How much are the grapes?** — Uzum qancha turadi? **A kilo of cherries, please** — Bir kilo gilos bering, iltimos.\nSifatlar: **sweet** — shirin, **fresh** — yangi uzilgan. **The melons are very sweet** — Qovunlar juda shirin.",
+   "w": [
+    "fruit|fru:t|meva|🍊",
+    "vegetables|vejtebelz|sabzavotlar|🥕",
+    "pear|per|nok|🍐",
+    "grapes|greyps|uzum|🍇",
+    "watermelon|wotermelen|tarvuz|🍉",
+    "melon|melen|qovun|🍈",
+    "cucumber|kyu:kamber|bodring|🥒",
+    "garlic|ga:rlik|sarimsoq|🧄",
+    "peach|pi:ch|shaftoli|🍑",
+    "cherry|cheri|gilos, olcha|🍒",
+    "lemon|lemen|limon|🍋",
+    "banana|benene|banan|🍌",
+    "strawberry|stro:beri|qulupnay|🍓",
+    "cabbage|kebij|karam|🥬",
+    "sweet|swi:t|shirin|🍯",
+    "fresh|fresh|yangi uzilgan, sarxil|🌿"
+   ],
+   "s": [
+    "Bir kilo uzum bering, iltimos.|A kilo of grapes, please.|two melon",
+    "Bu tarvuz juda shirin.|This watermelon is very sweet.|small melon",
+    "Bodring va karam yangimi?|Are the cucumbers and cabbage fresh?|Is lemon",
+    "Men meva va sabzavotlar sotib olmoqchiman.|I want to buy fruit and vegetables.|sell like"
+   ],
+   "qa": [
+    "How much are the peaches?|Ten thousand sum a kilo.|Shaftoli qancha turadi?|Kilosi o‘n ming so‘m.|I like peaches.;Yes, they are.",
+    "Is the watermelon sweet?|Yes, it's very sweet.|Tarvuz shirinmi?|Ha, juda shirin.|It's a big melon.;No, I'm not."
+   ]
   }
  ]
 }
