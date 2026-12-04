@@ -1,0 +1,1 @@
+# Weekly packs, added by tools/add_pack.py (see WEEKLY.md)

@@ -1,0 +1,383 @@
+# Units 1-5 (A0): first steps, me and my family, daily life, city and work, life situations
+@unit Birinchi qadamlar | A0 | l1 l2 l3 l4
+@unit Men va oilam | A0 | l5 l6 l7 l8
+@unit Kundalik hayot | A0 | l9 l10 l11 l12
+@unit Shahar va ish | A0 | l13 l14 l15
+@unit Hayotiy vaziyatlar | A0 | l16 l17 l18
+
+@lesson l1 | Salomlashish | Прив+етствия
+tip: Ruschada ikki xil salomlashish bor. **Здр+авствуйте** — hurmat bilan: kattalarga, notanish odamlarga, ishda. **Прив+ет** — do'stona: do'stlarga, tengdoshlarga, bolalarga.
+tip: Kun vaqtiga qarab: **Д+оброе +утро** — Xayrli tong, **Д+обрый день** — Xayrli kun, **Д+обрый в+ечер** — Xayrli kech.
+tip: Diqqat: **Спок+ойной н+очи** — salom emas! U faqat uxlashdan oldin aytiladi.
+w: Здр+авствуйте | Assalomu alaykum (hurmat bilan) | 🙂
+w: Прив+ет | Salom (do'stona) | 👋
+w: Д+оброе +утро | Xayrli tong | 🌅
+w: Д+обрый день | Xayrli kun | ☀️
+w: Д+обрый в+ечер | Xayrli kech | 🌆
+w: Спок+ойной н+очи | Xayrli tun | 🌙
+w: До свид+ания | Xayr (hurmat bilan) | 🚶
+w: Пок+а | Xayr (do'stona) | ✌️
+w: Как дел+а? | Ishlar qalay? | 🙃
+w: Хорош+о | Yaxshi | 👍
+s: Salom! Ishlar qalay? | Прив+ет! Как дел+а? | пок+а д+обрый
+s: Assalomu alaykum! Xayrli tong! | Здр+авствуйте! Д+оброе +утро! | д+обрый в+ечер
+s: Xayr! Xayrli tun! | Пок+а! Спок+ойной н+очи! | прив+ет день
+qa: Прив+ет! Как дел+а? | Прив+ет! Хорош+о. | Salom! Ishlar qalay? | Salom! Yaxshi. | Спок+ойной н+очи!;До свид+ания!
+qa: Д+оброе +утро! | Д+оброе +утро! Как дел+а? | Xayrli tong! | Xayrli tong! Ishlar qalay? | Спок+ойной н+очи!;Пок+а!
+qa: До свид+ания! | До свид+ания! | Xayr! | Xayr! | Д+обрый день!;Здр+авствуйте!
+
+@lesson l2 | Odob so'zlari | В+ежливые слов+а
+tip: **Спас+ибо** — rahmat. Javobi: **Пож+алуйста** — arzimaydi. Diqqat: **пож+алуйста** ikki ma'noli: «iltimos» va «arzimaydi».
+tip: **Извин+ите** — kechirasiz: birovga murojaat qilganda ham, uzr so'raganda ham aytiladi. **Да** — ha, **Нет** — yo'q.
+w: Спас+ибо | Rahmat | 🙏
+w: Больш+ое спас+ибо | Katta rahmat | 💝
+w: Пож+алуйста | Iltimos; Arzimaydi | 🥺
+w: Н+е за что | Arzimaydi | 😊
+w: Извин+ите | Kechirasiz | 😔
+w: Прост+ите | Kechirasiz (uzr) | 🙇
+w: Да | Ha | ✅
+w: Нет | Yo'q | ❌
+w: Л+адно | Mayli, xo'p | 👌
+w: Б+удьте добр+ы | Marhamat qilib (iltimos) | 💐
+s: Ha, iltimos. | Да, пож+алуйста. | нет спас+ибо
+s: Yo'q, rahmat. | Нет, спас+ибо. | да пож+алуйста
+s: Katta rahmat! | Больш+ое спас+ибо! | извин+ите да
+qa: Спас+ибо! | Пож+алуйста! | Rahmat! | Arzimaydi! | Нет.;Пок+а!
+qa: Чай? | Да, пож+алуйста. | Choymi? | Ha, iltimos. | Спас+ибо, пок+а.;Прив+ет!
+
+@lesson l3 | Tanishuv | Знак+омство
+tip: Ism so'rash: **Как вас зов+ут?** — Ismingiz nima? (hurmat bilan). Do'stona: **Как теб+я зов+ут?** — Isming nima?
+tip: Javob: **Мен+я зов+ут Анв+ар** — Mening ismim Anvar. **+Очень при+ятно** — Tanishganimdan xursandman. Javobi: **Мне т+оже** — Men ham.
+tip: Qayerdan ekanini aytish: **Я из Узбекист+ана** — Men O'zbekistondanman.
+w: Как вас зов+ут? | Ismingiz nima? | 🙋
+w: Мен+я зов+ут... | Mening ismim... | 🏷️
+w: +Очень при+ятно | Tanishganimdan xursandman | 🤝
+w: Мне т+оже | Men ham | 🙌
+w: Отк+уда вы? | Qayerdansiz? | 🌍
+w: Я из Узбекист+ана | Men O'zbekistondanman | 🇺🇿
+w: А вы? | Siz-chi? | 👉
+w: +имя | ism | 📛
+w: фам+илия | familiya | 📝
+w: друг | do'st | 👫
+s: Mening ismim Anvar. | Мен+я зов+ут Анв+ар. | как вас
+s: Ismingiz nima? | Как вас зов+ут? | мен+я отк+уда
+s: Men O'zbekistondanman. | Я из Узбекист+ана. | вы отк+уда
+s: Tanishganimdan xursandman! | +Очень при+ятно! | спас+ибо как
+qa: Как вас зов+ут? | Мен+я зов+ут Тим+ур. | Ismingiz nima? | Mening ismim Temur. | Я из Узбекист+ана.;Хорош+о, спас+ибо.
+qa: Отк+уда вы? | Я из Узбекист+ана. | Qayerdansiz? | O'zbekistondanman. | Мен+я зов+ут Анв+ар.;+Очень при+ятно.
+qa: Мен+я зов+ут +Ольга. | +Очень при+ятно! Мен+я зов+ут Анв+ар. | Mening ismim Olga. | Tanishganimdan xursandman! Mening ismim Anvar. | До свид+ания!;Нет, спас+ибо.
+who: Olga | Anvar
+d: A | Здр+авствуйте! Мен+я зов+ут +Ольга. | Assalomu alaykum! Mening ismim Olga.
+d: B | +Очень при+ятно! Мен+я зов+ут Анв+ар. | Tanishganimdan xursandman! Mening ismim Anvar.
+d: A | Мне т+оже. Отк+уда вы? | Men ham. Qayerdansiz?
+d: B | Я из Узбекист+ана. А вы? | O'zbekistondanman. Siz-chi?
+d: A | Я из Москв+ы. | Men Moskvadanman.
+
+@lesson l4 | Raqamlar 1–10 | Ч+исла 1–10
+tip: Raqamlarni ovoz chiqarib takrorlang: **од+ин, два, три** — bir, ikki, uch. Telefon raqamini, narxni, soatni aytishda shular kerak.
+tip: Diqqat: **чет+ыре** — urg'u «ы» harfida: [chetЫre]. **в+осемь** — urg'u birinchi bo'g'inda: [vOsem'].
+w: ноль | nol | 0
+w: од+ин | bir | 1
+w: два | ikki | 2
+w: три | uch | 3
+w: чет+ыре | to'rt | 4
+w: пять | besh | 5
+w: шесть | olti | 6
+w: семь | yetti | 7
+w: в+осемь | sakkiz | 8
+w: д+евять | to'qqiz | 9
+w: д+есять | o'n | 10
+
+@lesson l5 | Men, sen, u | Я, ты, он, он+а
+tip: Ruschada «-man, -san» kabi qo'shimcha yo'q, hozirgi zamonda «bo'lmoq» fe'li ham aytilmaydi: **Я студ+ент** — Men talabaman (so'zma-so'z: «men talaba»).
+tip: **Ты** — sen (do'stona), **Вы** — siz (hurmat bilan yoki ko'plik).
+tip: O'zbekcha «u» ruschada ikki xil: **он** — erkak, **он+а** — ayol. «Xursandman»: erkak — **Я рад**, ayol — **Я р+ада**.
+w: я | men | я
+w: ты | sen | ты
+w: он | u (erkak) | 👨
+w: он+а | u (ayol) | 👩
+w: мы | biz | 👫
+w: вы | siz | вы
+w: он+и | ular | 👥
+w: студ+ент | talaba | 🎓
+w: д+ома | uyda | 🏠
+w: рад | xursand (erkak) | 😄
+s: Men talabaman. | Я студ+ент. | ты он
+s: U (ayol) uyda. | Он+а д+ома. | он мы
+s: Biz O'zbekistondanmiz. | Мы из Узбекист+ана. | вы я
+s: Ular uyda. | Он+и д+ома. | он+а студ+ент
+s: Men xursandman. | Я рад. | ты он+а
+qa: Вы студ+ент? | Да, я студ+ент. | Siz talabamisiz? | Ha, men talabaman. | Да, он+а д+ома.;Да, мы из Узбекист+ана.
+qa: Он д+ома? | Да, он д+ома. | U (erkak) uydami? | Ha, u uyda. | Да, я студ+ент.;Да, я рад.
+
+@lesson l6 | Oila | Семь+я
+tip: **+Это** — bu. **+Это мой брат** — Bu mening akam (yoki ukam). Ruschada aka va uka — bitta so'z: **брат**, opa va singil — **сестр+а**.
+tip: «Mening»: erkak jinsidagi so'z bilan — **мой** (мой от+ец), ayol jinsidagi so'z bilan — **мо+я** (мо+я мать). Uyda ko'pincha **м+ама** va **п+апа** deyiladi.
+w: семь+я | oila | 👪
+w: от+ец | ota | 👨‍🦳
+w: мать | ona | 👩‍🦳
+w: брат | aka, uka | 👦
+w: сестр+а | opa, singil | 👧
+w: сын | o'g'il | 👶
+w: дочь | qiz (farzand) | 🎀
+w: муж | er (turmush o'rtoq) | 🤵
+w: жен+а | xotin, rafiqa | 👰
+w: д+ети | bolalar | 🧒
+w: мой | mening (erkak jinsi bilan) | мой
+w: мо+я | mening (ayol jinsi bilan) | моя
+s: Bu mening akam. | +Это мой брат. | мо+я сестр+а
+s: Bu mening onam. | +Это мо+я мать. | мой от+ец
+s: Mening xotinim uyda. | Мо+я жен+а д+ома. | мой муж
+s: U mening singlim. | Он+а мо+я сестр+а. | он мой
+qa: Кто +это? | +Это мой от+ец. | Bu kim? | Bu mening otam. | Я из Москв+ы.;Да, спас+ибо.
+qa: +Это в+аша жен+а? | Да, +это мо+я жен+а. | Bu sizning xotiningizmi? | Ha, bu mening xotinim. | Да, +это мой брат.;Да, мы д+ома.
+
+@lesson l7 | Ranglar va so'z jinsi | Цвет+а
+tip: Ruschada har bir so'zning jinsi bor. Odatda: undosh bilan tugasa — erkak (**он**): дом, стол. **-а / -я** bilan tugasa — ayol (**он+а**): маш+ина. **-о / -е** bilan tugasa — o'rta (**он+о**): окн+о, н+ебо.
+tip: Rang ham so'zga moslashadi: **кр+асный дом**, **кр+асная маш+ина**, **кр+асное окн+о**. Lug'atda erkak jinsidagi shakli beriladi.
+w: кр+асный | qizil | 🔴
+w: с+иний | ko'k | 🔵
+w: зелёный | yashil | 🟢
+w: жёлтый | sariq | 🟡
+w: б+елый | oq | ⚪
+w: чёрный | qora | ⚫
+w: с+ерый | kulrang | 🌫️
+w: кор+ичневый | jigarrang | 🟤
+w: голуб+ой | havorang | 🦋
+w: цвет | rang | 🎨
+w: маш+ина | mashina | 🚗
+s: Qizil mashina. | Кр+асная маш+ина. | кр+асный кр+асное
+s: Mening uyim oq. | Мой дом б+елый. | мо+я б+елая
+s: Bu qora mashina. | +Это чёрная маш+ина. | чёрный мой
+s: Osmon havorang. | Н+ебо голуб+ое. | голуб+ой голуб+ая
+qa: Как+ого цв+ета маш+ина? | Маш+ина б+елая. | Mashina qanaqa rangda? | Mashina oq. | Маш+ина д+ома.;+Это мой брат.
+qa: Ваш дом кр+асный? | Нет, он б+елый. | Uyingiz qizilmi? | Yo'q, u oq. | Нет, он+а б+елая.;Да, +это мо+я маш+ина.
+
+@lesson l8 | Raqamlar 11–100 | Ч+исла 11–100
+tip: 11–19 da son oxiriga **-надцать** qo'shiladi: **од+иннадцать** (11), **двен+адцать** (12), **трин+адцать** (13)...
+tip: O'nliklar: **дв+адцать** (20), **тр+идцать** (30), lekin **с+орок** (40) va **девян+осто** (90) — alohida yodlang. Qo'shma sonlar o'zbekchadek: **дв+адцать пять** — yigirma besh.
+tip: Yosh: **Мне тр+идцать лет** — Men o'ttiz yoshdaman.
+w: од+иннадцать | o'n bir | 11
+w: двен+адцать | o'n ikki | 12
+w: пятн+адцать | o'n besh | 15
+w: дв+адцать | yigirma | 20
+w: тр+идцать | o'ttiz | 30
+w: с+орок | qirq | 40
+w: пятьдес+ят | ellik | 50
+w: шестьдес+ят | oltmish | 60
+w: с+емьдесят | yetmish | 70
+w: в+осемьдесят | sakson | 80
+w: девян+осто | to'qson | 90
+w: сто | yuz | 100
+s: Yigirma besh. | Дв+адцать пять. | тр+идцать шесть
+s: Men o'ttiz yoshdaman. | Мне тр+идцать лет. | дв+адцать год
+qa: Ск+олько вам лет? | Мне с+орок лет. | Yoshingiz nechada? | Qirq yoshdaman. | Мен+я зов+ут Анв+ар.;+Это мой брат.
+
+@lesson l9 | Ovqat va ichimliklar | Ед+а и нап+итки
+tip: Xohishni aytish: **Я хоч+у чай** — Men choy xohlayman. Yaxshi ko'rish: **Я любл+ю плов** — Men palovni yaxshi ko'raman.
+tip: Diqqat: «-a» bilan tugaydigan so'z «nimani?» savoliga javob bo'lsa, **-у** ga o'zgaradi: вод+а → **Я хоч+у в+оду** — Men suv xohlayman.
+w: хлеб | non | 🍞
+w: вод+а | suv | 💧
+w: чай | choy | 🍵
+w: к+офе | kofe | ☕
+w: молок+о | sut | 🥛
+w: м+ясо | go'sht | 🥩
+w: суп | sho'rva | 🍲
+w: плов | palov | 🍛
+w: +яблоко | olma | 🍎
+w: хоч+у | xohlayman | 🙋‍♂️
+w: любл+ю | yaxshi ko'raman | ❤️
+s: Men choy xohlayman. | Я хоч+у чай. | любл+ю к+офе
+s: Men palovni yaxshi ko'raman. | Я любл+ю плов. | хоч+у суп
+s: Men suv xohlayman. | Я хоч+у в+оду. | вод+а молок+о
+s: Kofe va sut. | К+офе и молок+о. | чай хлеб
+qa: Вы хот+ите чай? | Да, пож+алуйста. | Choy xohlaysizmi? | Ha, iltimos. | Да, +это чай.;Нет, он д+ома.
+qa: Что вы л+юбите? | Я любл+ю плов. | Nimani yaxshi ko'rasiz? | Men palovni yaxshi ko'raman. | Я из Узбекист+ана.;Да, пож+алуйста.
+
+@lesson l10 | Uy va buyumlar | Дом и в+ещи
+tip: **Где?** — Qayerda? **Где ключ?** — Kalit qayerda? Javob: **здесь** — shu yerda, **там** — u yerda.
+tip: Joy: **на стол+е** — stol ustida, **в к+омнате** — xonada. **на** — ustida, **в** — ichida. So'z oxiri **-е** ga o'zgaradi: стол → на стол+е.
+w: дом | uy | 🏠
+w: кварт+ира | kvartira | 🏢
+w: к+омната | xona | 🛋️
+w: стол | stol | 🍽️
+w: кров+ать | karavot | 🛏️
+w: окн+о | deraza | 🪟
+w: дверь | eshik | 🚪
+w: ключ | kalit | 🔑
+w: телеф+он | telefon | 📱
+w: где | qayerda | 📍
+w: здесь | shu yerda | 👇
+w: там | u yerda | 👉
+s: Kalit qayerda? | Где ключ? | здесь там
+s: Kalit stol ustida. | Ключ на стол+е. | в стол
+s: Telefon xonada. | Телеф+он в к+омнате. | на к+омната
+s: Mening kvartiram shu yerda. | Мо+я кварт+ира здесь. | мой там
+qa: Где мой телеф+он? | Он на стол+е. | Mening telefonim qayerda? | U stol ustida. | Он+а на стол+е.;+Это мой дом.
+qa: Где ключ? | Ключ здесь. | Kalit qayerda? | Kalit shu yerda. | Да, +это ключ.;Я д+ома.
+
+@lesson l11 | Harakat so'zlari | Глаг+олы
+tip: Fe'l kim bajarayotganiga qarab o'zgaradi: **я раб+отаю** — men ishlayman, **ты раб+отаешь** — sen ishlaysan, **он раб+отает** — u ishlaydi. Avval «я» shaklini yodlang — eng ko'p shu kerak.
+tip: Inkor uchun fe'l oldidan **не** qo'yiladi: **Я не поним+аю** — Tushunmayman. Bu iborani hozirdan yodlab oling!
+w: раб+отаю | ishlayman | 🛠️
+w: жив+у | yashayman | 🏘️
+w: говор+ю | gapiraman | 🗣️
+w: зн+аю | bilaman | 💡
+w: поним+аю | tushunaman | 🧠
+w: ид+у | ketyapman (piyoda) | 🚶‍♂️
+w: ем | yeyman | 😋
+w: пью | ichaman | 🥤
+w: сплю | uxlayman | 😴
+w: д+елаю | qilaman | ⚙️
+w: чит+аю | o'qiyman | 📖
+s: Men ishlayman. | Я раб+отаю. | раб+отает ты
+s: U (erkak) Moskvada yashaydi. | Он живёт в Москв+е. | жив+у на
+s: Men tushunmayman. | Я не поним+аю. | зн+аю он
+s: Men ruscha gapiraman. | Я говор+ю по-р+усски. | говор+ит р+усский
+qa: Вы говор+ите по-р+усски? | Да, немн+ого. | Ruscha gapirasizmi? | Ha, ozgina. | Да, я ем.;Нет, я сплю.
+qa: Где вы живёте? | Я жив+у в Ташк+енте. | Qayerda yashaysiz? | Toshkentda yashayman. | Я раб+отаю.;Я поним+аю.
+
+@lesson l12 | Kunlar va vaqt | Дни и вр+емя
+tip: Hafta kunlari kichik harf bilan yoziladi. «...kuni» deyish uchun oldiga **в** qo'yiladi: **в понед+ельник** — dushanba kuni. «-а» bilan tugaganlari **-у** ga o'zgaradi: **в ср+еду**, **в п+ятницу**, **в субб+оту**.
+tip: **сег+одня** — bugun [sevOdnya], **з+автра** — ertaga, **вчер+а** — kecha.
+w: понед+ельник | dushanba | Du
+w: вт+орник | seshanba | Se
+w: сред+а | chorshanba | Ch
+w: четв+ерг | payshanba | Pa
+w: п+ятница | juma | Ju
+w: субб+ота | shanba | Sh
+w: воскрес+енье | yakshanba | Ya
+w: сег+одня | bugun | 📅
+w: з+автра | ertaga | ⏭️
+w: вчер+а | kecha | ⏮️
+w: нед+еля | hafta | 🗓️
+s: Bugun dushanba. | Сег+одня понед+ельник. | з+автра вт+орник
+s: Ertaga juma. | З+автра п+ятница. | вчер+а субб+ота
+s: Men shanba kuni ishlayman. | Я раб+отаю в субб+оту. | субб+ота во
+qa: Как+ой сег+одня день? | Сег+одня сред+а. | Bugun qaysi kun? | Bugun chorshanba. | Сег+одня хорош+о.;Я раб+отаю.
+qa: Вы раб+отаете в воскрес+енье? | Нет, в воскрес+енье я д+ома. | Yakshanba kuni ishlaysizmi? | Yo'q, yakshanba kuni men uydaman. | Да, сег+одня п+ятница.;Нет, я из Москв+ы.
+
+@lesson l13 | Shahar va transport | Г+ород и тр+анспорт
+tip: Transportda yurish — **+еду**, piyoda — **ид+у**. **Я +еду на авт+обусе** — Avtobusda ketyapman («на» bilan, so'z oxiri **-е** bo'ladi). **на метр+о**, **на такс+и** — o'zgarmaydi.
+tip: Qayerga: **Я +еду на раб+оту** — Ishga ketyapman. **Я +еду дом+ой** — Uyga ketyapman.
+w: г+ород | shahar | 🏙️
+w: +улица | ko'cha | 🛣️
+w: авт+обус | avtobus | 🚌
+w: метр+о | metro | 🚇
+w: такс+и | taksi | 🚕
+w: п+оезд | poyezd | 🚆
+w: остан+овка | bekat | 🚏
+w: вокз+ал | vokzal | 🚉
+w: аэроп+орт | aeroport | ✈️
+w: +еду | ketyapman (transportda) | 🚘
+w: дом+ой | uyga | 🏡
+s: Men avtobusda ketyapman. | Я +еду на авт+обусе. | авт+обус ид+у
+s: Bekat qayerda? | Где остан+овка? | вокз+ал там
+s: Men uyga ketyapman. | Я +еду дом+ой. | д+ома на
+s: Metro qayerda? | Где метр+о? | такс+и здесь
+qa: Как вы +едете на раб+оту? | На метр+о. | Ishga nimada borasiz? | Metroda. | В понед+ельник.;Я из Москв+ы.
+qa: Где вокз+ал? | Вокз+ал там. | Vokzal qayerda? | Vokzal u yerda. | +Это авт+обус.;Я +еду дом+ой.
+
+@lesson l14 | Kasblar | Проф+ессии
+tip: Kasbni aytish: **Я стро+итель** — Men quruvchiman. Savol: **Кем вы раб+отаете?** — Kim bo'lib ishlaysiz?
+tip: Javobda kasb so'ziga **-ем / -ом** qo'shiladi: **Я раб+отаю вод+ителем** — Haydovchi bo'lib ishlayman. **Я раб+отаю курь+ером** — Kuryer bo'lib ishlayman.
+w: стро+итель | quruvchi | 👷
+w: вод+итель | haydovchi | 🚚
+w: врач | shifokor | 🩺
+w: уч+итель | o'qituvchi | 👨‍🏫
+w: продав+ец | sotuvchi | 🛒
+w: п+овар | oshpaz | 👨‍🍳
+w: эл+ектрик | elektrik | ⚡
+w: сант+ехник | santexnik | 🚰
+w: гр+узчик | yuk tashuvchi | 📦
+w: курь+ер | kuryer | 🛵
+w: раб+ота | ish | 💼
+s: Men quruvchiman. | Я стро+итель. | вод+итель он
+s: Mening akam haydovchi. | Мой брат вод+итель. | мо+я врач
+s: U (ayol) shifokor. | Он+а врач. | он п+овар
+s: Men kuryer bo'lib ishlayman. | Я раб+отаю курь+ером. | курь+ер раб+ота
+qa: Кем вы раб+отаете? | Я раб+отаю вод+ителем. | Kim bo'lib ishlaysiz? | Haydovchi bo'lib ishlayman. | Я раб+отаю в п+ятницу.;Он+а д+ома.
+qa: Ваш брат стро+итель? | Да, он стро+итель. | Akangiz quruvchimi? | Ha, u quruvchi. | Да, он+а врач.;Нет, я д+ома.
+
+@lesson l15 | Savollar | Вопр+осы
+tip: Savol so'zlari: **Кто?** — Kim? **Что?** — Nima? [shto] **Куд+а?** — Qayerga? **Когд+а?** — Qachon? **Почем+у?** — Nega? **Ск+олько?** — Qancha? **Как?** — Qanday?
+tip: Ruschada savolni ohang bilan ham beramiz: **Вы студ+ент?** — ovozni oxirgi so'zda ko'taring.
+w: кто | kim | 🧑
+w: что | nima | 📦
+w: куд+а | qayerga | 🧭
+w: когд+а | qachon | ⏰
+w: почем+у | nega | 🤔
+w: ск+олько | qancha, nechta | 🔢
+w: как | qanday | ❔
+w: как+ой | qanaqa, qaysi | 🧐
+w: отк+уда | qayerdan | 🌐
+w: зач+ем | nima uchun (maqsad) | 🎯
+s: Siz qayerga ketyapsiz? | Куд+а вы +едете? | где когд+а
+s: Bu nima? | Что +это? | кто как
+s: Bu qancha turadi? | Ск+олько +это ст+оит? | как+ой что
+s: Nega siz ishlamaysiz? | Почем+у вы не раб+отаете? | кто куд+а
+qa: Когд+а вы раб+отаете? | В понед+ельник и в ср+еду. | Qachon ishlaysiz? | Dushanba va chorshanba kunlari. | Я раб+отаю стро+ителем.;На метр+о.
+qa: Кто +это? | +Это мой друг Тим+ур. | Bu kim? | Bu mening do'stim Temur. | +Это мо+я кварт+ира.;Здесь.
+
+@lesson l16 | Xarid va pul | Пок+упки и д+еньги
+tip: Narx so'rash: **Ск+олько ст+оит?** — Qancha turadi? **+Это д+орого** — Bu qimmat. **+Это дёшево** — Bu arzon.
+tip: Pul: **рубль** — rubl. 5 dan ko'p bo'lsa — **рубл+ей**: **сто рубл+ей** — yuz rubl.
+tip: Xarid: **Д+айте, пож+алуйста, хлеб** — Iltimos, non bering.
+w: д+еньги | pul | 💵
+w: рубль | rubl | ₽
+w: д+орого | qimmat | 💎
+w: дёшево | arzon | 📉
+w: магаз+ин | do'kon | 🏪
+w: р+ынок | bozor | 🧺
+w: куп+ить | sotib olmoq | 🛍️
+w: д+айте | bering | 🤲
+w: сд+ача | qaytim | 💱
+w: к+арта | karta | 💳
+w: нал+ичные | naqd pul | 💶
+s: Bu juda qimmat. | +Это +очень д+орого. | дёшево ск+олько
+s: Iltimos, non bering. | Д+айте, пож+алуйста, хлеб. | куп+ить д+еньги
+s: Karta bilan bo'ladimi? | М+ожно к+артой? | к+арта нал+ичные
+s: Men bozorga ketyapman. | Я ид+у на р+ынок. | в магаз+ин
+qa: Ск+олько ст+оит хлеб? | Пятьдес+ят рубл+ей. | Non qancha turadi? | Ellik rubl. | +Это мой хлеб.;Да, пож+алуйста.
+qa: Нал+ичные +или к+арта? | К+арта, пож+алуйста. | Naqd pulmi yoki karta? | Karta, iltimos. | Сто рубл+ей.;Я ид+у на р+ынок.
+
+@lesson l17 | Sifatlar | Прилаг+ательные
+tip: Sifat ham so'zning jinsiga moslashadi: **больш+ой дом**, **больш+ая маш+ина**, **больш+ое окн+о**. Ko'plikda: **больш+ие дом+а**.
+tip: Qarama-qarshi juftlarni birga yodlang: **больш+ой — м+аленький**, **н+овый — ст+арый**, **тяжёлый — лёгкий**.
+w: больш+ой | katta | 🐘
+w: м+аленький | kichik | 🐭
+w: н+овый | yangi | ✨
+w: ст+арый | eski; qari | 🏚️
+w: хор+оший | yaxshi | 👍
+w: плох+ой | yomon | 👎
+w: крас+ивый | chiroyli | 🌸
+w: б+ыстрый | tez | 🐇
+w: м+едленный | sekin | 🐢
+w: тяжёлый | og'ir | 🏋️
+w: лёгкий | yengil; oson | 🎈
+s: Bu yangi mashina. | +Это н+овая маш+ина. | н+овый ст+арая
+s: Mening uyim katta. | Мой дом больш+ой. | больш+ая м+аленький
+s: Bu juda chiroyli shahar. | +Это +очень крас+ивый г+ород. | крас+ивая больш+ое
+s: Sumka og'ir. | С+умка тяжёлая. | тяжёлый лёгкая
+qa: В+аша кварт+ира больш+ая? | Нет, м+аленькая. | Kvartirangiz kattami? | Yo'q, kichik. | Нет, м+аленький.;Да, +это мой дом.
+qa: Как+ой +это г+ород? | +Очень крас+ивый! | Bu qanaqa shahar? | Juda chiroyli! | +Очень крас+ивая!;+Это мой брат.
+
+@lesson l18 | Foydali iboralar | Пол+езные фр+азы
+tip: Tushunmasangiz, uyalmang — so'rang: **Повтор+ите, пож+алуйста** — Iltimos, takrorlang. **Говор+ите м+едленнее** — Sekinroq gapiring.
+tip: **Я пл+охо говор+ю по-р+усски** — Ruschani yomon gapiraman. Bu iborani aytsangiz, odamlar sizga sekinroq va oddiyroq gapiradi.
+w: Я не поним+аю | Tushunmayman | 🤷
+w: Повтор+ите, пож+алуйста | Iltimos, takrorlang | 🔁
+w: Говор+ите м+едленнее | Sekinroq gapiring | 🐌
+w: Я пл+охо говор+ю по-р+усски | Ruschani yomon gapiraman | 💬
+w: Что +это зн+ачит? | Bu nimani anglatadi? | ❓
+w: Как по-р+усски...? | Ruschasi qanday? | 🇷🇺
+w: Помог+ите! | Yordam bering! | 🆘
+w: Ничег+о стр+ашного | Hechqisi yo'q | 😌
+w: Подожд+ите | Kuting | ✋
+w: Я не зн+аю | Bilmayman | 🙅
+w: Где туал+ет? | Hojatxona qayerda? | 🚻
+s: Kechirasiz, men tushunmayman. | Извин+ите, я не поним+аю. | зн+аю он
+s: Iltimos, sekinroq gapiring. | Говор+ите м+едленнее, пож+алуйста. | повтор+ите быстр+ее
+s: Men ruschani ozgina gapiraman. | Я немн+ого говор+ю по-р+усски. | пл+охо говор+ит
+qa: Вы поним+аете? | Нет, повтор+ите, пож+алуйста. | Tushunyapsizmi? | Yo'q, iltimos, takrorlang. | Да, пож+алуйста.;Где туал+ет?
+qa: Что +это зн+ачит? | Я не зн+аю. | Bu nimani anglatadi? | Bilmayman. | Хорош+о, спас+ибо.;На метр+о.

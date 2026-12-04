@@ -1,0 +1,246 @@
+# Units 9-10 (A2): real-life conversations, free talk
+@unit Hayotiy suhbatlar | A2 | l31 l32 l33 l34 l35 l36
+@unit Erkin muloqot | A2 | l37 l38
+
+@lesson l31 | Kafe va restoranda | В каф+е
+tip: Kafeda: **Мен+ю, пож+алуйста** — Menyuni bering, iltimos. Buyurtma: **Мне, пож+алуйста, суп и чай** — Menga sho'rva va choy, iltimos.
+tip: Hisob: **Счёт, пож+алуйста** — Hisobni bering. **М+ожно к+артой?** — Karta bilan to'lasa bo'ladimi?
+w: мен+ю | menyu | 🗒️
+w: офици+ант | ofitsiant | 💁
+w: счёт | hisob (to'lov) | 🧾
+w: заказ+ать | buyurtma bermoq | 🛎️
+w: сал+ат | salat | 🥗
+w: к+урица | tovuq go'shti | 🍗
+w: р+ыба | baliq | 🐟
+w: вк+усно | mazali | 😋
+w: дес+ерт | desert, shirinlik | 🍰
+w: стак+ан | stakan | 🥃
+w: Мне, пож+алуйста... | Menga, iltimos... | 🙋‍♀️
+s: Menyuni bering, iltimos. | Мен+ю, пож+алуйста. | счёт сал+ат
+s: Menga salat va tovuq, iltimos. | Мне сал+ат и к+урицу, пож+алуйста. | к+урица мен+я
+s: Hammasi juda mazali edi. | Всё б+ыло +очень вк+усно. | был+а вк+усный
+s: Bir stakan suv bering, iltimos. | Д+айте стак+ан вод+ы, пож+алуйста. | вод+а стак+ана
+qa: Что вы б+удете зак+азывать? | Мне суп и чай, пож+алуйста. | Nima buyurtma qilasiz? | Menga sho'rva va choy, iltimos. | Счёт, пож+алуйста.;+Очень вк+усно!
+qa: Вам понр+авилось? | Да, всё б+ыло +очень вк+усно! | Sizga yoqdimi? | Ha, hammasi juda mazali edi! | Да, я з+автракаю.;Нет, я не зн+аю.
+qa: Как вы б+удете плат+ить? | К+артой. | Qanday to'laysiz? | Karta bilan. | Сто рубл+ей.;Мне чай.
+who: Ofitsiant | Mijoz
+d: A | Здр+авствуйте! Вот мен+ю. | Assalomu alaykum! Mana menyu.
+d: B | Спас+ибо. Мне, пож+алуйста, суп и плов. | Rahmat. Menga sho'rva va palov, iltimos.
+d: A | Что вы б+удете пить? | Nima ichasiz?
+d: B | Зелёный чай, пож+алуйста. | Ko'k choy, iltimos.
+d: A | Хорош+о. Что-ниб+удь ещё? | Yaxshi. Yana biror narsa?
+d: B | Нет, спас+ибо. Счёт, пож+алуйста. | Yo'q, rahmat. Hisobni bering, iltimos.
+d: A | Вот, пож+алуйста. Шестьс+от рубл+ей. | Marhamat. Olti yuz rubl.
+
+@lesson l32 | Do'konda xarid | В магаз+ине
+tip: Do'konda: **Д+айте, пож+алуйста, килогр+амм +яблок** — Iltimos, bir kilo olma bering. **Что-ниб+удь ещё?** — Yana biror narsa?
+tip: Kassada: **Пак+ет н+ужен?** — Paket kerakmi? **Чек н+ужен?** — Chek kerakmi?
+tip: Miqdor: **килогр+амм**, **литр**, **бут+ылка** (shisha), **п+ачка** (pachka), **дес+яток** я+иц (o'nta tuxum).
+w: килогр+амм | kilogramm | ⚖️
+w: литр | litr | 🫙
+w: пак+ет | paket | 👜
+w: чек | chek | 📃
+w: бут+ылка | shisha (idish) | 🍾
+w: п+ачка | pachka | 📦
+w: ск+идка | chegirma | 🏷️
+w: к+асса | kassa | 💰
+w: св+ежий | yangi (taom haqida) | 🌿
+w: +яйца | tuxum | 🥚
+w: +овощи | sabzavotlar | 🥦
+s: Bir kilo olma bering, iltimos. | Д+айте, пож+алуйста, килогр+амм +яблок. | +яблоко литр
+s: Paket kerakmi? | Пак+ет н+ужен? | нужн+а чек
+s: Bugun chegirma bormi? | Сег+одня есть ск+идка? | нет к+асса
+s: Kassa qayerda? | Где к+асса? | пак+ет здесь
+s: Menga bir shisha suv kerak. | Мне нужн+а бут+ылка вод+ы. | н+ужен вод+а
+qa: Пак+ет н+ужен? | Да, од+ин, пож+алуйста. | Paket kerakmi? | Ha, bitta, iltimos. | Нет, сег+одня п+ятница.;Да, +это к+асса.
+qa: Ск+олько ст+оят +яйца? | Сто дв+адцать рубл+ей дес+яток. | Tuxum qancha turadi? | O'ntasi bir yuz yigirma rubl. | Од+ин килогр+амм.;Да, св+ежие.
+qa: +Это св+ежий хлеб? | Да, сег+одняшний. | Bu yangi nonmi? | Ha, bugungi. | Нет, он б+елый.;Да, +это пак+ет.
+who: Sotuvchi | Xaridor
+d: A | Здр+авствуйте! Что вам? | Assalomu alaykum! Sizga nima kerak?
+d: B | Д+айте, пож+алуйста, хлеб и литр молок+а. | Iltimos, non va bir litr sut bering.
+d: A | Что-ниб+удь ещё? | Yana biror narsa?
+d: B | Да, дес+яток я+иц. Ск+олько всё ст+оит? | Ha, o'nta tuxum. Hammasi qancha turadi?
+d: A | Тр+иста дв+адцать рубл+ей. Пак+ет н+ужен? | Uch yuz yigirma rubl. Paket kerakmi?
+d: B | Нет, спас+ибо. М+ожно к+артой? | Yo'q, rahmat. Karta bilan bo'ladimi?
+d: A | Да, кон+ечно. | Ha, albatta.
+
+@lesson l33 | Shifokorda | У врач+а
+tip: Nima og'riyotganini aytish: **У мен+я бол+ит голов+а** — Boshim og'riyapti. **У мен+я бол+ит жив+от** — Qornim og'riyapti.
+tip: **У мен+я температ+ура** — Isitmam bor. **Мне пл+охо** — Ahvolim yomon.
+tip: Shoshilinch yordam: **103** yoki **112** raqamiga qo'ng'iroq qiling. **В+ызовите ск+орую!** — Tez yordam chaqiring!
+w: голов+а | bosh | 🙆
+w: жив+от | qorin | 🤢
+w: зуб | tish | 🦷
+w: г+орло | tomoq | 😷
+w: бол+ит | og'riyapti | 🤕
+w: температ+ура | isitma, harorat | 🌡️
+w: лек+арство | dori | 💉
+w: рец+епт | retsept | 📄
+w: б+олен | kasalman (erkak) | 🤒
+w: к+ашель | yo'tal | 😮
+w: ск+орая п+омощь | tez yordam | 🚑
+s: Boshim og'riyapti. | У мен+я бол+ит голов+а. | бол+ят зуб
+s: Menda isitma bor. | У мен+я температ+ура. | есть б+олен
+s: Tishim og'riyapti. | У мен+я бол+ит зуб. | бол+ят голов+а
+s: Iltimos, tez yordam chaqiring! | В+ызовите ск+орую п+омощь! | ск+орая п+омощи
+qa: Что у вас бол+ит? | У мен+я бол+ит г+орло. | Sizda nima og'riyapti? | Tomog'im og'riyapti. | У мен+я есть маш+ина.;Я раб+отаю здесь.
+qa: У вас есть температ+ура? | Да, тр+идцать в+осемь. | Isitmangiz bormi? | Ha, o'ttiz sakkiz. | Да, у мен+я есть п+аспорт.;Нет, у мен+я бол+ит.
+qa: Как вы себ+я ч+увствуете? | Сег+одня л+учше, спас+ибо. | O'zingizni qanday his qilyapsiz? | Bugun yaxshiroq, rahmat. | Сег+одня п+ятница.;Я раб+отаю врач+ом.
+who: Shifokor | Bemor
+d: A | Здр+авствуйте! На что ж+алуетесь? | Assalomu alaykum! Nimadan shikoyat qilyapsiz?
+d: B | У мен+я бол+ит голов+а и г+орло. | Boshim va tomog'im og'riyapti.
+d: A | Температ+ура есть? | Isitma bormi?
+d: B | Да, тр+идцать в+осемь. | Ha, o'ttiz sakkiz.
+d: A | Вот рец+епт. П+ейте лек+арство три р+аза в день. | Mana retsept. Dorini kuniga uch marta iching.
+d: B | Спас+ибо, д+октор! | Rahmat, doktor!
+
+@lesson l34 | Telefonda gaplashish | По телеф+ону
+tip: Telefonda: **Алл+о!** — Allo! **Сл+ушаю** — Eshitaman (qo'ng'iroqqa javob berganda). **М+ожно Анв+ара?** — Anvarni chaqirib bera olasizmi?
+tip: **Вас пл+охо сл+ышно** — Sizni yomon eshityapman. **Я вам перезвон+ю** — Sizga qayta qo'ng'iroq qilaman. **Я з+анят** — Bandman (erkak), **Я занят+а** — (ayol).
+w: алл+о | allo | 📞
+w: сл+ушаю | eshitaman | 👂
+w: перезвон+ю | qayta qo'ng'iroq qilaman | 🔄
+w: н+омер | raqam | #️⃣
+w: сообщ+ение | xabar (SMS) | ✉️
+w: сл+ышно | eshitiladi | 🔊
+w: з+анят | band (erkak) | 📵
+w: напиш+ите | yozing | 📝
+w: позов+ите | chaqiring | 📣
+w: Вы ош+иблись н+омером | Noto'g'ri raqam terdingiz | ❎
+s: Allo, eshitaman. | Алл+о, сл+ушаю. | сл+ышно сл+ушает
+s: Sizni yomon eshityapman. | Вас пл+охо сл+ышно. | хорош+о вам
+s: Men sizga keyinroq qayta qo'ng'iroq qilaman. | Я вам перезвон+ю п+озже. | перезвон+ил р+аньше
+s: Raqamingiz qanaqa? | Как+ой у вас н+омер? | как+ая мой
+s: Menga xabar yozing. | Напиш+ите мне сообщ+ение. | позов+ите мен+я
+qa: Алл+о! М+ожно Анв+ара? | Сейч+ас позов+у. | Allo! Anvarni chaqirib bera olasizmi? | Hozir chaqiraman. | Сег+одня понед+ельник.;Да, я б+олен.
+qa: Вы м+ожете говор+ить? | Извин+ите, я сейч+ас з+анят. | Gaplasha olasizmi? | Kechirasiz, hozir bandman. | Да, я говор+ю по-р+усски.;Я ош+ибся н+омером.
+qa: Вас пл+охо сл+ышно! | Извин+ите, я перезвон+ю. | Sizni yomon eshityapman! | Kechirasiz, qayta qo'ng'iroq qilaman. | Спас+ибо, хорош+о.;Мой н+омер — пять.
+who: Olga | Anvar
+d: A | Алл+о, сл+ушаю. | Allo, eshitaman.
+d: B | Здр+авствуйте! +Это Анв+ар. М+ожно +Ольгу? | Assalomu alaykum! Bu Anvar. Olgani chaqirib bera olasizmi?
+d: A | +Это я. Прив+ет, Анв+ар! | Bu menman. Salom, Anvar!
+d: B | +Ольга, ты м+ожешь з+автра раб+отать? | Olga, ertaga ishlay olasanmi?
+d: A | Извин+и, сейч+ас пл+охо сл+ышно. Я перезвон+ю. | Kechir, hozir yomon eshitilyapti. Qayta qo'ng'iroq qilaman.
+d: B | Хорош+о, жду. | Yaxshi, kutaman.
+
+@lesson l35 | Ish va maosh | Раб+ота и зарпл+ата
+tip: Ish qidirish: **Я ищ+у раб+оту** — Ish qidiryapman. **У мен+я есть +опыт** — Tajribam bor.
+tip: Shartlarni so'rash: **Ск+олько вы пл+атите?** — Qancha to'laysiz? **Когд+а зарпл+ата?** — Maosh qachon? **Как+ой гр+афик?** — Ish tartibi qanaqa?
+tip: Muhim: ishni boshlashdan oldin **догов+ор** (shartnoma) tuzishni so'rang.
+w: ищ+у раб+оту | ish qidiryapman | 🔎
+w: зарпл+ата | maosh | 💸
+w: нач+альник | boshliq | 👔
+w: догов+ор | shartnoma | 🖊️
+w: гр+афик | ish tartibi (grafik) | 🗓️
+w: см+ена | smena | 🔃
+w: +опыт | tajriba | 🎖️
+w: выходн+ой | dam olish kuni | 🛌
+w: бриг+ада | brigada | 👷‍♂️
+w: ав+анс | avans | 💵
+w: докум+енты | hujjatlar | 📁
+s: Men ish qidiryapman. | Я ищ+у раб+оту. | раб+ота +ищет
+s: Maosh qachon? | Когд+а зарпл+ата? | ск+олько где
+s: Menda qurilishda tajriba bor. | У мен+я есть +опыт на стр+ойке. | +опыта стр+ойка
+s: Shanba — dam olish kuni. | Субб+ота — выходн+ой. | раб+ота понед+ельник
+s: Biz ikki smenada ishlaymiz. | Мы раб+отаем в две см+ены. | см+ена раб+отаю
+qa: У вас есть +опыт раб+оты? | Да, я раб+отал стро+ителем пять лет. | Ish tajribangiz bormi? | Ha, besh yil quruvchi bo'lib ishlaganman. | Да, у мен+я есть д+ети.;Нет, я не зн+аю.
+qa: Ск+олько вы пл+атите? | Шестьдес+ят т+ысяч в м+есяц. | Qancha to'laysiz? | Oyiga oltmish ming. | Шесть час+ов.;Я плач+у к+артой.
+qa: Где в+аши докум+енты? | Вот п+аспорт и пат+ент. | Hujjatlaringiz qayerda? | Mana pasport va patent. | Я ищ+у раб+оту.;Сег+одня выходн+ой.
+who: Kadrlar xodimi | Ishchi
+d: A | Здр+авствуйте! Вы +ищете раб+оту? | Assalomu alaykum! Ish qidiryapsizmi?
+d: B | Да. Я стро+итель, у мен+я есть +опыт. | Ha. Men quruvchiman, tajribam bor.
+d: A | Как+ие у вас докум+енты? | Qanday hujjatlaringiz bor?
+d: B | П+аспорт, пат+ент и регистр+ация. | Pasport, patent va registratsiya.
+d: A | Хорош+о. Раб+ота с понед+ельника. Зарпл+ата к+аждую нед+елю. | Yaxshi. Ish dushanbadan. Maosh har hafta.
+d: B | Отл+ично! Спас+ибо! | Zo'r! Rahmat!
+
+@lesson l36 | Sayohat: aeroport va mehmonxona | Путеш+ествие
+tip: Aeroportda: **Где регистр+ация на рейс?** — Reysga ro'yxatdan o'tish qayerda? **Мой рейс в Москв+у** — Mening reysim Moskvaga.
+tip: Mehmonxonada: **У мен+я заброн+ирован н+омер** — Menga xona band qilingan. **Ск+олько ст+оит н+омер на ночь?** — Bir kechalik xona qancha?
+w: рейс | reys | 🛬
+w: п+аспортный контр+оль | pasport nazorati | 🛂
+w: баг+аж | bagaj, yuk | 🎒
+w: чемод+ан | chamadon | 🧳
+w: гост+иница | mehmonxona | 🏨
+w: пос+адка | samolyotga chiqish | 🎟️
+w: в+ыход | chiqish | 🚪
+w: заброн+ировать | band qilmoq (bron) | 📌
+w: там+ожня | bojxona | 🛃
+w: обм+ен вал+юты | valyuta ayirboshlash | 💱
+s: Mening reysim Moskvaga. | Мой рейс в Москв+у. | Москв+а мо+я
+s: Mehmonxona qayerda? | Где гост+иница? | куд+а гост+иницы
+s: Men xona band qilmoqchiman. | Я хоч+у заброн+ировать н+омер. | х+очет н+омера
+s: Mening chamadonim qayerda? | Где мой чемод+ан? | мо+я баг+аж
+qa: Ваш п+аспорт, пож+алуйста. | Вот, пож+алуйста. | Pasportingiz, iltimos. | Mana, marhamat. | Мой рейс в Москв+у.;Нет, спас+ибо.
+qa: Ск+олько ст+оит н+омер на ночь? | Три т+ысячи рубл+ей. | Bir kechalik xona qancha turadi? | Uch ming rubl. | В три час+а.;На тр+етьем этаж+е.
+qa: Где пос+адка на рейс? | В+ыход н+омер пять. | Reysga chiqish qayerda? | Besh raqamli chiqish. | В пять час+ов.;Чемод+ан здесь.
+who: Administrator | Mehmon
+d: A | Д+обрый в+ечер! Чем мог+у пом+очь? | Xayrli kech! Qanday yordam bera olaman?
+d: B | Д+обрый в+ечер! У мен+я заброн+ирован н+омер. | Xayrli kech! Menga xona band qilingan.
+d: A | В+аша фам+илия? | Familiyangiz?
+d: B | Кар+имов. Вот мой п+аспорт. | Karimov. Mana pasportim.
+d: A | Спас+ибо. Ваш н+омер — тр+иста пять. Вот ключ. | Rahmat. Xonangiz — uch yuz beshinchi. Mana kalit.
+d: B | Спас+ибо! А во ск+олько з+автрак? | Rahmat! Nonushta soat nechada?
+d: A | С сем+и до десят+и. | Yettidan o'ngacha.
+
+@lesson l37 | Bo'sh vaqt va qiziqishlar | Своб+одное вр+емя
+tip: Qiziqish haqida: **Я любл+ю футб+ол** — Futbolni yaxshi ko'raman. **Мне нр+авится м+узыка** — Menga musiqa yoqadi.
+tip: **Что вы д+елаете в своб+одное вр+емя?** — Bo'sh vaqtingizda nima qilasiz?
+tip: Taklif qilish: **Дав+ай пойдём в кин+о!** — Kel, kinoga boramiz! Javob: **Дав+ай!** — Ketdik!
+w: своб+одное вр+емя | bo'sh vaqt | 🎈
+w: футб+ол | futbol | ⚽
+w: м+узыка | musiqa | 🎵
+w: кин+о | kino | 🎬
+w: спорт | sport | 🤸
+w: нр+авится | yoqadi | 😍
+w: дав+ай | kel, qani | 🤙
+w: гул+ять | sayr qilmoq | 🚶
+w: фильм | film | 🎞️
+w: кн+ига | kitob | 📚
+w: рыб+алка | baliq ovi | 🎣
+s: Menga futbol yoqadi. | Мне нр+авится футб+ол. | нр+авятся мен+я
+s: Bo'sh vaqtimda men kitob o'qiyman. | В своб+одное вр+емя я чит+аю кн+иги. | чит+ает кн+ига
+s: Kel, kinoga boramiz! | Дав+ай пойдём в кин+о! | ид+у на
+s: Dam olish kunlari biz parkda sayr qilamiz. | В выходн+ые мы гул+яем в п+арке. | гул+ять парк
+qa: Что вы д+елаете в своб+одное вр+емя? | Я игр+аю в футб+ол. | Bo'sh vaqtingizda nima qilasiz? | Futbol o'ynayman. | Я раб+отаю на стр+ойке.;В п+ятницу.
+qa: Вам нр+авится +этот фильм? | Да, +очень! | Sizga bu film yoqyaptimi? | Ha, juda! | Да, +это кн+ига.;Нет, я не б+олен.
+qa: Дав+ай пойдём в парк! | Дав+ай! Во ск+олько? | Kel, parkka boramiz! | Ketdik! Soat nechada? | Я был в п+арке.;Нет, +это мой парк.
+who: Dilnoza | Sardor
+d: A | Сард+ор, что ты д+елаешь в субб+оту? | Sardor, shanba kuni nima qilyapsan?
+d: B | Пок+а не зн+аю. А что? | Hali bilmayman. Nima edi?
+d: A | Дав+ай пойдём в кин+о! Там н+овый фильм. | Kel, kinoga boramiz! U yerda yangi film bor.
+d: B | Хор+ошая ид+ея! Во ск+олько? | Yaxshi fikr! Soat nechada?
+d: A | В шесть час+ов в+ечера. | Kechki soat oltida.
+d: B | Отл+ично! До субб+оты! | Zo'r! Shanbagacha!
+
+@lesson l38 | Fikr va his-tuyg'ular | Мн+ения и ч+увства
+tip: Fikr bildirish: **Я д+умаю, что...** — Menimcha, ... **По-м+оему, ...** — Mening fikrimcha, ...
+tip: His-tuyg'u: **Мне гр+устно** — Xafaman. **Мне ск+учно** — Zerikdim. **Мне интер+есно** — Menga qiziq.
+tip: Rozi bo'lish: **Я согл+асен** (erkak) / **Я согл+асна** (ayol) — Roziman. **Вы пр+авы** — Siz haqsiz.
+w: д+умаю | o'ylayman | 🤔
+w: по-м+оему | menimcha | 💭
+w: согл+асен | roziman (erkak) | 🤝
+w: гр+устно | g'amgin, xafa | 😢
+w: ск+учно | zerikarli | 🥱
+w: интер+есно | qiziq | 🤩
+w: сч+астлив | baxtli (erkak) | 😊
+w: злой | jahldor | 😠
+w: бо+юсь | qo'rqaman | 😨
+w: н+ервничаю | asabiylashyapman | 😬
+w: прав | haq (erkak) | ✔️
+s: Menimcha, bu yaxshi fikr. | По-м+оему, +это хор+ошая ид+ея. | мой хор+оший
+s: Men roziman (erkak). | Я согл+асен. | согл+асна не
+s: Menga zerikarli. | Мне ск+учно. | мен+я ск+учный
+s: Menimcha, bu qiziq. | Я д+умаю, что +это интер+есно. | д+умает как
+s: Siz haqsiz. | Вы пр+авы. | прав ты
+qa: Как вы д+умаете, +это хорош+о? | Да, я д+умаю, что +это хорош+о. | Sizningcha, bu yaxshimi? | Ha, menimcha bu yaxshi. | Да, я ум+ею.;Нет, +это мой брат.
+qa: Почем+у ты гр+устный? | Я скуч+аю по д+ому. | Nega xafasan? | Uyni sog'indim. | Я был д+ома.;Мне +очень в+есело.
+qa: Ты согл+асен? | Да, ты прав. | Rozimisan? | Ha, sen haqsan. | Да, я бо+юсь.;Нет, мне ск+учно.
+who: Madina | Rustam
+d: A | Руст+ам, как теб+е н+овая раб+ота? | Rustam, yangi ishing qalay?
+d: B | Интер+есно, но тр+удно. Я н+ервничаю. | Qiziq, lekin qiyin. Asabiylashyapman.
+d: A | Не волн+уйся! По-м+оему, у теб+я всё пол+учится. | Xavotir olma! Menimcha, hammasi sening qo'lingdan keladi.
+d: B | Спас+ибо! Я т+оже так д+умаю. | Rahmat! Men ham shunday o'ylayman.
+d: A | Я р+ада за теб+я. | Sen uchun xursandman.
+d: B | А ты? Как дел+а? | Sen-chi? Ishlaring qalay?
+d: A | Всё хорош+о, я сч+астлива! | Hammasi yaxshi, men baxtliman!

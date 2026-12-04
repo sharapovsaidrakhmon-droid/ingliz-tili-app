@@ -1,0 +1,54 @@
+# Alphabet: letter | reading of the name | example (stress with +) | example reading (~ = automatic) | Uzbek | emoji
+# The voice reads the Russian letter name from NAMES in tools/make_audio.py, then the example.
+@abc
+А | a | арб+уз | ~ | tarvuz | 🍉
+Б | be | бан+ан | ~ | banan | 🍌
+В | ve | вод+а | ~ | suv | 💧
+Г | ge | гриб | ~ | qo‘ziqorin | 🍄
+Д | de | дом | ~ | uy | 🏠
+Е | ye | ед+а | ~ | ovqat | 🍲
+Ё | yo | ёж | ~ | tipratikan | 🦔
+Ж | je | жук | ~ | qo‘ng‘iz | 🪲
+З | ze | зонт | ~ | soyabon | ☂️
+И | i | игр+а | ~ | o‘yin | 🎮
+Й | i krAtkaye | й+огурт | ~ | yogurt | 🥣
+К | ka | кот | ~ | mushuk | 🐱
+Л | el' | лук | ~ | piyoz | 🧅
+М | em | мяч | ~ | to‘p | ⚽
+Н | en | нос | ~ | burun | 👃
+О | o | окн+о | ~ | deraza | 🪟
+П | pe | письм+о | ~ | xat | ✉️
+Р | er | р+ыба | ~ | baliq | 🐟
+С | es | сыр | ~ | pishloq | 🧀
+Т | te | торт | ~ | tort | 🎂
+У | u | +утка | ~ | o‘rdak | 🦆
+Ф | ef | ф+ото | ~ | surat | 📷
+Х | xa | хлеб | ~ | non | 🍞
+Ц | tse | цвет+ок | ~ | gul | 🌸
+Ч | che | чай | ~ | choy | 🍵
+Ш | sha | шк+ола | ~ | maktab | 🏫
+Щ | sh'a | щи | ~ | karam sho‘rva | 🥣
+Ъ | tvyOrdыy znak | подъ+езд | ~ | podyezd (kirish yo‘lagi) | 🚪
+Ы | ы | м+ыло | ~ | sovun | 🧼
+Ь | myAxkiy znak | соль | ~ | tuz | 🧂
+Э | e | +это | ~ | bu | 👉
+Ю | yu | +юбка | ~ | yubka | 👗
+Я | ya | +яблоко | ~ | olma | 🍎
+
+# Hard sounds: title | Uzbek explanation | examples "ru ~ uz" separated by ;
+@sound Urg‘u — eng muhim qoida | Har bir so‘zda bitta bo‘g‘in kuchliroq aytiladi — bu urg‘u. Ilovada u harf ustidagi belgi bilan (приве́т) va o‘qilishda katta harf bilan ko‘rsatiladi: [privEt]. Urg‘u ma’noni o‘zgartiradi: за́мок — qal’a, замо́к — qulf. | за́мок ~ qal’a ; замо́к ~ qulf ; мука́ ~ un ; му́ка ~ azob
+@sound Urg‘usiz «o» — «a» bo‘lib eshitiladi | Urg‘u tushmagan «о» harfi «a» deb o‘qiladi. Shuning uchun молоко́ — [malakO], хорошо́ — [xarashO]. Yozilishi «o», aytilishi «a»! | молок+о ~ sut ; хорош+о ~ yaxshi ; вод+а ~ suv ; окн+о ~ deraza
+@sound ы — o‘zbek tilida yo‘q tovush | Tilni orqaga torting va «i» deyishga harakat qiling — lablar tabassumdagidek cho‘zilmaydi. «i» deb aytsangiz, so‘zning ma’nosi o‘zgarishi mumkin: был (edi) — бил (urdi). O‘qilishda bu tovush ы bilan yoziladi. | ты ~ sen ; мы ~ biz ; вы ~ siz ; сыр ~ pishloq ; был ~ edi
+@sound ь — yumshatish belgisi | ь harfi o‘zi o‘qilmaydi, oldingi undoshni yumshatadi — tilning o‘rtasini tanglayga yaqinlashtiring. O‘qilishda u apostrof bilan ko‘rsatiladi: мать — [mat']. Solishtiring: брат (aka-uka) va брать (olmoq). | мать ~ ona ; день ~ kun ; соль ~ tuz ; брат ~ aka, uka ; брать ~ olmoq
+@sound е, ё, ю, я — ikki tovushli harflar | So‘z boshida va unli harfdan keyin bu harflar «y» bilan o‘qiladi: я — [ya], ёж — [yosh]. Undoshdan keyin esa undoshni yumshatadi: нет, люблю́, мя́со. ё doim urg‘uli bo‘ladi. | +яблоко ~ olma ; ёж ~ tipratikan ; любл+ю ~ yaxshi ko‘raman ; м+ясо ~ go‘sht
+@sound ж, ш, ц — doim qattiq | Bu harflardan keyin «и» ham «ы» bo‘lib eshitiladi: жить — [jыt'], маши́на — [mashЫna]. Ж — o‘zbekcha «jurnal»dagi j, Ш — sh, Ц — ts. | жить ~ yashamoq ; маш+ина ~ mashina ; цирк ~ sirk ; +улица ~ ko‘cha
+@sound Щ va Ч — yumshoq tovushlar | Щ — uzunroq va yumshoq «sh»: [sh']. Ч — o‘zbekcha «ch», lekin yumshoqroq. | щи ~ karam sho‘rva ; ещё ~ yana ; чай ~ choy ; ч+исло ~ son
+@sound So‘z oxirida jarangsiz | So‘z oxirida б, в, г, д, ж, з jarangsizlanadi: хлеб — [xlep], друг — [druk], глаз — [glas]. O‘zbek tilida ham shunday: «kitob» ko‘pincha «kitop» eshitiladi. | хлеб ~ non ; друг ~ do‘st ; глаз ~ ko‘z ; нож ~ pichoq
+
+@shop
+free | 10
+tg | https://t.me/+14xYpjFw0Hs3NDUy
+tgName | AI_ÕQUVCHI
+bot | https://ingliz-obuna-bot.ingliz-noldan.workers.dev
+price_m | 25000
+price_y | 200000

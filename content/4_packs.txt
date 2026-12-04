@@ -1,0 +1,288 @@
+# Word packs: 16 words, 4 sentences, 2 replies each. "@pack p1 l10" = opens after lesson l10.
+
+@pack p1 l10 | Uy jihozlari va xonalar | М+ебель и к+омнаты
+tip: Xonalar: **сп+альня** — yotoqxona, **к+ухня** — oshxona, **в+анная** — vannaxona, **гост+иная** — mehmonxona (uydagi xona).
+tip: Joy: **на** — ustida, **под** — tagida, **в** — ichida. **Л+ампа на стол+е** — Chiroq stol ustida.
+w: сп+альня | yotoqxona | 🛏️
+w: к+ухня | oshxona | 🍳
+w: в+анная | vannaxona | 🛁
+w: гост+иная | mehmonxona (xona) | 🖼️
+w: див+ан | divan | 🛋️
+w: шкаф | shkaf | 🗄️
+w: л+ампа | chiroq | 💡
+w: ковёр | gilam | 🧶
+w: з+еркало | ko'zgu, oyna | 🪞
+w: холод+ильник | muzlatgich | 🧊
+w: стир+альная маш+ина | kir yuvish mashinasi | 🧺
+w: пол | pol | 🟫
+w: потол+ок | ship (xonaning) | 🔝
+w: стен+а | devor | 🧱
+w: эт+аж | qavat | 🏢
+w: л+естница | zinapoya | 🪜
+s: Chiroq stol ustida. | Л+ампа на стол+е. | под в
+s: Mushuk divan tagida. | К+ошка под див+аном. | на див+ан
+s: Oshxonada katta muzlatgich bor. | На к+ухне есть больш+ой холод+ильник. | в больш+ая
+s: Men to'rtinchi qavatda yashayman. | Я жив+у на четвёртом этаж+е. | эт+аж в
+qa: Где л+ампа? | Он+а на стол+е. | Chiroq qayerda? | U stol ustida. | +Это л+ампа.;Он на стол+е.
+qa: Ск+олько к+омнат в в+ашей кварт+ире? | Две к+омнаты и к+ухня. | Kvartirangizda nechta xona bor? | Ikkita xona va oshxona. | На тр+етьем этаж+е.;Да, есть к+ухня.
+
+@pack p2 l11 | Oshxona va taomlar | К+ухня и бл+юда
+tip: Ovqat pishirish: **вар+ить** — qaynatib pishirmoq, **ж+арить** — qovurmoq, **р+езать** — to'g'ramoq.
+tip: Idishlar: **тар+елка** — likopcha, **л+ожка** — qoshiq, **в+илка** — sanchqi, **нож** — pichoq.
+w: тар+елка | likopcha, tarelka | 🍽️
+w: л+ожка | qoshiq | 🥄
+w: в+илка | sanchqi | 🍴
+w: нож | pichoq | 🔪
+w: кастр+юля | kastryulya | 🥘
+w: сковород+а | tova | 🍳
+w: вар+ить | qaynatmoq, pishirmoq | ♨️
+w: ж+арить | qovurmoq | 🔥
+w: р+езать | to'g'ramoq, kesmoq | 🥒
+w: соль | tuz | 🧂
+w: м+асло | yog' | 🧈
+w: рис | guruch | 🍚
+w: лук | piyoz | 🧅
+w: морк+овь | sabzi | 🥕
+w: карт+ошка | kartoshka | 🥔
+w: ч+ашка | piyola, chashka | ☕
+s: Men palov pishiryapman. | Я гот+овлю плов. | гот+овит пл+ова
+s: Piyoz va sabzini to'g'rang. | Нар+ежьте лук и морк+овь. | р+езать м+асло
+s: Iltimos, menga qoshiq bering. | Д+айте мне л+ожку, пож+алуйста. | л+ожка в+илка
+s: Biz guruch qaynatyapmiz. | Мы в+арим рис. | вар+ить р+иса
+qa: Что вы гот+овите? | Я гот+овлю плов. | Nima pishiryapsiz? | Palov pishiryapman. | Я ем плов.;На к+ухне.
+qa: Где нож? | Нож в +ящике. | Pichoq qayerda? | Pichoq tortmada. | Нож +очень +острый.;Я р+ежу лук.
+
+@pack p3 l13 | Tana a'zolari | Т+ело
+tip: Shifokorga borganda kerak bo'ladi: **У мен+я бол+ит спин+а** — Belim og'riyapti.
+tip: Ko'plikda **бол+ят**: **У мен+я бол+ят н+оги** — Oyoqlarim og'riyapti.
+w: рук+а | qo'l | ✋
+w: ног+а | oyoq | 🦵
+w: спин+а | bel, orqa | 🧍‍♂️
+w: глаз | ko'z | 👁️
+w: +ухо | quloq | 👂
+w: нос | burun | 👃
+w: рот | og'iz | 👄
+w: лиц+о | yuz | 🙂
+w: в+олосы | soch | 💇
+w: ш+ея | bo'yin | 🦒
+w: плеч+о | yelka | 💪
+w: п+алец | barmoq | ☝️
+w: с+ердце | yurak | 🫀
+w: кол+ено | tizza | 🦿
+w: грудь | ko'krak | 🫁
+w: к+ожа | teri | 🖐️
+s: Belim og'riyapti. | У мен+я бол+ит спин+а. | бол+ят ног+а
+s: Oyoqlarim og'riyapti. | У мен+я бол+ят н+оги. | бол+ит ног+а
+s: Uning ko'zlari ko'k. | У неё с+иние глаз+а. | с+иний глаз
+s: Qo'llaringizni yuving. | Пом+ойте р+уки. | рук+а мыть
+qa: Что у вас бол+ит? | У мен+я бол+ит спин+а. | Sizda nima og'riyapti? | Belim og'riyapti. | У мен+я есть спин+а.;Я бо+юсь.
+qa: Как+ого цв+ета у неё в+олосы? | Чёрные. | Uning sochi qanaqa rangda? | Qora. | Дл+инные.;Да, у неё.
+
+@pack p4 l14 | Qurilish asboblari | Инструм+енты
+tip: Ishda asbob so'rash: **Дай молот+ок** — Bolg'ani ber. **Под+айте, пож+алуйста, отвёртку** — Iltimos, otvyortkani uzating.
+tip: Diqqat: do'stona — **дай**, hurmat bilan — **д+айте**. Ruscha qurilish so'zlarining ko'pi o'zbek ustalariga tanish — endi ularni to'g'ri aytishni o'rganamiz.
+w: молот+ок | bolg'a | 🔨
+w: отвёртка | otvyortka | 🪛
+w: дрель | drel | 🌀
+w: перфор+атор | perforator | ⚒️
+w: пил+а | arra | 🪚
+w: гвоздь | mix | 📍
+w: шур+уп | shurup | 🔩
+w: рул+етка | ruletka (o'lchov lentasi) | 📏
+w: +уровень | uroven (tekislik o'lchagich) | 📐
+w: стрем+янка | stremyanka (yig'ma narvon) | 🪜
+w: лоп+ата | belkurak | ⛏️
+w: ведр+о | chelak | 🪣
+w: плоског+убцы | ombir | 🗜️
+w: кисть | mo'yqalam (bo'yoq cho'tkasi) | 🖌️
+w: к+аска | kaska | ⛑️
+w: г+аечный ключ | gayka kalit | 🔧
+s: Bolg'ani ber. | Дай молот+ок. | д+айте молотк+а
+s: Iltimos, menga otvyortkani uzating. | Под+айте, пож+алуйста, отвёртку. | под+ай отвёртка
+s: Menga ikkita chelak kerak. | Мне н+ужно два ведр+а. | н+ужен три
+s: Kaskasiz ishlash mumkin emas. | Без к+аски раб+отать нельз+я. | м+ожно к+аска
+qa: Где молот+ок? | Вон там, в ведр+е. | Bolg'a qayerda? | Ana u yerda, chelakda. | +Это мой молот+ок.;Да, есть гв+озди.
+qa: У теб+я есть дрель? | Да, сейч+ас дам. | Senda drel bormi? | Ha, hozir beraman. | Да, у мен+я бол+ит.;Нет, +это пил+а.
+
+@pack p5 l16 | Meva va sabzavotlar | Фр+укты и +овощи
+tip: Bozorda: **Почём помид+оры?** — Pomidor qanchadan? **Д+айте два килогр+амма карт+ошки** — Ikki kilo kartoshka bering.
+tip: Diqqat: ruschada mevalar ko'pincha ko'plikda aytiladi: **помид+оры**, **огурц+ы**.
+w: помид+оры | pomidor | 🍅
+w: огурц+ы | bodring | 🥒
+w: кап+уста | karam | 🥬
+w: чесн+ок | sarimsoq | 🧄
+w: п+ерец | qalampir | 🌶️
+w: арб+уз | tarvuz | 🍉
+w: д+ыня | qovun | 🍈
+w: виногр+ад | uzum | 🍇
+w: гр+уша | nok | 🍐
+w: п+ерсик | shaftoli | 🍑
+w: абрик+ос | o'rik | 🟠
+w: в+ишня | olcha | 🍒
+w: лим+он | limon | 🍋
+w: бан+ан | banan | 🍌
+w: сл+ива | olxo'ri | 🟣
+w: клубн+ика | qulupnay | 🍓
+s: Pomidor qanchadan? | Почём помид+оры? | ск+олько помид+ор
+s: Ikki kilo kartoshka bering. | Д+айте два килогр+амма карт+ошки. | карт+ошка килогр+амм
+s: Bu uzum juda shirin. | +Этот виногр+ад +очень сл+адкий. | +эта сл+адкая
+s: O'zbekistonda qovunlar juda mazali. | В Узбекист+ане д+ыни +очень вк+усные. | д+ыня вк+усная
+qa: Почём арб+узы? | Сто рубл+ей килогр+амм. | Tarvuz qanchadan? | Kilosi yuz rubl. | Д+айте арб+уз.;Он+и больш+ие.
+qa: Как+ие фр+укты вы л+юбите? | Я любл+ю виногр+ад и д+ыню. | Qanday mevalarni yaxshi ko'rasiz? | Uzum va qovunni yaxshi ko'raman. | Я хоч+у карт+ошку.;Пять килогр+аммов.
+
+@pack p6 l17 | Qurilish va ta'mir | Стр+ойка и рем+онт
+tip: Ta'mir ishlari: **кр+асить** — bo'yamoq, **штукат+урить** — suvamoq, **класть пл+итку** — kafel yotqizmoq.
+tip: **Мы д+елаем рем+онт** — Ta'mir qilyapmiz. **Ск+олько ст+оит рем+онт?** — Ta'mir qancha turadi?
+w: рем+онт | ta'mir | 🛠️
+w: стр+ойка | qurilish (obyekt) | 🏗️
+w: кирп+ич | g'isht | 🧱
+w: цем+ент | sement | 🪨
+w: пес+ок | qum | ⏳
+w: бет+он | beton | ⬜
+w: пл+итка | kafel, plitka | 🔲
+w: кр+аска | bo'yoq | 🎨
+w: кр+асить | bo'yamoq | 🖌️
+w: об+ои | gulqog'oz (oboy) | 📜
+w: штукат+урка | suvoq | 🪣
+w: кр+ыша | tom | 🏠
+w: фунд+амент | poydevor | 🏛️
+w: доск+а | taxta | 🪵
+w: стекл+о | shisha (oyna) | 🪟
+w: меш+ок | qop | 🛍️
+s: Biz uyda ta'mir qilyapmiz. | Мы д+елаем рем+онт д+ома. | д+елает рем+онта
+s: Menga o'n qop sement kerak. | Мне н+ужно д+есять мешк+ов цем+ента. | меш+ок цем+ент
+s: Devorni oq rangga bo'yang. | Покр+асьте ст+ену в б+елый цвет. | кр+аска б+елая
+s: Ertaga biz kafel yotqizamiz. | З+автра мы кладём пл+итку. | пл+итка класть
+qa: Ск+олько ст+оит рем+онт? | Сто т+ысяч рубл+ей. | Ta'mir qancha turadi? | Yuz ming rubl. | Рем+онт д+елаю я.;З+автра в шесть.
+qa: Когд+а вы зак+ончите? | Ч+ерез две нед+ели. | Qachon tugatasiz? | Ikki haftadan keyin. | Две нед+ели наз+ад.;Мы д+елаем рем+онт.
+
+@pack p7 l18 | Shahar joylari | Мест+а в г+ороде
+tip: Qayerga: **Я ид+у в банк** — Bankka ketyapman. Qayerda: **Я в б+анке** — Bankdaman (so'z oxiriga **-е** qo'shiladi).
+tip: Ba'zi joylar bilan **на** ishlatiladi: **на п+очте**, **на р+ынке**, **на вокз+але**, **на раб+оте**.
+w: библиот+ека | kutubxona | 📚
+w: муз+ей | muzey | 🏛️
+w: те+атр | teatr | 🎭
+w: стади+он | stadion | 🏟️
+w: пл+ощадь | maydon | ⛲
+w: центр | markaz | 🎯
+w: пол+иция | politsiya | 🚓
+w: парикм+ахерская | sartaroshxona | 💈
+w: суперм+аркет | supermarket | 🏬
+w: торг+овый центр | savdo markazi | 🛍️
+w: рестор+ан | restoran | 🍷
+w: запр+авка | yoqilg'i quyish shoxobchasi | ⛽
+w: парк+овка | avtoturargoh | 🅿️
+w: ц+ерковь | cherkov | ⛪
+w: поликл+иника | poliklinika | ⚕️
+w: пос+ольство | elchixona | 🏳️
+s: Men supermarketga ketyapman. | Я ид+у в суперм+аркет. | на суперм+аркете
+s: Elchixona markazda. | Пос+ольство в ц+ентре. | на центр
+s: Yaqinda zapravka bormi? | Р+ядом есть запр+авка? | нет запр+авки
+s: U (ayol) sartaroshxonada ishlaydi. | Он+а раб+отает в парикм+ахерской. | раб+отаю парикм+ахерская
+qa: Где пол+иция? | На пл+ощади, напр+отив муз+ея. | Politsiya qayerda? | Maydonda, muzey qarshisida. | Я в пол+иции.;Пол+иция раб+отает.
+qa: Куд+а ты идёшь? | В библиот+еку. | Qayerga ketyapsan? | Kutubxonaga. | В библиот+еке.;Я был в те+атре.
+
+@pack p8 l21 | Hujjatlar va migratsiya | Докум+енты и мигр+ация
+tip: Rossiyada ishlash uchun asosiy hujjatlar: **п+аспорт**, **миграци+онная к+арта**, **регистр+ация** va **пат+ент**.
+tip: Patent olish uchun imtihon (**экз+амен**) topshiriladi: rus tili, Rossiya tarixi va qonunlari. Keyin patent uchun har oy to'lov (**опл+ата**) qilinadi — to'lanmasa, patent bekor bo'ladi. Hujjat muddatini (**срок**) doim kuzatib boring!
+tip: Idorada: **Как+ие докум+енты нужн+ы?** — Qanday hujjatlar kerak? **Кто посл+едний?** — Navbatda kim oxirgi?
+w: пат+ент | patent (ishlash ruxsatnomasi) | 📜
+w: регистр+ация | ro'yxatga olish (registratsiya) | 🗂️
+w: миграци+онная к+арта | migratsiya kartasi | 🗃️
+w: вид на ж+ительство | yashash guvohnomasi (VNJ) | 🏠
+w: гражд+анство | fuqarolik | 🏛️
+w: заявл+ение | ariza | 📝
+w: спр+авка | ma'lumotnoma (spravka) | 📄
+w: печ+ать | muhr | 🔏
+w: п+одпись | imzo | ✍️
+w: срок | muddat | ⏳
+w: опл+ата | to'lov | 💳
+w: штраф | jarima | 🚨
+w: экз+амен | imtihon | 🎓
+w: перев+одчик | tarjimon | 🔤
+w: к+опия | nusxa (kopiya) | 📑
+w: +очередь | navbat | 👥
+s: Qanday hujjatlar kerak? | Как+ие докум+енты нужн+ы? | н+ужен как+ой
+s: Patent uchun har oy to'lash kerak. | За пат+ент н+ужно плат+ить к+аждый м+есяц. | плач+у к+аждую
+s: Shu yerga imzo qo'ying. | Распиш+итесь здесь. | там п+одпись
+s: Navbatda kim oxirgi? | Кто посл+едний в +очереди? | +очередь п+ервый
+qa: У вас есть регистр+ация? | Да, вот он+а. | Registratsiyangiz bormi? | Ha, mana u. | Да, вот он.;Нет, я не б+олен.
+qa: Где м+ожно сдать экз+амен? | В миграци+онном ц+ентре. | Imtihonni qayerda topshirsa bo'ladi? | Migratsiya markazida. | В понед+ельник.;Экз+амен тр+удный.
+
+@pack p9 l23 | Bank va pul o'tkazmalari | Банк и перев+оды
+tip: Pul jo'natish: **Я хоч+у отпр+авить д+еньги дом+ой** — Uyga pul jo'natmoqchiman. **перев+од** — pul o'tkazmasi.
+tip: **Снять д+еньги** — pul yechib olmoq (bankomatdan). **Курс** — valyuta kursi. **Ком+иссия** — xizmat haqi: jo'natishdan oldin doim so'rang!
+w: банком+ат | bankomat | 🏧
+w: перев+од | pul o'tkazmasi | 💸
+w: отпр+авить | jo'natmoq | 📤
+w: получ+ить | olmoq (qabul qilmoq) | 📥
+w: снять д+еньги | pul yechib olmoq | 💵
+w: курс | kurs (valyuta) | 📈
+w: д+оллар | dollar | 💲
+w: с+умма | summa | 🔢
+w: ком+иссия | komissiya (xizmat haqi) | 💹
+w: пин-код | PIN-kod | 🔐
+w: кред+ит | kredit | 🏦
+w: долг | qarz | 📉
+w: коп+ить | pul yig'moq | 🐷
+w: тр+атить | sarflamoq | 🛒
+w: кошелёк | hamyon | 👛
+w: м+елочь | mayda pul | 🪙
+s: Men uyga pul jo'natmoqchiman. | Я хоч+у отпр+авить д+еньги дом+ой. | получ+ить д+ома
+s: Yaqinda bankomat bormi? | Р+ядом есть банком+ат? | нет банком+ата
+s: Bugun dollar kursi qanaqa? | Как+ой сег+одня курс д+оллара? | как+ая д+оллар
+s: Komissiya qancha? | Ск+олько ст+оит ком+иссия? | как+ой ком+иссию
+qa: Куд+а вы отправл+яете д+еньги? | В Узбекист+ан, м+аме. | Pulni qayerga jo'natyapsiz? | O'zbekistonga, onamga. | Из Узбекист+ана.;Сто д+олларов.
+qa: Ск+олько вы хот+ите снять? | Пять т+ысяч рубл+ей. | Qancha yechib olmoqchisiz? | Besh ming rubl. | В банком+ате.;Да, хоч+у.
+
+@pack p10 l26 | Elektr va santexnika | Электр+ичество и сант+ехника
+tip: Uyda nimadir buzilsa: **Свет не раб+отает** — Chiroq ishlamayapti. **Течёт кран** — Jo'mrak oqyapti.
+tip: Usta chaqirish: **Мне н+ужен эл+ектрик** — Menga elektrik kerak. **Н+ужен сант+ехник** — Santexnik kerak.
+w: пр+овод | sim (elektr) | ➰
+w: роз+етка | rozetka | 🔌
+w: выключ+атель | o'chirgich | 🔘
+w: л+ампочка | lampochka | 💡
+w: свет | chiroq, yorug'lik | 🔆
+w: к+абель | kabel | 🧵
+w: счётчик | hisoblagich (schyotchik) | 📟
+w: кран | jo'mrak (kran) | 🚰
+w: р+аковина | rakovina | 🧼
+w: унит+аз | unitaz | 🚽
+w: душ | dush | 🚿
+w: труб+а | quvur (truba) | 🛢️
+w: течёт | oqyapti | 💧
+w: слом+ался | buzildi | 💥
+w: б+ойлер | boyler (suv isitgich) | ♨️
+w: батар+ея | batareya (isitish) | 🌡️
+s: Chiroq ishlamayapti. | Свет не раб+отает. | раб+отаю есть
+s: Oshxonada jo'mrak oqyapti. | На к+ухне течёт кран. | в тек+ут
+s: Menga elektrik kerak. | Мне н+ужен эл+ектрик. | нужн+а сант+ехник
+s: Rozetka buzildi. | Роз+етка слом+алась. | слом+ался роз+етки
+qa: Что случ+илось? | У нас не раб+отает свет. | Nima bo'ldi? | Bizda chiroq ishlamayapti. | Я эл+ектрик.;Да, всё хорош+о.
+qa: Когд+а придёт сант+ехник? | З+автра +утром. | Santexnik qachon keladi? | Ertaga ertalab. | Вчер+а в+ечером.;Он раб+отает здесь.
+
+@pack p11 l28 | Kvartira ijarasi | Ар+енда кварт+иры
+tip: Kvartira ijaraga olish: **Я хоч+у снять кварт+иру** — Kvartira ijaraga olmoqchiman. **Ск+олько ст+оит в м+есяц?** — Oyiga qancha turadi?
+tip: Muhim so'zlar: **хоз+яин** — uy egasi, **зал+ог** — garov puli, **коммун+альные усл+уги** — kommunal xizmatlar. Pul berishdan oldin shartnoma so'rang!
+w: снять кварт+иру | kvartira ijaraga olmoq | 🔑
+w: хоз+яин | uy egasi (erkak) | 🧔
+w: хоз+яйка | uy egasi (ayol) | 👵
+w: ар+енда | ijara | 📃
+w: зал+ог | garov puli (zalog) | 💰
+w: коммун+альные усл+уги | kommunal xizmatlar | 🧾
+w: сос+ед | qo'shni | 🏘️
+w: рай+он | tuman (shahar qismi) | 🗺️
+w: м+ебель | mebel | 🛋️
+w: однокомн+атная | bir xonali | 1
+w: переезж+ать | ko'chib o'tmoq | 🚚
+w: подъ+езд | kirish yo'lagi (podyezd) | 🚪
+w: лифт | lift | 🛗
+w: м+усор | chiqindi, axlat | 🗑️
+w: интерн+ет | internet | 🌐
+w: отопл+ение | isitish tizimi | 🔥
+s: Men kvartira ijaraga olmoqchiman. | Я хоч+у снять кварт+иру. | кварт+ира снял
+s: Kommunal xizmatlar narxga kiradimi? | Коммун+альные усл+уги включен+ы? | включен+о усл+уга
+s: Garov puli — bir oylik to'lov. | Зал+ог — од+ин м+есяц. | два зал+ога
+s: Bizning uyda lift yo'q. | В н+ашем д+оме нет л+ифта. | есть лифт
+qa: Ск+олько ст+оит кварт+ира в м+есяц? | Тр+идцать т+ысяч плюс коммун+альные. | Kvartira oyiga qancha turadi? | O'ttiz ming, ustiga kommunal xizmatlar. | Однокомн+атная.;Р+ядом с метр+о.
+qa: Когд+а м+ожно въ+ехать? | Хоть з+автра. | Qachon ko'chib kirsa bo'ladi? | Hatto ertaga ham. | Вчер+а.;Ч+ерез мост.

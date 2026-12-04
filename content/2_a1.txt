@@ -1,0 +1,280 @@
+# Units 6-8 (A1): everyday life, the world around me, now - past - future
+@unit Har kungi hayot | A1 | l19 l20 l21 l22
+@unit Atrofimdagi dunyo | A1 | l23 l24 l25 l26
+@unit Hozir, o'tmish va kelajak | A1 | l27 l28 l29 l30
+
+@lesson l19 | Kun tartibi | Распор+ядок дня
+tip: Kundalik ishlarning ko'pi **-сь / -ся** bilan tugaydigan fe'llar: **я просып+аюсь** — uyg'onaman, **я умыв+аюсь** — yuvinaman.
+tip: Vaqt so'zlari: **+утром** — ertalab, **днём** — kunduzi, **в+ечером** — kechqurun, **н+очью** — kechasi.
+tip: Qanchalik tez-tez: **всегд+а** — doim, **об+ычно** — odatda, **иногд+а** — ba'zan.
+w: просып+аюсь | uyg'onaman | 😪
+w: вста+ю | o'rnimdan turaman | 🧍
+w: умыв+аюсь | yuvinaman | 🚿
+w: з+автракаю | nonushta qilaman | 🥐
+w: об+едаю | tushlik qilaman | 🍱
+w: +ужинаю | kechki ovqat qilaman | 🍝
+w: +утром | ertalab | 🌄
+w: в+ечером | kechqurun | 🌇
+w: об+ычно | odatda | 📆
+w: всегд+а | doim | ♾️
+w: иногд+а | ba'zan | 🎲
+s: Men ertalab nonushta qilaman. | +Утром я з+автракаю. | в+ечером +ужинаю
+s: Kechqurun men dam olaman. | В+ечером я отдых+аю. | +утром раб+отаю
+s: Men odatda uyda tushlik qilaman. | Я об+ычно об+едаю д+ома. | всегд+а з+автракаю
+s: Ba'zan men kofe ichaman. | Иногд+а я пью к+офе. | всегд+а чай
+qa: Когд+а вы встаёте? | +Утром, в семь. | Qachon turasiz? | Ertalab, yettida. | В+ечером я +ужинаю.;Я пью чай.
+qa: Где вы об+едаете? | Об+ычно на раб+оте. | Qayerda tushlik qilasiz? | Odatda ishda. | Я вста+ю +утром.;Я +очень рад.
+qa: Что вы д+елаете в+ечером? | В+ечером я отдых+аю д+ома. | Kechqurun nima qilasiz? | Kechqurun uyda dam olaman. | +Утром я раб+отаю.;Я из Ташк+ента.
+
+@lesson l20 | Soat va vaqt | Кот+орый час?
+tip: Soat so'rash: **Кот+орый час?** — Soat necha? Javob: **Сейч+ас три час+а** — Hozir soat uch.
+tip: Diqqat: 1 — **час**, 2, 3, 4 — **час+а**, 5 va undan ko'p — **час+ов**: **пять час+ов**.
+tip: Qachon: **в семь час+ов** — soat yettida. **Я оп+аздываю** — Kechikyapman.
+w: час | soat; bir soat | 🕐
+w: мин+ута | daqiqa | ⏱️
+w: Кот+орый час? | Soat necha? | ⌚
+w: сейч+ас | hozir | 👀
+w: р+ано | erta | 🐓
+w: п+оздно | kech | 🦉
+w: полов+ина | yarim | 🌗
+w: вр+емя | vaqt | ⏳
+w: Я оп+аздываю | Kechikyapman | 🏃
+w: жду | kutaman | ⌛
+s: Hozir soat uch. | Сейч+ас три час+а. | час час+ов
+s: Men soat yettida turaman. | Я вста+ю в семь час+ов. | час+а +утром
+s: Kechirasiz, men kechikyapman. | Извин+ите, я оп+аздываю. | жду п+оздно
+s: Men sizni kutaman. | Я жду вас. | ты вы
+qa: Кот+орый час? | Сейч+ас пять час+ов. | Soat necha? | Hozir soat besh. | В понед+ельник.;Да, сейч+ас.
+qa: Во ск+олько начин+ается раб+ота? | В д+евять час+ов. | Ish soat nechada boshlanadi? | Soat to'qqizda. | Д+евять рубл+ей.;Сейч+ас р+ано.
+qa: Вы оп+аздываете? | Да, извин+ите. Я ид+у! | Kechikyapsizmi? | Ha, kechirasiz. Kelyapman! | Нет, сейч+ас три час+а.;Да, я жду вас.
+
+@lesson l21 | Inkor va egalik | Не, есть, нет
+tip: Inkor uchun fe'l oldidan **не** qo'yiladi: **Я не раб+отаю** — Men ishlamayman. **Я ничег+о не зн+аю** — Hech narsa bilmayman.
+tip: Egalik: **У мен+я есть маш+ина** — Mening mashinam bor. Savol: **У вас есть...?** — Sizda ... bormi?
+tip: Yo'q bo'lsa: **У мен+я нет маш+ины** — Mashinam yo'q. **нет** dan keyin so'z oxiri o'zgaradi: маш+ина → маш+ины, п+аспорт → п+аспорта.
+w: не | -ma (inkor) | не
+w: У мен+я есть | Menda bor | 🎒
+w: У мен+я нет | Menda yo'q | 🚫
+w: У вас есть...? | Sizda ... bormi? | 🙋
+w: кон+ечно | albatta | 💯
+w: т+оже | ham | ➕
+w: ничег+о | hech narsa | 🕳️
+w: никогд+а | hech qachon | 🙅‍♂️
+w: никт+о | hech kim | 👻
+w: п+аспорт | pasport | 🛂
+w: бил+ет | chipta | 🎫
+s: Mening mashinam bor. | У мен+я есть маш+ина. | нет маш+ины
+s: Mening pasportim yo'q. | У мен+я нет п+аспорта. | есть п+аспорт
+s: Men hech narsa bilmayman. | Я ничег+о не зн+аю. | никт+о зн+ает
+s: Men hech qachon kechikmayman. | Я никогд+а не оп+аздываю. | всегд+а оп+аздывает
+qa: У вас есть бил+ет? | Да, вот мой бил+ет. | Sizda chipta bormi? | Ha, mana mening chiptam. | Да, у мен+я нет бил+ета.;Нет, у мен+я есть бил+ет.
+qa: Вы раб+отаете в субб+оту? | Нет, в субб+оту я не раб+отаю. | Shanba kuni ishlaysizmi? | Yo'q, shanba kuni ishlamayman. | Нет, я раб+отаю.;Да, я не зн+аю.
+qa: У вас есть д+ети? | Да, у мен+я есть сын и дочь. | Farzandlaringiz bormi? | Ha, o'g'lim va qizim bor. | Да, у мен+я есть маш+ина.;Нет, я не раб+отаю.
+
+@lesson l22 | Qila olaman: мог+у, ум+ею | Мог+у, ум+ею, м+ожно
+tip: **Мог+у** — qila olaman (imkonim bor): **Я мог+у пом+очь** — Yordam bera olaman.
+tip: **Ум+ею** — qila bilaman (o'rganganman): **Я ум+ею вод+ить маш+ину** — Mashina haydashni bilaman.
+tip: **М+ожно?** — Mumkinmi? **Нельз+я** — Mumkin emas. **М+ожно войт+и?** — Kirsam bo'ladimi?
+w: мог+у | qila olaman | 💪
+w: ум+ею | qila bilaman | 🏅
+w: м+ожно | mumkin | 🆗
+w: нельз+я | mumkin emas | ⛔
+w: пом+очь | yordam bermoq | 🙌
+w: вод+ить маш+ину | mashina haydamoq | 🚙
+w: пл+авать | suzmoq | 🏊
+w: говор+ить | gapirmoq | 💬
+w: кур+ить | chekmoq (sigaret) | 🚬
+w: войт+и | kirmoq | 🚪
+w: спрос+ить | so'ramoq | 💭
+s: Men sizga yordam bera olaman. | Я мог+у вам пом+очь. | ум+ею теб+е
+s: Bu yerda chekish mumkin emas. | Здесь нельз+я кур+ить. | м+ожно там
+s: Men mashina haydashni bilaman. | Я ум+ею вод+ить маш+ину. | мог+у маш+ина
+s: Savol bersam bo'ladimi? | М+ожно спрос+ить? | нельз+я говор+ить
+qa: Вы ум+еете пл+авать? | Да, ум+ею. | Suzishni bilasizmi? | Ha, bilaman. | Да, м+ожно.;Нет, нельз+я.
+qa: М+ожно войт+и? | Да, кон+ечно! | Kirsam bo'ladimi? | Ha, albatta! | Да, я ум+ею.;Нет, я не зн+аю.
+qa: Вы м+ожете пом+очь? | Да, мог+у. Что н+ужно? | Yordam bera olasizmi? | Ha, olaman. Nima kerak? | Да, ум+ею пл+авать.;Нет, м+ожно.
+
+@lesson l23 | Yaqinda nima bor? | Что есть р+ядом?
+tip: Biror joy bormi, deb so'rash: **Здесь есть апт+ека?** — Bu yerda dorixona bormi? **Р+ядом есть магаз+ин?** — Yaqinda do'kon bormi?
+tip: Javob: **Да, есть** — Ha, bor. **Нет, здесь нет апт+еки** — Yo'q, bu yerda dorixona yo'q.
+w: апт+ека | dorixona | 💊
+w: больн+ица | kasalxona | 🏥
+w: банк | bank | 🏦
+w: п+очта | pochta | 📮
+w: шк+ола | maktab | 🏫
+w: каф+е | kafe | 🧁
+w: меч+еть | masjid | 🕌
+w: парк | park | 🌳
+w: р+ядом | yaqinda, yonida | ↔️
+w: далек+о | uzoq | 🔭
+w: бл+изко | yaqin | 🤏
+s: Bu yerda dorixona bormi? | Здесь есть апт+ека? | нет апт+еки
+s: Yaqinda masjid bor. | Р+ядом есть меч+еть. | далек+о нет
+s: Bank uzoq emas. | Банк недалек+о. | бл+изко не
+s: Bu yerda kafe yo'q. | Здесь нет каф+е. | есть там
+qa: Здесь есть апт+ека? | Да, есть. Вон там. | Bu yerda dorixona bormi? | Ha, bor. Ana u yerda. | Да, у мен+я есть.;Нет, я д+ома.
+qa: Больн+ица далек+о? | Нет, бл+изко. Пять мин+ут. | Kasalxona uzoqmi? | Yo'q, yaqin. Besh daqiqa. | Да, +это больн+ица.;Нет, сег+одня п+ятница.
+qa: Где ближ+айший банк? | Р+ядом с п+очтой. | Eng yaqin bank qayerda? | Pochtaning yonida. | Я раб+отаю в б+анке.;В д+евять час+ов.
+
+@lesson l24 | Yo'l so'rash | Как пройт+и?
+tip: Yo'l so'rash: **Извин+ите, как пройт+и к метр+о?** — Kechirasiz, metroga qanday borsa bo'ladi?
+tip: Javobdagi so'zlar: **пр+ямо** — to'g'ri, **нал+ево** — chapga, **напр+аво** — o'ngga, **поверн+ите** — buriling.
+tip: **+Это далек+о?** — Bu uzoqmi? **Пять мин+ут пешк+ом** — Piyoda besh daqiqa.
+w: пр+ямо | to'g'ri (yo'nalish) | ⬆️
+w: нал+ево | chapga | ⬅️
+w: напр+аво | o'ngga | ➡️
+w: поверн+ите | buriling | ↪️
+w: Как пройт+и...? | ...ga qanday borsa bo'ladi? | 🗺️
+w: перекрёсток | chorraha | ✖️
+w: светоф+ор | svetofor | 🚦
+w: +угол | burchak, muyulish | 📐
+w: напр+отив | qarshisida | 🔄
+w: мост | ko'prik | 🌉
+w: вход | kirish (joy) | 🚪
+s: Chapga buriling. | Поверн+ите нал+ево. | напр+аво пр+ямо
+s: To'g'ri yuring. | Ид+ите пр+ямо. | нал+ево +еду
+s: Metro bankning qarshisida. | Метр+о напр+отив б+анка. | р+ядом банк
+s: Svetoforda o'ngga buriling. | На светоф+оре поверн+ите напр+аво. | нал+ево в
+qa: Извин+ите, как пройт+и к метр+о? | Ид+ите пр+ямо, пот+ом нал+ево. | Kechirasiz, metroga qanday borsa bo'ladi? | To'g'ri yuring, keyin chapga. | В д+евять час+ов.;Да, я ум+ею.
+qa: +Это далек+о? | Нет, бл+изко. Пять мин+ут пешк+ом. | Bu uzoqmi? | Yo'q, yaqin. Piyoda besh daqiqa. | Да, +это банк.;Нет, сег+одня сред+а.
+qa: Где вход? | Вход за угл+ом. | Kirish qayerda? | Kirish muyulishdan keyin. | Нет, спас+ибо.;Сейч+ас три час+а.
+who: Yo'lovchi | O'tkinchi
+d: A | Извин+ите, здесь есть апт+ека? | Kechirasiz, bu yerda dorixona bormi?
+d: B | Да. Ид+ите пр+ямо, пот+ом напр+аво. | Ha. To'g'ri yuring, keyin o'ngga.
+d: A | +Это далек+о? | Bu uzoqmi?
+d: B | Нет, бл+изко. Апт+ека напр+отив б+анка. | Yo'q, yaqin. Dorixona bankning qarshisida.
+d: A | Больш+ое спас+ибо! | Katta rahmat!
+d: B | Пож+алуйста. | Arzimaydi.
+
+@lesson l25 | Ob-havo va fasllar | Пог+ода
+tip: Ob-havo: **Сег+одня х+олодно** — Bugun sovuq. **Сег+одня тепл+о** — Bugun iliq. **Идёт дождь** — Yomg'ir yog'yapti. **Идёт снег** — Qor yog'yapti.
+tip: Fasllar: **зим+а, весн+а, л+ето, +осень**. «Qishda» — **зим+ой**, «yozda» — **л+етом**.
+tip: Rossiyada qish juda sovuq: **м+инус дв+адцать** (−20°) — oddiy hol!
+w: пог+ода | ob-havo | 🌦️
+w: х+олодно | sovuq | 🥶
+w: ж+арко | issiq (havo) | 🥵
+w: тепл+о | iliq | 🌤️
+w: дождь | yomg'ir | 🌧️
+w: снег | qor | ❄️
+w: в+етер | shamol | 💨
+w: зим+а | qish | ⛄
+w: весн+а | bahor | 🌷
+w: л+ето | yoz | 🏖️
+w: +осень | kuz | 🍂
+s: Bugun sovuq. | Сег+одня х+олодно. | ж+арко з+автра
+s: Yomg'ir yog'yapti. | Идёт дождь. | снег ид+у
+s: Qishda qor yog'adi. | Зим+ой идёт снег. | л+етом дождь
+s: Yozda Toshkentda juda issiq. | Л+етом в Ташк+енте +очень ж+арко. | зим+ой х+олодно
+qa: Как+ая сег+одня пог+ода? | Сег+одня тепл+о и с+олнечно. | Bugun ob-havo qanaqa? | Bugun iliq va quyoshli. | Сег+одня п+ятница.;Я любл+ю л+ето.
+qa: Вам х+олодно? | Да, +очень х+олодно! | Sovqotyapsizmi? | Ha, juda sovuq! | Да, идёт дождь.;Нет, +это зим+а.
+qa: Вы л+юбите з+иму? | Нет, я любл+ю л+ето. | Qishni yaxshi ko'rasizmi? | Yo'q, men yozni yaxshi ko'raman. | Нет, сег+одня х+олодно.;Да, +это снег.
+
+@lesson l26 | Kiyimlar | Од+ежда
+tip: Kiyim haqida: **Я нош+у к+уртку** — Men kurtka kiyaman. **Мне нужн+а тёплая к+уртка** — Menga issiq kurtka kerak.
+tip: Do'konda: **М+ожно прим+ерить?** — Kiyib ko'rsam bo'ladimi? **Как+ой у вас разм+ер?** — O'lchamingiz qanaqa?
+w: од+ежда | kiyim | 👚
+w: к+уртка | kurtka | 🧥
+w: руб+ашка | ko'ylak (erkaklar) | 👔
+w: пл+атье | ko'ylak (ayollar) | 👗
+w: бр+юки | shim | 👖
+w: бот+инки | botinka | 🥾
+w: ш+апка | shapka, qalpoq | 🧢
+w: шарф | sharf | 🧣
+w: перч+атки | qo'lqop | 🧤
+w: разм+ер | o'lcham | 📏
+w: прим+ерить | kiyib ko'rmoq | 🪞
+s: Menga issiq kurtka kerak. | Мне нужн+а тёплая к+уртка. | н+ужен тёплый
+s: Kiyib ko'rsam bo'ladimi? | М+ожно прим+ерить? | нельз+я к+уртка
+s: Bu ko'ylak qancha turadi? | Ск+олько ст+оит +это пл+атье? | руб+ашка как+ой
+s: Qishda men shapka kiyaman. | Зим+ой я нош+у ш+апку. | л+етом ш+апка
+qa: Как+ой у вас разм+ер? | С+орок восьм+ой. | O'lchamingiz qanaqa? | Qirq sakkizinchi. | Пять час+ов.;Да, м+ожно.
+qa: М+ожно прим+ерить? | Да, кон+ечно. Прим+ерочная там. | Kiyib ko'rsam bo'ladimi? | Ha, albatta. Kiyinish xonasi u yerda. | Нет, +это шарф.;Да, мне х+олодно.
+
+@lesson l27 | Hozir nima qilyapsiz? | Что вы д+елаете?
+tip: Ruschada hozirgi zamon bitta: **Я раб+отаю** — ishlayman ham, ishlayapman ham. «Hozir» ma'nosi uchun **сейч+ас** qo'shing: **Я сейч+ас раб+отаю** — Hozir ishlayapman.
+tip: Fe'l shakllari: **я д+елаю, ты д+елаешь, он д+елает, мы д+елаем, вы д+елаете, он+и д+елают**.
+w: смотр+еть | ko'rmoq, tomosha qilmoq | 📺
+w: сл+ушать | tinglamoq | 🎧
+w: гот+овить | ovqat pishirmoq | 🍳
+w: игр+ать | o'ynamoq | 🎮
+w: уч+ить | o'rganmoq, yodlamoq | ✏️
+w: пис+ать | yozmoq | ✍️
+w: звон+ить | qo'ng'iroq qilmoq | 📞
+w: убир+ать | yig'ishtirmoq | 🧹
+w: стр+оить | qurmoq | 🏗️
+w: мыть | yuvmoq | 🧼
+s: Hozir men televizor ko'ryapman. | Я сейч+ас смотр+ю телев+изор. | см+отрит ты
+s: Onam kechki ovqat pishiryapti. | М+ама гот+овит +ужин. | гот+овлю об+ед
+s: Biz rus tilini o'rganyapmiz. | Мы +учим р+усский яз+ык. | уч+у вы
+s: Ular uy quryapti. | Он+и стр+оят дом. | стр+оит мы
+s: Sen nima qilyapsan? | Что ты д+елаешь? | д+елает вы
+qa: Что вы сейч+ас д+елаете? | Я гот+овлю +ужин. | Hozir nima qilyapsiz? | Kechki ovqat pishiryapman. | Я из Ташк+ента.;Он+а гот+овит +ужин.
+qa: Где +Анна? | Он+а звон+ит м+аме. | Anna qayerda? | U onasiga qo'ng'iroq qilyapti. | Он+и звон+ят м+аме.;Я звон+ю м+аме.
+qa: Ты сл+ушаешь м+узыку? | Да, р+усскую м+узыку. | Musiqa tinglayapsanmi? | Ha, rus musiqasini. | Да, я смотр+ю футб+ол.;Нет, он+а сл+ушает.
+
+@lesson l28 | O'tgan zamon: был, был+а | Был, был+а, б+ыли
+tip: O'tgan zamonda «edi»: erkak — **был**, ayol — **был+а**, ko'plik va «вы» bilan — **б+ыли**.
+tip: **Вчер+а я был д+ома** — Kecha men uyda edim (erkak). **Вчер+а я был+а д+ома** — (ayol).
+tip: «Bor edi»: **У мен+я был+а маш+ина** — Mashinam bor edi. Inkor: **не был** — bo'lmagan edi.
+w: был | edi (erkak) | был
+w: был+а | edi (ayol) | была
+w: б+ыло | edi (o'rta jins) | было
+w: б+ыли | edi (ko'plik; siz) | были
+w: нед+авно | yaqinda (o'tmishda) | ⏪
+w: давн+о | ancha oldin | 🕰️
+w: наз+ад | oldin (vaqt) | 🔙
+w: в пр+ошлом год+у | o'tgan yili | 📜
+w: род+ился | tug'ildim (erkak) | 🍼
+w: уст+ал | charchadim (erkak) | 😩
+s: Kecha men uyda edim (erkak). | Вчер+а я был д+ома. | был+а б+ыли
+s: U (ayol) ishda edi. | Он+а был+а на раб+оте. | был б+ыло
+s: Ular Moskvada edi. | Он+и б+ыли в Москв+е. | был+а был
+s: Men Samarqandda tug'ilganman (erkak). | Я род+ился в Самарк+анде. | родил+ась был
+s: Kecha ob-havo yaxshi edi. | Вчер+а пог+ода был+а хор+ошая. | был хор+оший
+qa: Где вы б+ыли вчер+а? | Я был д+ома. | Kecha qayerda edingiz? | Uyda edim. | Я д+ома.;Я б+уду д+ома.
+qa: Вы уст+али? | Да, +очень уст+ал. | Charchadingizmi? | Ha, juda charchadim. | Да, я род+ился.;Нет, он+а был+а д+ома.
+qa: Где вы род+ились? | Я род+ился в Ташк+енте. | Qayerda tug'ilgansiz? | Toshkentda tug'ilganman. | Я жив+у в Ташк+енте.;В пр+ошлом год+у.
+
+@lesson l29 | O'tgan zamon: nima qildingiz? | Что вы д+елали?
+tip: O'tgan zamon fe'ldan **-ть** ni olib, **-л** qo'shib yasaladi: раб+отать → **раб+отал** (erkak), **раб+отала** (ayol), **раб+отали** (ko'plik va «вы»).
+tip: **Вчер+а я раб+отал** — Kecha men ishladim. **Что ты д+елал?** — Nima qilding? Ayol gapirsa: **Я раб+отала**, **Я куп+ила**.
+w: раб+отал | ishladim | 🧰
+w: д+елал | qildim | 🔨
+w: куп+ил | sotib oldim | 🛍️
+w: в+идел | ko'rdim | 👁️
+w: звон+ил | qo'ng'iroq qildim | ☎️
+w: отдых+ал | dam oldim | 🛌
+w: при+ехал | (transportda) keldim | 🧳
+w: заб+ыл | unutdim | 🤦
+w: потер+ял | yo'qotdim | 🔍
+w: сказ+ал | aytdim | 🗨️
+s: Kecha men ko'p ishladim. | Вчер+а я мн+ого раб+отал. | раб+отаю раб+отали
+s: U (ayol) non sotib oldi. | Он+а куп+ила хлеб. | куп+ил к+упит
+s: Men kalitni yo'qotdim. | Я потер+ял ключ. | потер+яли ключ+и
+s: Biz Moskvaga keldik. | Мы при+ехали в Москв+у. | при+ехал Москв+е
+s: Siz nima qildingiz? | Что вы д+елали? | д+елал ты
+qa: Что вы д+елали вчер+а? | Я отдых+ал д+ома. | Kecha nima qildingiz? | Uyda dam oldim. | Я отдых+аю д+ома.;Я б+уду отдых+ать.
+qa: Вы в+идели Тим+ура? | Да, я в+идел ег+о +утром. | Temurni ko'rdingizmi? | Ha, uni ertalab ko'rdim. | Да, он в+идел.;Нет, он+а был+а д+ома.
+qa: Когд+а вы при+ехали? | Я при+ехал в пр+ошлом год+у. | Qachon keldingiz? | O'tgan yili keldim. | Я приезж+аю з+автра.;На авт+обусе.
+
+@lesson l30 | Kelajak va rejalar | Б+удущее и пл+аны
+tip: Kelajak zamon: **б+уду** va fe'l: **Я б+уду раб+отать** — Ishlayman (kelajakda). **я б+уду, ты б+удешь, он б+удет, мы б+удем, вы б+удете, он+и б+удут**.
+tip: Ba'zi fe'llar o'zi kelajakni bildiradi: **Я позвон+ю** — Qo'ng'iroq qilaman. **Я по+еду** — Boraman. **Я верн+усь** — Qaytaman.
+tip: Vaqt: **ч+ерез нед+елю** — bir haftadan keyin, **в сл+едующем год+у** — kelasi yili.
+w: б+уду | ...aman (kelajak) | буду
+w: план | reja | 📋
+w: ч+ерез | ...dan keyin (vaqt) | ⏩
+w: в сл+едующем год+у | kelasi yili | 🎆
+w: пот+ом | keyin | 🔜
+w: мечт+а | orzu | 🌠
+w: позвон+ю | qo'ng'iroq qilaman | 📲
+w: по+еду | boraman (transportda) | 🛫
+w: верн+усь | qaytaman | ↩️
+w: ск+оро | tez orada | 🚀
+s: Ertaga men ishlayman. | З+автра я б+уду раб+отать. | б+удет раб+отал
+s: Kelasi yili men Moskvaga boraman. | В сл+едующем год+у я по+еду в Москв+у. | по+едет Москв+е
+s: Men sizga keyin qo'ng'iroq qilaman. | Я позвон+ю вам пот+ом. | позвон+ил теб+е
+s: Mening orzuim — uy qurish. | Мо+я мечт+а — постр+оить дом. | мой стр+оят
+qa: Что вы б+удете д+елать з+автра? | З+автра я б+уду отдых+ать. | Ertaga nima qilasiz? | Ertaga dam olaman. | Вчер+а я отдых+ал.;Я отдых+аю сейч+ас.
+qa: Когд+а вы вернётесь дом+ой? | Ч+ерез м+есяц. | Uyga qachon qaytasiz? | Bir oydan keyin. | М+есяц наз+ад.;Я был д+ома.
+qa: Как+ие у вас пл+аны? | Я хоч+у раб+отать и уч+ить р+усский. | Rejalaringiz qanaqa? | Ishlash va rus tilini o'rganishni xohlayman. | У мен+я нет дет+ей.;Я был в Москв+е.
