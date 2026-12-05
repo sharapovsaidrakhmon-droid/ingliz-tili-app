@@ -34,7 +34,11 @@ class FakeTelegram(http.server.BaseHTTPRequestHandler):
         CALLS.append({'token': token, 'method': method, 'p': body})
         FakeTelegram.mid += 1
         res = {'getMe': {'id': 1, 'is_bot': True, 'username': 'test_obuna_bot'}}.get(method, {'message_id': FakeTelegram.mid} if method.startswith('send') else True)
-        out = json.dumps({'ok': token.startswith('123456:'), 'result': res}).encode()
+        ok = token.startswith('123456:')
+        if method == 'getChatMember':   # the bot is an admin only in the test channel -1001234567890
+            ok = ok and body.get('chat_id') == -1001234567890
+            res = {'status': 'administrator', 'can_post_messages': True, 'user': {'id': body.get('user_id'), 'is_bot': True}} if ok else None
+        out = json.dumps({'ok': ok, 'result': res} if ok else {'ok': False, 'error_code': 400, 'description': 'Bad Request: member list is inaccessible'}).encode()
         self.send_response(200); self.send_header('content-type', 'application/json'); self.send_header('content-length', str(len(out))); self.end_headers(); self.wfile.write(out)
 
 
@@ -62,9 +66,9 @@ def since(i): return CALLS[i:]
 def sent_to(calls, uid, method='sendMessage'): return [c['p'] for c in calls if c['method'] == method and c['p'].get('chat_id') == uid]
 
 
-def decode(code, pub):
+def decode(code, pub, ctx=b'INGLIZ-OBUNA-1'):
     u = base64.urlsafe_b64decode(code[4:] + '=' * (-len(code[4:]) % 4)); p, sig = u[:9], u[9:]
-    Ed25519PublicKey.from_public_bytes(base64.urlsafe_b64decode(pub + '=' * (-len(pub) % 4))).verify(sig, b'INGLIZ-OBUNA-1' + p)
+    Ed25519PublicKey.from_public_bytes(base64.urlsafe_b64decode(pub + '=' * (-len(pub) % 4))).verify(sig, ctx + p)
     return {'exp': p[1] * 256 + p[2], 'plan': p[3], 'did': bytes_to_id(p[4:9])}
 
 
@@ -175,10 +179,61 @@ try:
     oid = d1("SELECT id FROM orders WHERE uid = 400 AND status = 'new'")[0]['id']; i = len(CALLS); upd(cb(400, f'cancel:{oid}'))
     check('customer can cancel an order', any('bekor qilindi' in x['text'] for x in sent_to(since(i), 400)), [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:200]) for c in since(i)])
 
+    # ---- the Russian app: its own deep link, product name, signing context and subscription end ----
+    RU = b'RUS-OBUNA-1'
+    i = len(CALLS); upd(msg(800, '/start ru_RQ12AB34_m'))
+    p = sent_to(since(i), 800)
+    check('ru link: order for «Rus tili — noldan»', len(p) == 1 and 'Rus tili — noldan' in p[0]['text'] and '25 000 so‘m' in p[0]['text'] and 'RQ12-AB34' in p[0]['text'], p)
+    oid = d1("SELECT id, product FROM orders WHERE uid = 800 AND status = 'new'")
+    check('ru order stored with product ru', oid and oid[0]['product'] == 'ru', oid)
+    i = len(CALLS); upd(msg(800, photo=[{'file_id': 'ru1'}]))
+    ph = sent_to(since(i), 100, 'sendPhoto')
+    check('seller sees which app the receipt is for', ph and 'Rus tili — noldan' in ph[0]['caption'], ph)
+    i = len(CALLS); upd(cb(100, f"ok:{oid[0]['id']}", {'message_id': 90, 'chat': {'id': 100}, 'photo': [{'file_id': 'ru1'}], 'caption': ph[0]['caption']}))
+    t = ''.join(x['text'] for x in sent_to(since(i), 800))
+    m = re.search(r'RU1\.[A-Za-z0-9_-]{98}', t)
+    code_ru = m.group(0) if m else ''
+    check('✅ sends an RU1 code signed for the Russian app', m and 'IT1.' not in t and decode(m.group(0), pub, RU) == {'exp': TODAY + 30, 'plan': 1, 'did': 'RQ12-AB34'} and 'Rus tili — noldan' in t, t[:300])
+    try: decode(m.group(0), pub); cross = True
+    except Exception: cross = False
+    check('an RU1 code does not open the English app', m and not cross)
+    upd(msg(810, '/start ru_K7Q2M9XD_m')); upd(msg(810, photo=[{'file_id': 'ru2'}]))
+    oid = d1("SELECT id FROM orders WHERE uid = 810 AND status = 'check'")[0]['id']
+    i = len(CALLS); upd(cb(100, f'ok:{oid}', {'message_id': 91, 'chat': {'id': 100}, 'photo': [{'file_id': 'ru2'}], 'caption': 'c'}))
+    m = re.search(r'RU1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 810)))
+    check('the Russian subscription does not stack on the English one of the same ID', m and decode(m.group(0), pub, RU)['exp'] == TODAY + 30)
+    i = len(CALLS); upd(msg(820, 'AB12-CD99'))
+    p = sent_to(since(i), 820)
+    kb = p[0]['reply_markup']['inline_keyboard'] if p else []
+    check('a typed ID offers to switch the app', p and 'Ingliz tili — noldan' in p[0]['text'] and kb[-1][0]['callback_data'] == 'prod:ru', p)
+    i = len(CALLS); upd(cb(820, 'prod:ru'))
+    p = sent_to(since(i), 820)
+    check('switched to the Russian app', p and 'Rus tili — noldan' in p[0]['text'] and all(b['callback_data'].startswith('plan:') for r in p[0]['reply_markup']['inline_keyboard'] for b in r), p)
+    i = len(CALLS); upd(cb(820, 'plan:y'))
+    check('and the order is for the Russian app', any('Rus tili — noldan' in x['text'] and '200 000 so‘m' in x['text'] for x in sent_to(since(i), 820)))
+    i = len(CALLS); upd(msg(100, '/kod ru ZZZZ-9999 7kun'))
+    m = re.search(r'RU1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 100)))
+    check('/kod ru makes a Russian gift code', m and decode(m.group(0), pub, RU) == {'exp': TODAY + 7, 'plan': 100, 'did': 'ZZZZ-9999'})
+
+    fwd = lambda uid, ch_id, title: msg(uid, 'Kanal posti', forward_origin={'type': 'channel', 'chat': {'id': ch_id, 'title': title, 'type': 'channel'}, 'message_id': 5, 'date': 1})
+    chan = lambda: {r['k']: r['v'] for r in d1("SELECT k, v FROM cfg WHERE k IN ('channel_id', 'channel_title', 'channel_ok')")}
+    i = len(CALLS); upd(fwd(100, -1001234567890, 'AI_ÕQUVCHI'))
+    p, saved = sent_to(since(i), 100), chan()
+    check('seller forwards a channel post: the bot remembers the channel', p and '-1001234567890' in p[0]['text'] and '✅' in p[0]['text'] and saved == {'channel_id': '-1001234567890', 'channel_title': 'AI_ÕQUVCHI', 'channel_ok': '1'}, (p, saved))
+    gcm = [c['p'] for c in since(i) if c['method'] == 'getChatMember']
+    check('the bot checks its own rights in that channel', gcm and gcm[0] == {'chat_id': -1001234567890, 'user_id': 123456}, gcm)
+    i = len(CALLS); upd(fwd(100, -1009999999999, 'Boshqa'))
+    check('a channel where the bot is not admin gets a warning', any('admin emas' in x['text'] for x in sent_to(since(i), 100)) and chan().get('channel_ok') == '0')
+    i = len(CALLS); upd(fwd(200, -1005555555555, 'Begona'))
+    check('customers forwarding channel posts change nothing', chan().get('channel_id') == '-1009999999999' and not any('Kanal:' in x['text'] for x in sent_to(since(i), 200)) and sent_to(since(i), 200))
+    i = len(CALLS); upd({'message': {'message_id': 9, 'from': {'id': 100, 'first_name': 'S'}, 'chat': {'id': 100, 'type': 'private'}, 'text': 'eski', 'forward_from_chat': {'id': -1001234567890, 'title': 'AI_ÕQUVCHI', 'type': 'channel'}}})
+    check('older forward format also works', any('✅' in x['text'] for x in sent_to(since(i), 100)) and chan().get('channel_id') == '-1001234567890')
+
     # reminders: stop the dev server while the test row is written, so two processes never share the local database
     stop_dev(dev)
     now_ms = int(time.time() * 1000)
     d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src) VALUES({now_ms}, 500, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot'), ({now_ms}, 100, 'WWWW-3333', 'admin', 0, {TODAY + 3}, 'x', 'admin')")
+    d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src, product) VALUES({now_ms}, 501, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot', 'ru')")
     dev = start_dev('/tmp/wrangler2.log')
     i = len(CALLS); print('scheduled:', req('/__scheduled')); time.sleep(2)
     print('calls after cron:', [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:160]) for c in since(i)])
@@ -188,8 +243,10 @@ try:
     i = len(CALLS); req('/__scheduled'); time.sleep(2)
     check('reminder 3 days before the end, only once', len(r1) == 1 and r1[0]['reply_markup']['inline_keyboard'] and not sent_to(since(i), 500), r1)
     check('no reminder for gift codes', not gift)
+    r2 = [x for x in sent_to(CALLS, 501) if '3 kun qoldi' in x['text']]
+    check('the Russian subscription gets its own reminder', len(r2) == 1 and 'Rus tili — noldan' in r2[0]['text'] and len(r1) == 1 and 'Ingliz tili — noldan' in r1[0]['text'], (r1, r2))
     check('the bot never echoes the token in messages', not any('123456:ABC' in json.dumps(c['p']) for c in CALLS))
-    json.dump({'pub': pub, 'code': code}, open('/tmp/bot_test_out.json', 'w'))
+    json.dump({'pub': pub, 'code': code, 'code_ru': code_ru, 'did_ru': 'RQ12-AB34'}, open('/tmp/bot_test_out.json', 'w'))
 finally:
     stop_dev(dev); srv.shutdown()
 print('ALL PASS' if not FAILS else f'{len(FAILS)} FAILED: {FAILS}')

@@ -26,6 +26,12 @@ and `pk` when checking the bot. The owner enters the token and card himself on `
 `LIC_KEYS` (keep the old ones, so codes already sold keep working). The app learns the bot's username from
 `/info` (`shop.bot` in `src/course.json`), so the buy button needs no app update when the bot changes.
 
+**Two apps, one bot.** Product `en` = «Ingliz tili — noldan» (codes `IT1.…`, signing context `INGLIZ-OBUNA-1`,
+deep link `start=<ID>_<plan>`), product `ru` = «Rus tili — noldan» (codes `RU1.…`, context `RUS-OBUNA-1`, deep link
+`start=ru_<ID>_<plan>`, app on the branch `rus`). `users`, `orders` and `sales` have a `product` column (NULL = `en`);
+subscriptions, renewals and reminders are counted per ID and product. Admin gift code for the Russian app:
+`/kod ru <ID> 1oy`.
+
 **Endpoints.** `/tg` Telegram webhook (checks the secret header) · `/setup?k=` owner's settings page ·
 `/init?k=` makes missing keys · `/info` public: bot username, public key, ready flag.
 

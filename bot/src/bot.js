@@ -1,11 +1,15 @@
-/* «Ingliz tili — noldan» obuna boti — Cloudflare Worker.
-   The customer opens the bot from the app (t.me/<bot>?start=<ID>), picks a tariff, pays to the seller's card and sends the
+/* Obuna boti for the seller's apps «Ingliz tili — noldan» and «Rus tili — noldan» — Cloudflare Worker.
+   The customer opens the bot from the app (t.me/<bot>?start=<ID>_<plan>, the Russian app: ?start=ru_<ID>_<plan>),
+   picks a tariff, pays to the seller's card and sends the
    receipt photo. The seller gets the receipt with ✅/❌ buttons; ✅ signs a subscription code with the bot's own Ed25519 key
    and sends it to the customer. A daily cron reminds customers 3 days before their subscription ends.
    Storage: D1 (binding DB). The bot token and card are entered by the seller on /setup?k=<setup key>; nobody else sees them.
    Signing uses the runtime's own WebCrypto Ed25519 (fast enough for the free plan's 10 ms CPU limit). */
 const ED = {name: 'Ed25519'};
-const CTX = 'INGLIZ-OBUNA-1', NEVER = 0xFFFF, B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', DAY = 864e5, EPOCH = Date.UTC(2026, 0, 1);
+/* each app checks codes signed for its own context, so a code bought for one app never opens the other */
+const PRODUCTS = {en: {ctx: 'INGLIZ-OBUNA-1', pre: 'IT1.', name: 'Ingliz tili — noldan'}, ru: {ctx: 'RUS-OBUNA-1', pre: 'RU1.', name: 'Rus tili — noldan'}};
+const prod = k => PRODUCTS[k] || PRODUCTS.en, pkey = k => PRODUCTS[k] ? k : 'en';
+const NEVER = 0xFFFF, B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', DAY = 864e5, EPOCH = Date.UTC(2026, 0, 1);
 const CHANNEL = 'https://t.me/+14xYpjFw0Hs3NDUy';
 
 const worker = {
@@ -19,7 +23,7 @@ const worker = {
       if (url.pathname === '/init') return await init(env, url);
       /* the app asks this for the bot's username, so its buy button can open the bot directly */
       if (url.pathname === '/info') { const c = await cfg(env); return new Response(JSON.stringify({bot: c.bot || null, pub: c.pk || null, ready: !!(c.token && c.bot)}), {headers: {'content-type': 'application/json', 'access-control-allow-origin': '*', 'cache-control': 'max-age=300'}}); }
-      return new Response('Ingliz tili — obuna boti', {headers: {'content-type': 'text/plain; charset=utf-8'}});
+      return new Response('Ingliz tili va Rus tili — obuna boti', {headers: {'content-type': 'text/plain; charset=utf-8'}});
     } catch (e) {
       console.log('error', e && e.stack || e);
       return new Response('error', {status: 500});
@@ -81,7 +85,8 @@ function findId(text) {
   return null;
 }
 function idBytes(id) { let n = 0; for (const ch of id.replace('-', '')) n = n * 32 + B32.indexOf(ch); const b = new Uint8Array(5); for (let i = 4; i >= 0; i--) { b[i] = n % 256; n = Math.floor(n / 256); } return b; }
-async function sign(c, did, exp, plan) {
+async function sign(c, did, exp, plan, product) {
+  const CTX = prod(product).ctx;
   const p = new Uint8Array(9); p[0] = 1; p[1] = exp >> 8; p[2] = exp & 255; p[3] = plan; p.set(idBytes(did), 4);
   const msg = new Uint8Array(CTX.length + 9); for (let i = 0; i < CTX.length; i++) msg[i] = CTX.charCodeAt(i); msg.set(p, CTX.length);
   const sk = await crypto.subtle.importKey('pkcs8', unb64u(c.sk), ED, false, ['sign']);
@@ -89,7 +94,7 @@ async function sign(c, did, exp, plan) {
   const pk = await crypto.subtle.importKey('raw', unb64u(c.pk), ED, false, ['verify']);
   if (!(await crypto.subtle.verify(ED, pk, sig, msg))) throw new Error('sign');
   const all = new Uint8Array(73); all.set(p); all.set(sig, 9);
-  return 'IT1.' + b64u(all);
+  return prod(product).pre + b64u(all);
 }
 /* the signing key is made once, inside the bot; both halves are written together and never replaced */
 async function ensureKeys(env, c) {
@@ -100,12 +105,12 @@ async function ensureKeys(env, c) {
   const put = env.DB.prepare('INSERT OR IGNORE INTO cfg(k, v) VALUES(?1, ?2)');
   await env.DB.batch([put.bind('sk', sk), put.bind('pk', pk)]);
 }
-async function lastExp(env, did) {
-  const r = await env.DB.prepare('SELECT MAX(exp) AS e FROM sales WHERE did = ?1').bind(did).first();
+async function lastExp(env, did, product) {
+  const r = await env.DB.prepare("SELECT MAX(exp) AS e FROM sales WHERE did = ?1 AND COALESCE(product, 'en') = ?2").bind(did, pkey(product)).first();
   return r && r.e != null ? r.e : null;
 }
-const codeMsg = (code, exp, name) => `✅ To‘lov tasdiqlandi!\n«Ingliz tili — noldan» obunasi: ${esc(name)}, <b>${fmtDay(exp)}${exp === NEVER ? '' : ' gacha'}</b>.\n\nKodingiz (bosing — nusxalanadi):\n<code>${code}</code>\n\nIlovada «Obuna» bo‘limini oching, kodni joylab «Faollashtirish»ni bosing.`;
-const HELP = 'Buyruqlar:\n/stat — sotuvlar\n/kod ID muddat — qo‘lda kod (masalan: /kod K7Q2-M9XD 7kun, 1oy, 1yil yoki cheksiz)\n/karta matn — to‘lov kartasini o‘zgartirish\n/yordam — shu ro‘yxat';
+const codeMsg = (code, exp, name, product) => `✅ To‘lov tasdiqlandi!\n«${prod(product).name}» obunasi: ${esc(name)}, <b>${fmtDay(exp)}${exp === NEVER ? '' : ' gacha'}</b>.\n\nKodingiz (bosing — nusxalanadi):\n<code>${code}</code>\n\nIlovada «Obuna» bo‘limini oching, kodni joylab «Faollashtirish»ni bosing.`;
+const HELP = 'Buyruqlar:\n/stat — sotuvlar\n/kod ID muddat — qo‘lda kod (masalan: /kod K7Q2-M9XD 7kun, 1oy, 1yil yoki cheksiz; Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy)\n/karta matn — to‘lov kartasini o‘zgartirish\n/yordam — shu ro‘yxat\n📢 Kanalingizdan istalgan postni shu yerga uzating (forward) — bot kanalni eslab qoladi.';
 
 /* ---------- Telegram updates ---------- */
 async function webhook(req, env) {
@@ -122,33 +127,41 @@ async function handle(env, c, u) {
   if (!m || !m.from || !m.chat || m.chat.type !== 'private') return;
   const uid = m.from.id, uname = m.from.username || [m.from.first_name, m.from.last_name].filter(Boolean).join(' ');
   const text = (m.text || m.caption || '').trim(), admin = admins(c).includes(uid);
+  /* the seller forwards any post from his channel: the bot learns the channel (its ID is not in the invite link) */
+  const ch = m.forward_origin && m.forward_origin.type === 'channel' ? m.forward_origin.chat : m.forward_from_chat && m.forward_from_chat.type === 'channel' ? m.forward_from_chat : null;
+  if (admin && ch && ch.id) return onChannel(env, c, uid, ch);
   const am = text.match(/^\/(?:start\s+admin_|admin\s+)([A-Za-z0-9]+)\s*$/);
   if (am) return makeAdmin(env, c, uid, am[1]);
   if (admin && /^\/(stat|kod|karta|yordam|help)(\s|$)/.test(text)) return adminCmd(env, c, uid, text);
   if (m.photo || (m.document && /^(image\/|application\/pdf)/.test(m.document.mime_type || ''))) return onReceipt(env, c, m, uid);
-  const sp = text.match(/^\/start\s+([0-9A-Za-z]{8})_([0-9A-Za-z]{1,8})\s*$/), spId = sp && findId(sp[1]);
+  /* from the app: /start <ID>_<plan> (English app) or /start ru_<ID>_<plan> (Russian app); the plan may be missing */
+  const sp = text.match(/^\/start\s+(?:(ru|en)_)?([0-9A-Za-z]{8})(?:_([0-9A-Za-z]{1,8}))?\s*$/), spId = sp && findId(sp[2]);
   if (spId) {
-    if (!plans(c)[sp[2]]) return askPlan(env, c, uid, uname, spId);   /* a tariff this bot does not know: let the customer pick */
-    await saveUser(env, uid, spId, uname);
-    return newOrder(env, c, uid, sp[2]);
+    const product = pkey(sp[1]);
+    if (!sp[3] || !plans(c)[sp[3]]) return askPlan(env, c, uid, uname, spId, product);   /* no tariff or one this bot does not know: let the customer pick */
+    await saveUser(env, uid, spId, uname, product);
+    return newOrder(env, c, uid, sp[3]);
   }
-  const id = findId(text);
-  if (id) return askPlan(env, c, uid, uname, id);
   const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
-  if (user && user.did) return send(env, c, uid, `ID: <code>${esc(user.did)}</code>\nObuna uchun tarifni tanlang. Savolingiz bo‘lsa, kanalimizga yozing: ${CHANNEL}`, planKb(c));
-  return send(env, c, uid, 'Assalomu alaykum! Bu — «Ingliz tili — noldan» ilovasining obuna boti.\n\nIlovadagi «Obuna» bo‘limidan <b>ID raqamingizni</b> nusxalab, shu yerga yuboring (masalan: <code>K7Q2-M9XD</code>).' + (admin ? '\n\n' + HELP : ''));
+  const id = findId(text);
+  if (id) return askPlan(env, c, uid, uname, id, user && user.did === id ? user.product : null);   /* a typed ID: the app is not known for sure */
+  if (user && user.did) return send(env, c, uid, `«${prod(user.product).name}»\nID: <code>${esc(user.did)}</code>\nObuna uchun tarifni tanlang. Savolingiz bo‘lsa, kanalimizga yozing: ${CHANNEL}`, planKb(c));
+  return send(env, c, uid, 'Assalomu alaykum! Bu — «Ingliz tili — noldan» va «Rus tili — noldan» ilovalarining obuna boti.\n\nIlovadagi «Obuna» bo‘limidan <b>ID raqamingizni</b> nusxalab, shu yerga yuboring (masalan: <code>K7Q2-M9XD</code>).' + (admin ? '\n\n' + HELP : ''));
 }
 
-const saveUser = (env, uid, did, uname) => env.DB.prepare('INSERT INTO users(uid, did, uname, updated) VALUES(?1, ?2, ?3, ?4) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, uname = excluded.uname, updated = excluded.updated').bind(uid, did, uname || '', Date.now()).run();
-async function renewNote(env, did) {
-  const last = await lastExp(env, did);
+const saveUser = (env, uid, did, uname, product) => env.DB.prepare('INSERT INTO users(uid, did, uname, updated, product) VALUES(?1, ?2, ?3, ?4, ?5) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, uname = excluded.uname, updated = excluded.updated, product = excluded.product').bind(uid, did, uname || '', Date.now(), pkey(product)).run();
+async function renewNote(env, did, product) {
+  const last = await lastExp(env, did, product);
   return last === NEVER ? '\nBu ID’da muddatsiz obuna bor.' : last !== null && last >= today() ? `\nHozirgi obunangiz ${fmtDay(last)} gacha — yangi muddat shundan keyin qo‘shiladi.` : '';
 }
 
-async function askPlan(env, c, uid, uname, did) {
-  await saveUser(env, uid, did, uname);
-  const note = await renewNote(env, did);
-  return send(env, c, uid, `«Ingliz tili — noldan» obunasi\nID: <code>${esc(did)}</code>${note}\n\nObuna bilan 38 ta dars, barcha so‘z to‘plamlari va har hafta yangi so‘zlar ochiladi.\nTarifni tanlang:`, planKb(c));
+/* product null = the customer typed the ID, so the app is a guess: show a button to switch to the other app */
+async function askPlan(env, c, uid, uname, did, product) {
+  const known = !!PRODUCTS[product], k = pkey(product);
+  await saveUser(env, uid, did, uname, k);
+  const note = await renewNote(env, did, k), other = k === 'ru' ? 'en' : 'ru', kb = planKb(c);
+  if (!known) kb.inline_keyboard.push([{text: `🔄 Bu ID «${prod(other).name}» ilovasidan`, callback_data: 'prod:' + other}]);
+  return send(env, c, uid, `«${prod(k).name}» obunasi\nID: <code>${esc(did)}</code>${note}\n\nObuna bilan 38 ta dars, barcha so‘z to‘plamlari va har hafta yangi so‘zlar ochiladi.\nTarifni tanlang:`, kb);
 }
 
 /* one open order per customer: a new one replaces the unpaid one */
@@ -159,9 +172,10 @@ async function newOrder(env, c, uid, key) {
   if (!c.card) return send(env, c, uid, `To‘lov hali sozlanmagan. Iltimos, kanalimizga yozing: ${CHANNEL}`);
   const now = Date.now();
   await env.DB.prepare("UPDATE orders SET status = 'cancelled', updated = ?2 WHERE uid = ?1 AND status = 'new'").bind(uid, now).run();
-  const r = await env.DB.prepare("INSERT INTO orders(uid, uname, did, plan, amount, status, created, updated) VALUES(?1, ?2, ?3, ?4, ?5, 'new', ?6, ?6) RETURNING id").bind(uid, user.uname || '', user.did, key, P.amt, now).first();
-  const note = await renewNote(env, user.did);
-  return send(env, c, uid, `Buyurtma №${r.id}: ${P.name} — <b>${som(P.amt)}</b>\nID: <code>${esc(user.did)}</code>${note}\n\nTo‘lov uchun karta:\n<code>${esc(c.card)}</code>\n\nClick yoki Payme orqali o‘tkazing, keyin <b>chek rasmini (skrinshot)</b> shu yerga yuboring.`, {inline_keyboard: [[{text: 'Tarifni o‘zgartirish', callback_data: 'plans'}, {text: 'Bekor qilish', callback_data: 'cancel:' + r.id}]]});
+  const k = pkey(user.product);
+  const r = await env.DB.prepare("INSERT INTO orders(uid, uname, did, plan, amount, status, created, updated, product) VALUES(?1, ?2, ?3, ?4, ?5, 'new', ?6, ?6, ?7) RETURNING id").bind(uid, user.uname || '', user.did, key, P.amt, now, k).first();
+  const note = await renewNote(env, user.did, k);
+  return send(env, c, uid, `Buyurtma №${r.id}: «${prod(k).name}», ${P.name} — <b>${som(P.amt)}</b>\nID: <code>${esc(user.did)}</code>${note}\n\nTo‘lov uchun karta:\n<code>${esc(c.card)}</code>\n\nClick yoki Payme orqali o‘tkazing, keyin <b>chek rasmini (skrinshot)</b> shu yerga yuboring.`, {inline_keyboard: [[{text: 'Tarifni o‘zgartirish', callback_data: 'plans'}, {text: 'Bekor qilish', callback_data: 'cancel:' + r.id}]]});
 }
 
 async function onReceipt(env, c, m, uid) {
@@ -170,7 +184,7 @@ async function onReceipt(env, c, m, uid) {
   await env.DB.prepare("UPDATE orders SET status = 'check', updated = ?2 WHERE id = ?1").bind(o.id, Date.now()).run();
   const P = plans(c)[o.plan] || {name: o.plan};
   const who = o.uname ? (/^[A-Za-z0-9_]{5,}$/.test(o.uname) ? '@' + o.uname : o.uname) : String(uid);
-  const cap = `🧾 Buyurtma №${o.id}\n${P.name} — ${som(o.amount)}\nID: ${o.did}\nMijoz: ${who}\n\nKartangizga pul tushganini tekshirib, tasdiqlang.`;
+  const cap = `🧾 Buyurtma №${o.id}\n«${prod(o.product).name}»\n${P.name} — ${som(o.amount)}\nID: ${o.did}\nMijoz: ${who}\n\nKartangizga pul tushganini tekshirib, tasdiqlang.`;
   const kb = {inline_keyboard: [[{text: '✅ Tasdiqlash', callback_data: 'ok:' + o.id}, {text: '❌ Rad etish', callback_data: 'no:' + o.id}]]};
   for (const a of admins(c)) {
     if (m.photo) await tg(env, c, 'sendPhoto', {chat_id: a, photo: m.photo[m.photo.length - 1].file_id, caption: cap, reply_markup: kb});
@@ -183,11 +197,17 @@ async function onCallback(env, c, q) {
   const uid = q.from.id, data = q.data || '';
   const ans = text => tg(env, c, 'answerCallbackQuery', {callback_query_id: q.id, text: text || ''});
   if (data.startsWith('plan:')) { await ans(); return newOrder(env, c, uid, data.slice(5)); }
+  if (data.startsWith('prod:')) {   /* «this ID is from the other app» */
+    await ans();
+    const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
+    if (!user || !user.did) return send(env, c, uid, 'Avval ilovadagi ID raqamingizni yuboring.');
+    return askPlan(env, c, uid, user.uname, user.did, pkey(data.slice(5)));
+  }
   if (data === 'plans') {
     await ans();
     const user = await env.DB.prepare('SELECT * FROM users WHERE uid = ?1').bind(uid).first();
     if (!user || !user.did) return send(env, c, uid, 'Avval ilovadagi ID raqamingizni yuboring.');
-    return send(env, c, uid, `ID: <code>${esc(user.did)}</code>\nTarifni tanlang:`, planKb(c));
+    return send(env, c, uid, `«${prod(user.product).name}»\nID: <code>${esc(user.did)}</code>\nTarifni tanlang:`, planKb(c));
   }
   if (data.startsWith('cancel:')) {
     await env.DB.prepare("UPDATE orders SET status = 'cancelled', updated = ?3 WHERE id = ?1 AND uid = ?2 AND status IN ('new', 'check')").bind(+data.slice(7) || 0, uid, Date.now()).run();
@@ -207,11 +227,11 @@ async function onCallback(env, c, q) {
     }
     const claim = await env.DB.prepare("UPDATE orders SET status = 'done', updated = ?2 WHERE id = ?1 AND status IN ('new', 'check')").bind(id, Date.now()).run();
     if (!claim.meta.changes) return ans('Bu buyurtma allaqachon ko‘rib chiqilgan');
-    const P = plans(c)[o.plan], last = await lastExp(env, o.did);
+    const k = pkey(o.product), P = plans(c)[o.plan], last = await lastExp(env, o.did, k);
     const exp = last === NEVER ? NEVER : Math.min(Math.max(today(), last === null ? -1 : last) + P.days, NEVER - 1);
-    const code = await sign(c, o.did, exp, P.code);
-    await env.DB.prepare("INSERT INTO sales(at, uid, did, plan, amount, exp, code, src) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, 'bot')").bind(Date.now(), o.uid, o.did, o.plan, o.amount, exp, code).run();
-    const sent = await send(env, c, o.uid, codeMsg(code, exp, P.name));
+    const code = await sign(c, o.did, exp, P.code, k);
+    await env.DB.prepare("INSERT INTO sales(at, uid, did, plan, amount, exp, code, src, product) VALUES(?1, ?2, ?3, ?4, ?5, ?6, ?7, 'bot', ?8)").bind(Date.now(), o.uid, o.did, o.plan, o.amount, exp, code, k).run();
+    const sent = await send(env, c, o.uid, codeMsg(code, exp, P.name, k));
     if (sent && sent.ok) { await markAdmin(env, c, q, `✅ Tasdiqlandi — kod yuborildi (${fmtDay(exp)}${exp === NEVER ? '' : ' gacha'})`); return ans('Kod yuborildi'); }
     await markAdmin(env, c, q, `⚠ Tasdiqlandi, lekin kod mijozga yetib bormadi. Kod: ${code}`);
     return ans('Kod yuborilmadi — xabarda kod bor, mijozga o‘zingiz yuboring');
@@ -235,6 +255,15 @@ async function makeAdmin(env, c, uid, code) {
   return send(env, c, uid, `Siz bot admini bo‘ldingiz ✅\nMijozlarning to‘lov cheklari shu yerga keladi — pul tushganini ko‘rib, «✅ Tasdiqlash»ni bossangiz bas, kodni bot o‘zi yuboradi.\n\n${HELP}`);
 }
 
+/* remembers the channel and checks that the bot itself may post there (an automation posts new videos through this bot) */
+async function onChannel(env, c, uid, ch) {
+  const r = await tg(env, c, 'getChatMember', {chat_id: ch.id, user_id: +String(c.token).split(':')[0]});
+  const st = r && r.ok && r.result ? r.result : {};
+  const can = st.status === 'creator' || (st.status === 'administrator' && st.can_post_messages !== false);
+  await setCfg(env, 'channel_id', ch.id); await setCfg(env, 'channel_title', String(ch.title || '').slice(0, 100)); await setCfg(env, 'channel_ok', can ? 1 : 0);
+  return send(env, c, uid, `📢 Kanal: <b>${esc(ch.title || '')}</b>\nID: <code>${esc(ch.id)}</code>\n\n` + (can ? '✅ Bot bu kanalda admin — post joylay oladi.' : '⚠ Bot bu kanalda admin emas. Kanal sozlamalarida botni admin qiling va «Xabar joylash» huquqini yoqing, keyin postni qayta uzating.'));
+}
+
 async function adminCmd(env, c, uid, text) {
   const [cmd, ...rest] = text.split(/\s+/), arg = text.slice(cmd.length).trim();
   if (cmd === '/stat') {
@@ -242,8 +271,9 @@ async function adminCmd(env, c, uid, text) {
     const q = (where, ...b) => env.DB.prepare(`SELECT COUNT(*) AS n, COALESCE(SUM(amount), 0) AS s FROM sales ${where}`).bind(...b).first();
     const mon = await q('WHERE at >= ?1', monthStart), all = await q('WHERE 1 = 1');
     const wait = await env.DB.prepare("SELECT COUNT(*) AS n FROM orders WHERE status = 'check'").first();
-    const active = await env.DB.prepare('SELECT COUNT(*) AS n FROM (SELECT did, MAX(exp) AS e FROM sales GROUP BY did) WHERE e >= ?1').bind(today()).first();
-    return send(env, c, uid, `📊 Shu oy: <b>${som(mon.s)}</b> (${mon.n} ta)\nJami: <b>${som(all.s)}</b> (${all.n} ta)\nFaol obunalar: ${active.n}\nTekshiruv kutayotgan cheklar: ${wait.n}`);
+    const active = await env.DB.prepare("SELECT COUNT(*) AS n FROM (SELECT did, MAX(exp) AS e FROM sales GROUP BY did, COALESCE(product, 'en')) WHERE e >= ?1").bind(today()).first();
+    const ru = await q("WHERE at >= ?1 AND product = 'ru'", monthStart);
+    return send(env, c, uid, `📊 Shu oy: <b>${som(mon.s)}</b> (${mon.n} ta)\n  shundan «Rus tili»: ${som(ru.s)} (${ru.n} ta)\nJami: <b>${som(all.s)}</b> (${all.n} ta)\nFaol obunalar: ${active.n}\nTekshiruv kutayotgan cheklar: ${wait.n}`);
   }
   if (cmd === '/karta') {
     if (!arg) return send(env, c, uid, `Hozirgi karta matni:\n<code>${esc(c.card || '—')}</code>\nO‘zgartirish: /karta 8600 0000 0000 0000 — Ism F.`);
@@ -251,20 +281,21 @@ async function adminCmd(env, c, uid, text) {
     return send(env, c, uid, `Karta yangilandi:\n<code>${esc(arg.slice(0, 200))}</code>`);
   }
   if (cmd === '/kod') {
+    const k = PRODUCTS[(rest[0] || '').toLowerCase()] ? rest.shift().toLowerCase() : 'en';
     const did = findId(rest[0] || ''), w = (rest[1] || '').toLowerCase();
-    if (!did || !w) return send(env, c, uid, 'Namuna: /kod K7Q2-M9XD 7kun (yoki 1oy, 1yil, cheksiz)');
+    if (!did || !w) return send(env, c, uid, 'Namuna: /kod K7Q2-M9XD 7kun (yoki 1oy, 1yil, cheksiz). Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy');
     let days = 0, plan = 100, name = '';
     if (w === 'cheksiz') { name = 'muddatsiz'; }
     else if (/^\d+kun$/.test(w)) { days = Math.min(3650, +w.replace('kun', '')); name = days + ' kun'; }
     else if (/^\d*oy$/.test(w)) { days = 30 * (+w.replace('oy', '') || 1); plan = 1; name = w.replace('oy', '') + ' oy'; }
     else if (/^\d*yil$/.test(w)) { days = 365 * (+w.replace('yil', '') || 1); plan = 12; name = w.replace('yil', '') + ' yil'; }
     else return send(env, c, uid, 'Muddat: 7kun, 1oy, 1yil yoki cheksiz');
-    const last = await lastExp(env, did);
+    const last = await lastExp(env, did, k);
     const exp = w === 'cheksiz' ? NEVER : Math.min(Math.max(today(), last === null || last === NEVER ? -1 : last) + days, NEVER - 1);
-    const code = await sign(c, did, exp, plan);
-    await env.DB.prepare("INSERT INTO sales(at, uid, did, plan, amount, exp, code, src) VALUES(?1, ?2, ?3, 'admin', 0, ?4, ?5, 'admin')").bind(Date.now(), uid, did, exp, code).run();
-    await send(env, c, uid, `Kod tayyor (${esc(did)}). Quyidagi xabarni mijozga yuboring:`);
-    return send(env, c, uid, codeMsg(code, exp, name));
+    const code = await sign(c, did, exp, plan, k);
+    await env.DB.prepare("INSERT INTO sales(at, uid, did, plan, amount, exp, code, src, product) VALUES(?1, ?2, ?3, 'admin', 0, ?4, ?5, 'admin', ?6)").bind(Date.now(), uid, did, exp, code, k).run();
+    await send(env, c, uid, `Kod tayyor («${prod(k).name}», ${esc(did)}). Quyidagi xabarni mijozga yuboring:`);
+    return send(env, c, uid, codeMsg(code, exp, name, k));
   }
   return send(env, c, uid, HELP);
 }
@@ -275,13 +306,13 @@ async function remind(env) {
   if (!c.token) return;
   const t = today() + 3;
   /* only codes the customer bought through the bot: gifts made with /kod are recorded under the seller's own account */
-  const r = await env.DB.prepare('SELECT did, uid, src, MAX(exp) AS e FROM sales GROUP BY did HAVING e = ?1').bind(t).all();
+  const r = await env.DB.prepare("SELECT did, uid, src, COALESCE(product, 'en') AS p, MAX(exp) AS e FROM sales GROUP BY did, COALESCE(product, 'en') HAVING e = ?1").bind(t).all();
   for (const x of r.results) {
     if (x.src !== 'bot') continue;
-    const k = x.did + ':' + x.e;
+    const k = x.did + ':' + x.e + (x.p === 'en' ? '' : ':' + x.p);   /* English keys keep their old form */
     if (await env.DB.prepare('SELECT 1 AS y FROM reminders WHERE k = ?1').bind(k).first()) continue;
-    await env.DB.prepare('INSERT INTO users(uid, did, updated) VALUES(?1, ?2, ?3) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, updated = excluded.updated').bind(x.uid, x.did, Date.now()).run();
-    const sent = await send(env, c, x.uid, `⏰ «Ingliz tili — noldan» obunangiz <b>${fmtDay(x.e)}</b> da tugaydi — 3 kun qoldi.\nID: <code>${esc(x.did)}</code>\nUzaytirish uchun tarifni tanlang:`, planKb(c));
+    await env.DB.prepare('INSERT INTO users(uid, did, updated, product) VALUES(?1, ?2, ?3, ?4) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, updated = excluded.updated, product = excluded.product').bind(x.uid, x.did, Date.now(), x.p).run();
+    const sent = await send(env, c, x.uid, `⏰ «${prod(x.p).name}» obunangiz <b>${fmtDay(x.e)}</b> da tugaydi — 3 kun qoldi.\nID: <code>${esc(x.did)}</code>\nUzaytirish uchun tarifni tanlang:`, planKb(c));
     if (sent && sent.ok) await env.DB.prepare('INSERT OR IGNORE INTO reminders(k) VALUES(?1)').bind(k).run();
   }
 }
