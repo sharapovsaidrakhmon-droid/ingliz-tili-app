@@ -1,0 +1,275 @@
+# Units 6-8 (A1): everyday life, the world around me, present, past and future
+@unit Har kungi hayot | A1 | l19 l20 l21 l22
+@unit Atrofimdagi dunyo | A1 | l23 l24 l25 l26
+@unit Hozir, o'tmish va kelajak | A1 | l27 l28 l29 l30
+
+@lesson l19 | Kun tartibi | Der Tagesablauf
+tip: Ba'zi fe'llar ikkiga bo'linadi: **aufstehen** (turmoq) → **Ich stehe um sieben Uhr auf** — Men soat yettida turaman. Old qismi (auf) gap oxiriga ketadi.
+tip: Vaqt: **um sieben Uhr** — soat yettida. Tartib: **zuerst** — avval, **dann** — keyin, **am Abend** — kechqurun.
+w: aufstehen | (uyqudan) turmoq | ⏰
+w: frühstücken | nonushta qilmoq | 🥐
+w: duschen | dush qabul qilmoq | 🚿
+w: zur Arbeit gehen | ishga bormoq | 🏢
+w: zu Mittag essen | tushlik qilmoq | 🍛
+w: nach Hause kommen | uyga kelmoq | 🏠
+w: kochen | ovqat pishirmoq | 🍳
+w: fernsehen | televizor ko'rmoq | 📺
+w: ins Bett gehen | uxlashga yotmoq | 🛏️
+w: um sieben Uhr | soat yettida | 🕖
+w: zuerst | avval | 1️⃣
+w: dann | keyin | 2️⃣
+s: Men soat oltida turaman. | Ich stehe um sechs Uhr auf. | sieben steht
+s: Keyin nonushta qilaman. | Dann frühstücke ich. | zuerst du
+s: Soat sakkizda ishga boraman. | Um acht Uhr gehe ich zur Arbeit. | fahre neun
+s: Kechqurun televizor ko'raman. | Am Abend sehe ich fern. | Morgen kochst
+qa: Wann stehen Sie auf? | Ich stehe um sieben Uhr auf. | Qachon turasiz? | Soat yettida turaman. | Ich bin Fahrer.;Ich zahle bar.
+qa: Was machen Sie am Abend? | Ich koche und sehe fern. | Kechqurun nima qilasiz? | Ovqat pishiraman va televizor ko'raman. | Ich stehe um sieben Uhr auf.;Das ist sehr teuer.
+
+@lesson l20 | Soat va vaqt | Wie spät ist es?
+tip: **Wie spät ist es?** yoki **Wie viel Uhr ist es?** — Soat necha? Javob: **Es ist drei Uhr** — Soat uch.
+tip: Yarim soat boshqacha aytiladi: **halb vier** — uch yarim (so'zma-so'z: «to'rtning yarmi»)! **Viertel nach drei** — uchdan o'n besh daqiqa o'tdi, **Viertel vor vier** — to'rtga o'n besh daqiqa qoldi.
+w: Wie spät ist es? | Soat necha? | ⌚
+w: die Uhr | soat (asbob) | 🕐
+w: die Stunde | soat (60 daqiqa) | ⏳
+w: die Minute | daqiqa | ⏱️
+w: halb | yarim | 🌓
+w: Viertel nach | o'n besh daqiqa o'tdi | 🕒
+w: Viertel vor | o'n besh daqiqa qoldi | 🕘
+w: früh | erta | 🌄
+w: spät | kech | 🌃
+w: der Termin | uchrashuv vaqti | 📆
+w: pünktlich | o'z vaqtida | 🎯
+s: Soat uch. | Es ist drei Uhr. | halb Minute
+s: Soat to'qqiz yarim. | Es ist halb zehn. | neun Viertel
+s: Kechirasiz, soat necha? | Entschuldigung, wie spät ist es? | wann Uhr
+s: Soat ikkida uchrashuvim bor. | Ich habe um zwei Uhr einen Termin. | drei Stunde
+qa: Wie viel Uhr ist es? | Es ist Viertel nach acht. | Soat necha? | Sakkizdan o'n besh daqiqa o'tdi. | Ich stehe um sieben Uhr auf.;Ich koche und sehe fern.
+qa: Wann haben Sie einen Termin? | Um halb elf. | Uchrashuvingiz qachon? | O'n yarimda. | Das ist sehr teuer.;Ich bin müde.
+
+@lesson l21 | Inkor: nicht va kein | Nicht und kein
+tip: **nicht** — fe'l va sifatni inkor qiladi: **Ich arbeite nicht** — Men ishlamayman. **Das ist nicht teuer** — Bu qimmat emas.
+tip: **kein** — otni inkor qiladi («hech qanday ... yo'q»): **Ich habe kein Auto** — Mashinam yo'q. die so'zlari bilan — **keine** (Ich habe keine Zeit), fe'ldan keyin der so'zlari bilan — **keinen** (Ich habe keinen Hunger).
+w: nicht | emas; -ma | 🚫
+w: kein | hech qanday (der, das bilan) | 0️⃣
+w: keine | hech qanday (die bilan) | ⭕
+w: haben | ega bo'lmoq | 🤲
+w: ich habe | menda bor | ✋
+w: die Zeit | vaqt | ⌛
+w: der Hunger | ochlik (qorin) | 🍽️
+w: der Durst | chanqoq | 🥤
+w: das Problem | muammo | ⚠️
+w: Keine Ahnung! | Bilmadim! | 🤷
+w: nichts | hech narsa | 🫥
+s: Mashinam yo'q. | Ich habe kein Auto. | keine nicht
+s: Vaqtim yo'q. | Ich habe keine Zeit. | kein nicht
+s: Bu qimmat emas. | Das ist nicht teuer. | kein billig
+s: Men bugun ishlamayman. | Ich arbeite heute nicht. | keine morgen
+s: Men hech narsani bilmayman. | Ich weiß nichts. | nicht kein
+qa: Haben Sie Hunger? | Nein, ich habe keinen Hunger. | Qorningiz ochmi? | Yo'q, qornim och emas. | Ich habe kein Auto.;Es ist drei Uhr.
+qa: Arbeiten Sie heute? | Nein, heute arbeite ich nicht. | Bugun ishlaysizmi? | Yo'q, bugun ishlamayman. | Das ist nicht teuer.;Ich heiße Anna.
+
+@lesson l22 | Qila olaman: können, müssen | Können, müssen, dürfen
+tip: **können** — qila olmoq: **Ich kann Deutsch sprechen** — Men nemischa gapira olaman. Ikkinchi fe'l gap oxiriga ketadi!
+tip: **müssen** — majbur bo'lmoq: **Ich muss arbeiten** — Men ishlashim kerak. **dürfen** — ruxsat bo'lmoq: **Darf ich rauchen?** — Chekish mumkinmi? **Hier darf man nicht rauchen** — Bu yerda chekish mumkin emas.
+w: können | qila olmoq | 💪
+w: ich kann | men qila olaman | 👍
+w: müssen | majbur bo'lmoq | ❗
+w: ich muss | men ...ishim kerak | ☝️
+w: dürfen | ruxsat bo'lmoq | 🆗
+w: Darf ich...? | ...sam maylimi? | 🙋
+w: wollen | xohlamoq | 💭
+w: Auto fahren | mashina haydamoq | 🚗
+w: schwimmen | suzmoq | 🏊
+w: rauchen | chekmoq | 🚬
+w: warten | kutmoq | ⏳
+w: fragen | so'ramoq | ❓
+s: Men mashina hayday olaman. | Ich kann Auto fahren. | muss schwimmen
+s: Men bugun ishlashim kerak. | Ich muss heute arbeiten. | kann morgen
+s: Bu yerda chekish mumkin emas. | Hier darf man nicht rauchen. | kann ich
+s: Bir narsa so'rasam maylimi? | Darf ich etwas fragen? | muss warten
+s: Iltimos, kuting. | Bitte warten Sie. | fragen ich
+qa: Können Sie Auto fahren? | Ja, ich habe einen Führerschein. | Mashina hayday olasizmi? | Ha, menda haydovchilik guvohnomasi bor. | Ich muss heute arbeiten.;Hier darf man nicht rauchen.
+qa: Darf ich hier parken? | Nein, hier dürfen Sie nicht parken. | Bu yerda mashina qo'ysam maylimi? | Yo'q, bu yerda mashina qo'yish mumkin emas. | Ja, ich kann schwimmen.;Ich habe keine Zeit.
+
+@lesson l23 | Yaqinda nima bor? | Was gibt es hier?
+tip: **Gibt es hier eine Apotheke?** — Bu yerda dorixona bormi? **es gibt** — bor; undan keyin der so'zlari **einen** bo'ladi: Es gibt einen Supermarkt.
+tip: Joy: **in der Nähe** — yaqinda, **neben** — yonida, **gegenüber** — qarshisida, **hinter** — orqasida.
+w: die Apotheke | dorixona | 💊
+w: die Bank | bank | 🏦
+w: die Post | pochta | 📮
+w: das Krankenhaus | kasalxona | 🏥
+w: der Park | bog' (park) | 🌳
+w: die Schule | maktab | 🏫
+w: das Restaurant | restoran | 🍝
+w: in der Nähe | yaqinda | 📍
+w: neben | yonida | ↔️
+w: gegenüber | qarshisida | 🔄
+w: hinter | orqasida | 🔙
+s: Bu yerda dorixona bormi? | Gibt es hier eine Apotheke? | einen Bank
+s: Bank pochtaning yonida. | Die Bank ist neben der Post. | hinter Schule
+s: Yaqinda supermarket bor. | In der Nähe gibt es einen Supermarkt. | eine Park
+s: Maktab parkning qarshisida. | Die Schule ist gegenüber dem Park. | neben Post
+qa: Wo ist hier eine Apotheke? | Gegenüber der Bank. | Bu yerda dorixona qayerda? | Bankning qarshisida. | Ich habe keine Zeit.;Es ist halb zehn.
+qa: Wo ist das Krankenhaus? | Hinter dem Park. | Kasalxona qayerda? | Parkning orqasida. | Ich kann Auto fahren.;Ich muss heute arbeiten.
+
+@lesson l24 | Yo'l so'rash | Nach dem Weg fragen
+tip: **Wie komme ich zum Bahnhof?** — Vokzalga qanday boraman? der va das so'zlari bilan **zum**, die so'zlari bilan **zur**: zur Post.
+tip: Javobda: **Gehen Sie geradeaus** — To'g'riga yuring, **die erste Straße links** — birinchi ko'chadan chapga, **an der Ampel rechts** — svetoforda o'ngga.
+w: Wie komme ich zum...? | ...ga qanday boraman? | 💬
+w: der Weg | yo'l | 🛤️
+w: die Ampel | svetofor | 🚦
+w: die Kreuzung | chorraha | 🔀
+w: die Ecke | burchak | 📐
+w: die erste Straße | birinchi ko'cha | 1️⃣
+w: weit | uzoq | 🔭
+w: nah | yaqin | 👣
+w: zu Fuß | piyoda | 🚶
+w: der Stadtplan | shahar xaritasi | 🗺️
+w: Ich habe mich verlaufen | Adashib qoldim | 😕
+s: Vokzalga qanday boraman? | Wie komme ich zum Bahnhof? | zur Post
+s: To'g'riga yuring, keyin o'ngga. | Gehen Sie geradeaus, dann rechts. | links fahren
+s: Svetoforda chapga. | An der Ampel links. | rechts Ecke
+s: Bu uzoqmi? | Ist das weit? | nah wo
+s: Yo'q, piyoda besh daqiqa. | Nein, fünf Minuten zu Fuß. | Stunde weit
+qa: Wie komme ich zur Post? | Die zweite Straße rechts. | Pochtaga qanday boraman? | Ikkinchi ko'chadan o'ngga. | Ich habe keine Zeit.;Es ist halb zehn.
+qa: Wie weit ist es? | Nur zehn Minuten zu Fuß. | Qancha uzoq? | Piyoda atigi o'n daqiqa. | Gegenüber der Bank.;Ich kann schwimmen.
+who: Timur | Frau Weber
+d: A | Entschuldigung, wie komme ich zum Krankenhaus? | Kechirasiz, kasalxonaga qanday boraman?
+d: B | Gehen Sie geradeaus bis zur Ampel. | Svetoforgacha to'g'riga yuring.
+d: A | Und dann? | Keyin-chi?
+d: B | An der Ampel links. Das Krankenhaus ist auf der rechten Seite. | Svetoforda chapga. Kasalxona o'ng tomonda.
+d: A | Ist das weit? | Uzoqmi?
+d: B | Nein, ungefähr fünf Minuten zu Fuß. | Yo'q, piyoda taxminan besh daqiqa.
+
+@lesson l25 | Ob-havo va fasllar | Das Wetter
+tip: **Wie ist das Wetter?** — Havo qanday? **Es regnet** — Yomg'ir yog'yapti, **Es schneit** — Qor yog'yapti, **Die Sonne scheint** — Quyosh charaqlayapti.
+tip: Fasllar: **der Frühling** — bahor, **der Sommer** — yoz, **der Herbst** — kuz, **der Winter** — qish. «Qishda» — **im Winter**. Germaniyada qish O'zbekistondagidan namroq, kunlar qisqaroq.
+w: das Wetter | ob-havo | 🌦️
+w: Es regnet | Yomg'ir yog'yapti | 🌧️
+w: Es schneit | Qor yog'yapti | 🌨️
+w: Die Sonne scheint | Quyosh charaqlayapti | ☀️
+w: der Wind | shamol | 💨
+w: der Frühling | bahor | 🌷
+w: der Sommer | yoz | 🏖️
+w: der Herbst | kuz | 🍂
+w: der Winter | qish | ☃️
+w: heiß | issiq | 🔥
+w: der Grad | daraja | 🌡️
+w: der Regenschirm | soyabon | ☂️
+s: Bugun yomg'ir yog'yapti. | Heute regnet es. | schneit Sonne
+s: Yozda issiq bo'ladi. | Im Sommer ist es heiß. | Winter kalt
+s: Bugun yigirma daraja. | Heute sind es zwanzig Grad. | zehn Wetter
+s: Soyabonni olib ket! | Nimm den Regenschirm mit! | die Sonne
+qa: Wie ist das Wetter heute? | Es ist kalt und es regnet. | Bugun havo qanday? | Sovuq, yomg'ir yog'yapti. | Ich habe keine Zeit.;An der Ampel links.
+qa: Welche Jahreszeit mögen Sie? | Ich mag den Sommer. | Qaysi faslni yaxshi ko'rasiz? | Men yozni yaxshi ko'raman. | Heute sind es zwanzig Grad.;Ich wohne in Berlin.
+
+@lesson l26 | Kiyimlar | Kleidung
+tip: **Ich trage...** — Men ... kiyib yuraman. **anziehen** — kiymoq (ajraladigan fe'l): **Ich ziehe die Jacke an** — Kurtkani kiyaman.
+tip: Do'konda: **Kann ich das anprobieren?** — Buni kiyib ko'rsam bo'ladimi? **Welche Größe haben Sie?** — O'lchamingiz qanday?
+w: die Kleidung | kiyim | 👕
+w: die Hose | shim | 👖
+w: das Hemd | ko'ylak (erkaklar) | 👔
+w: das T-Shirt | futbolka | 🎽
+w: der Pullover | sviter | 🧶
+w: die Jacke | kurtka | 🧥
+w: der Mantel | palto | 🥼
+w: die Schuhe | poyabzal | 👞
+w: die Mütze | shapka | 🧢
+w: das Kleid | ko'ylak (ayollar) | 👗
+w: die Größe | o'lcham | 📏
+w: anprobieren | kiyib ko'rmoq | 🪞
+s: Men kurtka kiyib yuraman. | Ich trage eine Jacke. | einen Hose
+s: Buni kiyib ko'rsam bo'ladimi? | Kann ich das anprobieren? | muss die
+s: Bu shim juda katta. | Die Hose ist zu groß. | klein das
+s: Qishda men palto kiyaman. | Im Winter trage ich einen Mantel. | Sommer eine
+qa: Welche Größe haben Sie? | Ich habe Größe vierzig. | O'lchamingiz qanday? | Mening o'lchamim qirq. | Es regnet.;Ich mag den Sommer.
+qa: Wo kann ich das anprobieren? | Die Umkleide ist dort hinten. | Buni qayerda kiyib ko'rsam bo'ladi? | Kiyinish xonasi ana u yerda. | Nein, es ist kalt.;Ich trage eine Jacke.
+
+@lesson l27 | Hozir nima qilyapsiz? | Was machen Sie gerade?
+tip: Nemis tilida «-yapman» degan alohida zamon yo'q: **Ich lerne** — o'rganaman ham, o'rganyapman ham. «Ayni paytda» deyish uchun **gerade** qo'shiladi: **Ich koche gerade** — Hozir ovqat pishiryapman.
+tip: Ajraladigan fe'llarda old qism gap oxiriga ketadi: **einkaufen** → **Heute kaufe ich ein** — Bugun xarid qilaman. **anrufen** → **Ich rufe dich an** — Senga qo'ng'iroq qilaman.
+w: gerade | hozir (ayni paytda) | ⏱️
+w: einkaufen | xarid qilmoq | 🛍️
+w: anrufen | qo'ng'iroq qilmoq | 📞
+w: aufräumen | yig'ishtirmoq | 🧹
+w: abholen | kutib olmoq, olib ketmoq | 🚙
+w: mitkommen | birga bormoq | 👫
+w: einsteigen | (transportga) chiqmoq | 🚌
+w: aussteigen | (transportdan) tushmoq | 🚏
+w: spielen | o'ynamoq | 🎮
+w: telefonieren | telefonda gaplashmoq | 📱
+w: putzen | tozalamoq | 🧽
+s: Men hozir ovqat pishiryapman. | Ich koche gerade. | kochst heute
+s: Bugun xarid qilaman. | Heute kaufe ich ein. | kaufst an
+s: Men senga qo'ng'iroq qilaman. | Ich rufe dich an. | ein mich
+s: Bolalar o'ynayapti. | Die Kinder spielen. | spielt der
+s: Biz keyingi bekatda tushamiz. | Wir steigen an der nächsten Haltestelle aus. | ein Bahnhof
+qa: Was machen Sie gerade? | Ich räume die Wohnung auf. | Hozir nima qilyapsiz? | Kvartirani yig'ishtiryapman. | Ich trage eine Jacke.;Es regnet.
+qa: Kommst du mit? | Ja, gern! | Birga borasanmi? | Ha, jonim bilan! | Es ist halb zehn.;Ich habe Größe vierzig.
+
+@lesson l28 | O'tgan zamon: war, hatte | War und hatte
+tip: **sein** va **haben** o'tgan zamonda: **ich war** — men edim (bo'ldim), **ich hatte** — menda bor edi. **Gestern war ich krank** — Kecha kasal edim.
+tip: **Ich war in Berlin** — Men Berlinda bo'ldim. **Wir hatten keine Zeit** — Vaqtimiz yo'q edi. **Wie war...?** — ... qanday o'tdi?
+w: ich war | men edim (bo'ldim) | ⬅️
+w: du warst | sen eding | 👈
+w: er war | u edi | 🧔
+w: wir waren | biz edik | 👬
+w: ich hatte | menda bor edi | 🫴
+w: krank | kasal | 🤒
+w: gesund | sog' | 💪
+w: letzte Woche | o'tgan hafta | 📅
+w: im Urlaub | ta'tilda | 🏝️
+w: das Wochenende | dam olish kunlari | 🎉
+w: früher | ilgari | 🕰️
+s: Kecha men kasal edim. | Gestern war ich krank. | bin hatte
+s: Biz Berlinda edik. | Wir waren in Berlin. | sind war
+s: Vaqtim yo'q edi. | Ich hatte keine Zeit. | habe war
+s: O'tgan hafta u ta'tilda edi. | Letzte Woche war er im Urlaub. | ist hatte
+s: Dam olish kunlari qanday o'tdi? | Wie war das Wochenende? | ist wo
+qa: Wo waren Sie gestern? | Ich war beim Arzt. | Kecha qayerda edingiz? | Shifokorda edim. | Ich hatte keine Zeit.;Ja, gern!
+qa: Wie war der Urlaub? | Sehr schön, danke! | Ta'til qanday o'tdi? | Juda yaxshi, rahmat! | Gestern war ich krank.;Ich rufe dich an.
+
+@lesson l29 | O'tgan zamon: Perfekt | Was haben Sie gemacht?
+tip: So'zlashuvda o'tgan zamon **haben + ge...t** bilan yasaladi: **Ich habe gearbeitet** — Men ishladim. **Was hast du gemacht?** — Nima qilding?
+tip: Harakat fe'llari (gehen, fahren, kommen) **sein** bilan: **Ich bin nach Hause gegangen** — Uyga bordim. Ba'zi fe'llar boshqacha: essen → **gegessen**, trinken → **getrunken**, schreiben → **geschrieben**.
+w: gemacht | qildi (machen) | ✔️
+w: gearbeitet | ishladi | 🧑‍🔧
+w: gelernt | o'rgandi | 🎓
+w: gekauft | sotib oldi | 🧺
+w: gegessen | yedi | 🍴
+w: getrunken | ichdi | 🧃
+w: geschlafen | uxladi | 💤
+w: geschrieben | yozdi | 📝
+w: gegangen | bordi (piyoda) | 🚶‍♂️
+w: gefahren | bordi (transportda) | 🚘
+w: gekommen | keldi | 🏃‍♂️
+s: Men kecha ko'p ishladim. | Ich habe gestern viel gearbeitet. | bin gemacht
+s: Nima qilding? | Was hast du gemacht? | bist gegessen
+s: Biz pitsa yedik. | Wir haben Pizza gegessen. | sind getrunken
+s: U Myunxenga bordi. | Er ist nach München gefahren. | hat gegangen
+s: Men xat yozdim. | Ich habe einen Brief geschrieben. | bin gelesen
+qa: Was haben Sie am Wochenende gemacht? | Ich habe meine Familie besucht. | Dam olish kunlari nima qildingiz? | Oilamnikiga bordim. | Ich bin krank.;Es regnet.
+qa: Haben Sie schon gegessen? | Ja, ich habe schon gegessen. | Ovqatlandingizmi? | Ha, ovqatlandim. | Nein, ich bin nach Hause gegangen.;Keine Ahnung!
+
+@lesson l30 | Kelajak va rejalar | Pläne
+tip: Kelajak haqida ko'pincha hozirgi zamon va vaqt so'zi bilan gapiriladi: **Morgen fahre ich nach Hamburg** — Ertaga Gamburgga ketaman.
+tip: Reja: **Ich möchte...** — ...moqchiman, **Ich werde...** — ...aman (kelajak zamon): **Ich werde Deutsch lernen** — Nemis tilini o'rganaman.
+w: der Plan | reja | 📝
+w: nächste Woche | kelasi hafta | ⏭️
+w: nächstes Jahr | kelasi yil | 📆
+w: bald | tez orada | 🔜
+w: später | keyinroq | ⏳
+w: ich werde | men ...aman (kelajak) | 🔮
+w: ich möchte | men ...moqchiman | 💭
+w: der Traum | orzu | 🌠
+w: die Reise | sayohat | 🧳
+w: besuchen | borib ko'rmoq | 🏡
+w: umziehen | ko'chib o'tmoq | 📦
+w: die Zukunft | kelajak | 🚀
+s: Ertaga men Gamburgga ketaman. | Morgen fahre ich nach Hamburg. | heute gehe
+s: Kelasi yil men Germaniyada ishlayman. | Nächstes Jahr arbeite ich in Deutschland. | letzte Woche
+s: Men nemis tilini o'rganaman. | Ich werde Deutsch lernen. | wird gelernt
+s: Mening orzuim — o'z uyim. | Mein Traum ist ein eigenes Haus. | meine Plan
+s: Biz tez orada ko'chib o'tamiz. | Wir ziehen bald um. | zieht später
+qa: Was machen Sie nächste Woche? | Ich besuche meine Eltern. | Kelasi hafta nima qilasiz? | Ota-onamnikiga boraman. | Ich war krank.;Es ist halb zehn.
+qa: Was ist Ihr Traum? | Ich möchte ein eigenes Restaurant haben. | Orzuingiz nima? | O'z restoranim bo'lishini xohlayman. | Ich habe keine Zeit.;Es schneit.

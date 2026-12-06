@@ -1,0 +1,2251 @@
+{
+ "units": [
+  {
+   "t": "Birinchi qadamlar",
+   "ls": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "lv": "A0"
+  },
+  {
+   "t": "Men va oilam",
+   "ls": [
+    "l5",
+    "l6",
+    "l7",
+    "l8"
+   ],
+   "lv": "A0"
+  },
+  {
+   "t": "Kundalik hayot",
+   "ls": [
+    "l9",
+    "l10",
+    "l11",
+    "l12"
+   ],
+   "lv": "A0"
+  },
+  {
+   "t": "Shahar va ish",
+   "ls": [
+    "l13",
+    "l14",
+    "l15"
+   ],
+   "lv": "A0"
+  },
+  {
+   "t": "Hayotiy vaziyatlar",
+   "ls": [
+    "l16",
+    "l17",
+    "l18"
+   ],
+   "lv": "A0"
+  },
+  {
+   "t": "Har kungi hayot",
+   "ls": [
+    "l19",
+    "l20",
+    "l21",
+    "l22"
+   ],
+   "lv": "A1"
+  },
+  {
+   "t": "Atrofimdagi dunyo",
+   "ls": [
+    "l23",
+    "l24",
+    "l25",
+    "l26"
+   ],
+   "lv": "A1"
+  },
+  {
+   "t": "Hozir, o‘tmish va kelajak",
+   "ls": [
+    "l27",
+    "l28",
+    "l29",
+    "l30"
+   ],
+   "lv": "A1"
+  },
+  {
+   "t": "Hayotiy suhbatlar",
+   "ls": [
+    "l31",
+    "l32",
+    "l33",
+    "l34",
+    "l35",
+    "l36"
+   ],
+   "lv": "A2"
+  },
+  {
+   "t": "Erkin muloqot",
+   "ls": [
+    "l37",
+    "l38"
+   ],
+   "lv": "A2"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l1",
+   "t": "Salomlashish",
+   "e": "Begrüßungen",
+   "tip": "Nemis tilida ikki xil salomlashish bor. **Guten Tag** — hurmat bilan: kattalarga, notanish odamlarga, ishda. **Hallo** — do‘stona: do‘stlarga, tengdoshlarga, bolalarga.\nKun vaqtiga qarab: **Guten Morgen** — Xayrli tong, **Guten Tag** — Xayrli kun, **Guten Abend** — Xayrli kech.\nDiqqat: **Gute Nacht** — salom emas! U faqat uxlashdan oldin aytiladi. Xayrlashish: **Auf Wiedersehen** — hurmat bilan, **Tschüss** — do‘stona.",
+   "w": [
+    "Hallo|hAlo|Salom (do‘stona)|👋",
+    "Guten Morgen|gUten mOrgen|Xayrli tong|🌅",
+    "Guten Tag|gUten tak|Assalomu alaykum (hurmat bilan)|🙂",
+    "Guten Abend|gUten Abent|Xayrli kech|🌆",
+    "Gute Nacht|gUte naxt|Xayrli tun|🌙",
+    "Auf Wiedersehen|auf vIdazeen|Xayr (hurmat bilan)|🚶",
+    "Tschüss|chüs|Xayr (do‘stona)|✌️",
+    "Wie geht’s?|vi gets?|Ishlar qalay?|🙃",
+    "Gut, danke|gut, dAnke|Yaxshi, rahmat|👍",
+    "Und dir?|unt dir?|O‘zing-chi?|👉"
+   ],
+   "s": [
+    "Salom! Ishlar qalay?|Hallo! Wie geht’s?|Tschüss Abend|hAlo! vi gets?",
+    "Xayrli tong!|Guten Morgen!|Nacht Tag|gUten mOrgen!",
+    "Yaxshi, rahmat. O‘zing-chi?|Gut, danke. Und dir?|Tschüss Hallo|gut, dAnke. unt dir?",
+    "Xayr! Xayrli tun!|Tschüss! Gute Nacht!|Morgen Tag|chüs! gUte naxt!"
+   ],
+   "qa": [
+    "Hallo! Wie geht’s?|Hallo! Gut, danke.|Salom! Ishlar qalay?|Salom! Yaxshi, rahmat.|Gute Nacht!;Auf Wiedersehen!|hAlo! vi gets?|hAlo! gut, dAnke.",
+    "Guten Morgen!|Guten Morgen! Wie geht’s?|Xayrli tong!|Xayrli tong! Ishlar qalay?|Gute Nacht!;Tschüss!|gUten mOrgen!|gUten mOrgen! vi gets?",
+    "Auf Wiedersehen!|Auf Wiedersehen!|Xayr!|Xayr!|Guten Abend!;Hallo!|auf vIdazeen!|auf vIdazeen!"
+   ]
+  },
+  {
+   "id": "l2",
+   "t": "Odob so‘zlari",
+   "e": "Höflichkeit",
+   "tip": "**Danke** — rahmat. Javobi: **Bitte** — arzimaydi. Diqqat: **Bitte** ikki ma’noli: «iltimos» va «arzimaydi».\n**Entschuldigung** — kechirasiz: birovga murojaat qilganda ham, uzr so‘raganda ham aytiladi. **Ja** — ha, **Nein** — yo‘q.",
+   "w": [
+    "Danke|dAnke|Rahmat|🙏",
+    "Danke schön|dAnke shön|Katta rahmat|💝",
+    "Bitte|bIte|Iltimos; Arzimaydi|🥺",
+    "Gern geschehen|gern geshEen|Arzimaydi|😊",
+    "Entschuldigung|entshUldigung|Kechirasiz|😔",
+    "Es tut mir leid|es tut mir layt|Uzr, afsusdaman|🙇",
+    "Ja|ya|Ha|✅",
+    "Nein|nayn|Yo‘q|❌",
+    "In Ordnung|in Ordnung|Mayli, xo‘p|👌",
+    "Kein Problem|kayn problEm|Hechqisi yo‘q|🙂"
+   ],
+   "s": [
+    "Ha, iltimos.|Ja, bitte.|nein danke|ya, bIte.",
+    "Yo‘q, rahmat.|Nein, danke.|ja bitte|nayn, dAnke.",
+    "Katta rahmat!|Danke schön!|Entschuldigung ja|dAnke shön!",
+    "Uzr, afsusdaman.|Es tut mir leid.|danke bitte|es tut mir layt."
+   ],
+   "qa": [
+    "Danke!|Bitte!|Rahmat!|Arzimaydi!|Nein.;Tschüss!|dAnke!|bIte!",
+    "Tee?|Ja, bitte.|Choymi?|Ha, iltimos.|Danke, tschüss.;Hallo!|te?|ya, bIte.",
+    "Entschuldigung!|Kein Problem.|Kechirasiz!|Hechqisi yo‘q.|Guten Morgen!;Ja, bitte.|entshUldigung!|kayn problEm."
+   ]
+  },
+  {
+   "id": "l3",
+   "t": "Tanishuv",
+   "e": "Kennenlernen",
+   "tip": "Ism so‘rash: **Wie heißen Sie?** — Ismingiz nima? (hurmat bilan). Do‘stona: **Wie heißt du?** — Isming nima? **Sie** — siz (hurmat bilan), **du** — sen.\nJavob: **Ich heiße Anvar** yoki **Mein Name ist Anvar** — Mening ismim Anvar. **Freut mich!** — Tanishganimdan xursandman.\nQayerdan ekanini aytish: **Ich komme aus Usbekistan** — Men O‘zbekistondanman.",
+   "w": [
+    "Wie heißen Sie?|vi hAysen zi?|Ismingiz nima?|🙋",
+    "Ich heiße...|ix hAyse...|Mening ismim...|🏷️",
+    "Freut mich!|froyt mix!|Tanishganimdan xursandman|🤝",
+    "Woher kommen Sie?|vohEr kOmen zi?|Qayerdansiz?|🌍",
+    "Ich komme aus Usbekistan|ix kOme aus usbEkistan|Men O‘zbekistondanman|🇺🇿",
+    "Und Sie?|unt zi?|Siz-chi?|👉",
+    "der Name|der nAme|ism|📛",
+    "der Nachname|der nAxname|familiya|📝",
+    "der Freund|der froynt|do‘st (erkak)|👫",
+    "die Freundin|di frOyndin|do‘st (ayol)|👭"
+   ],
+   "s": [
+    "Mening ismim Anvar.|Ich heiße Anvar.|Sie woher|ix hAyse Anvar.",
+    "Ismingiz nima?|Wie heißen Sie?|ich kommen|vi hAysen zi?",
+    "Men O‘zbekistondanman.|Ich komme aus Usbekistan.|Sie heiße|ix kOme aus usbEkistan.",
+    "Tanishganimdan xursandman!|Freut mich!|danke wie|froyt mix!"
+   ],
+   "qa": [
+    "Wie heißen Sie?|Ich heiße Laura.|Ismingiz nima?|Mening ismim Laura.|Ich komme aus Usbekistan.;Gut, danke.|vi hAysen zi?|ix hAyse lAura.",
+    "Woher kommen Sie?|Ich komme aus Usbekistan.|Qayerdansiz?|O‘zbekistondanman.|Ich heiße Anna.;Freut mich.|vohEr kOmen zi?|ix kOme aus usbEkistan.",
+    "Ich heiße Lukas.|Freut mich! Ich heiße Anna.|Mening ismim Lukas.|Tanishganimdan xursandman! Mening ismim Anna.|Auf Wiedersehen!;Nein, danke.|ix hAyse lUkas.|froyt mix! ix hAyse Ana."
+   ],
+   "who": [
+    "Anvar",
+    "Anna"
+   ],
+   "d": [
+    "A|Guten Tag! Ich heiße Anvar.|Assalomu alaykum! Mening ismim Anvar.|gUten tak! ix hAyse Anvar.",
+    "B|Freut mich! Ich heiße Anna.|Tanishganimdan xursandman! Mening ismim Anna.|froyt mix! ix hAyse Ana.",
+    "A|Freut mich auch. Woher kommen Sie?|Men ham xursandman. Qayerdansiz?|froyt mix aux. vohEr kOmen zi?",
+    "B|Ich komme aus Deutschland. Und Sie?|Germaniyadanman. Siz-chi?|ix kOme aus dOychlant. unt zi?",
+    "A|Ich komme aus Usbekistan.|Men O‘zbekistondanman.|ix kOme aus usbEkistan."
+   ]
+  },
+  {
+   "id": "l4",
+   "t": "Raqamlar 1–10",
+   "e": "Zahlen 1–10",
+   "tip": "Raqamlarni ovoz chiqarib takrorlang: **eins, zwei, drei** — bir, ikki, uch. Telefon raqami, narx va soatni aytishda shular kerak.\nDiqqat: **zwei** — [tsvay], **drei** — [dray] (ei = ay). **sieben** — [zIben] (ie = cho‘ziq i). **zehn** — [tsen] (z = ts).",
+   "w": [
+    "null|nul|nol|0",
+    "eins|ayns|bir|1",
+    "zwei|tsvay|ikki|2",
+    "drei|dray|uch|3",
+    "vier|fir|to‘rt|4",
+    "fünf|fünf|besh|5",
+    "sechs|zeks|olti|6",
+    "sieben|zIben|yetti|7",
+    "acht|axt|sakkiz|8",
+    "neun|noyn|to‘qqiz|9",
+    "zehn|tsen|o‘n|10"
+   ],
+   "s": [
+    "Bir, ikki, uch.|Eins, zwei, drei.|vier zehn|ayns, tsvay, dray.",
+    "To‘rt, besh, olti.|Vier, fünf, sechs.|acht null|fir, fünf, zeks."
+   ]
+  },
+  {
+   "id": "l5",
+   "t": "Men, sen, u: sein",
+   "e": "Ich bin, du bist",
+   "tip": "**sein** — «bo‘lmoq» fe’li. O‘zbekchada «-man, -san» qo‘shimchasi qo‘shiladi, nemischada esa fe’lning o‘zi o‘zgaradi: **ich bin** — men ...man, **du bist** — sen ...san, **er/sie ist** — u ...dir.\n**wir sind** — biz ...miz, **sie sind** — ular, **Sie sind** — siz (hurmat bilan; katta harf bilan yoziladi). **Ich bin Student** — Men talabaman. Ayol talaba — **die Studentin**.\nO‘zbekcha «u» nemischada uch xil: **er** — erkak, **sie** — ayol, **es** — narsa yoki bola.",
+   "w": [
+    "ich bin|ix bin|men ...man|🙋",
+    "du bist|du bist|sen ...san|👉",
+    "er ist|er ist|u (erkak) ...dir|👨",
+    "sie ist|zi ist|u (ayol) ...dir|👩",
+    "wir sind|vir zint|biz ...miz|👫",
+    "Sie sind|zi zint|siz ...siz|🤵",
+    "der Student|der shtudEnt|talaba (erkak)|🎓",
+    "zu Hause|tsu hAuze|uyda|🏠",
+    "froh|fro|xursand|😄"
+   ],
+   "s": [
+    "Men talabaman.|Ich bin Student.|du ist|ix bin shtudEnt.",
+    "U (ayol) uyda.|Sie ist zu Hause.|er bist|zi ist tsu hAuze.",
+    "Biz O‘zbekistondanmiz.|Wir kommen aus Usbekistan.|ich bin|vir kOmen aus usbEkistan.",
+    "Sen uydamisan?|Bist du zu Hause?|ist sind|bist du tsu hAuze?",
+    "Men xursandman.|Ich bin froh.|du sie|ix bin fro."
+   ],
+   "qa": [
+    "Sind Sie Student?|Ja, ich bin Studentin.|Siz talabamisiz?|Ha, men talabaman.|Ja, sie ist zu Hause.;Ja, wir kommen aus Usbekistan.|zint zi shtudEnt?|ya, ix bin shtudEntin.",
+    "Ist er zu Hause?|Ja, er ist zu Hause.|U (erkak) uydami?|Ha, u uyda.|Ja, ich bin Student.;Ja, ich bin froh.|ist er tsu hAuze?|ya, er ist tsu hAuze."
+   ]
+  },
+  {
+   "id": "l6",
+   "t": "Oila",
+   "e": "Die Familie",
+   "tip": "**Das ist mein Bruder** — Bu mening akam (yoki ukam). Nemis tilida aka va uka — bitta so‘z: **der Bruder**, opa va singil — **die Schwester**.\n«Mening»: **der** va **das** so‘zlari bilan — **mein** (mein Vater), **die** so‘zlari bilan — **meine** (meine Mutter). Uyda ko‘pincha **Mama** va **Papa** deyiladi. «Sizning» — **Ihr / Ihre**.",
+   "w": [
+    "die Familie|di famIlie|oila|👪",
+    "der Vater|der fAta|ota|👨‍🦳",
+    "die Mutter|di mUta|ona|👩‍🦳",
+    "der Bruder|der brUda|aka, uka|👦",
+    "die Schwester|di shvEsta|opa, singil|👧",
+    "der Sohn|der zon|o‘g‘il|👶",
+    "die Tochter|di tOxta|qiz (farzand)|🎀",
+    "der Mann|der man|er (turmush o‘rtoq); erkak|🤵",
+    "die Frau|di frau|xotin, rafiqa; ayol|👰",
+    "die Kinder|di kInda|bolalar|🧒",
+    "mein|mayn|mening (der, das bilan)|mein",
+    "meine|mAyne|mening (die bilan)|meine"
+   ],
+   "s": [
+    "Bu mening akam.|Das ist mein Bruder.|meine Schwester|das ist mayn brUda.",
+    "Bu mening onam.|Das ist meine Mutter.|mein Vater|das ist mAyne mUta.",
+    "Mening xotinim uyda.|Meine Frau ist zu Hause.|mein Mann|mAyne frau ist tsu hAuze.",
+    "Bizning ikkita bolamiz bor.|Wir haben zwei Kinder.|drei Sohn|vir hAben tsvay kInda."
+   ],
+   "qa": [
+    "Ist das Ihr Bruder?|Ja, das ist mein Bruder.|Bu sizning akangizmi?|Ha, bu mening akam.|Ja, das ist meine Mutter.;Nein, ich bin Student.|ist das ir brUda?|ya, das ist mayn brUda.",
+    "Haben Sie Kinder?|Ja, ich habe eine Tochter.|Bolalaringiz bormi?|Ha, bitta qizim bor.|Ja, ich bin froh.;Nein, ich komme aus Usbekistan.|hAben zi kInda?|ya, ix hAbe Ayne tOxta."
+   ],
+   "who": [
+    "Timur",
+    "Laura"
+   ],
+   "d": [
+    "A|Wer ist das?|Bu kim?|ver ist das?",
+    "B|Das ist meine Familie.|Bu mening oilam.|das ist mAyne famIlie.",
+    "A|Ist das Ihr Mann?|Bu sizning eringizmi?|ist das ir man?",
+    "B|Ja, und das sind meine Kinder.|Ha, bular esa mening bolalarim.|ya, unt das zint mAyne kInda."
+   ]
+  },
+  {
+   "id": "l7",
+   "t": "Ranglar va artikllar",
+   "e": "Farben und Artikel",
+   "tip": "Nemis tilida har bir otning jinsi bor: **der** — erkak jinsi (der Ball), **die** — ayol jinsi (die Tasche), **das** — o‘rta jins (das Auto). Jinsni so‘z bilan birga yodlang!\nRangni aytish oson, u o‘zgarmaydi: **Das Auto ist rot** — Mashina qizil. **Die Tasche ist schwarz** — Sumka qora.",
+   "w": [
+    "rot|rot|qizil|🔴",
+    "blau|blau|ko‘k|🔵",
+    "grün|grün|yashil|🟢",
+    "gelb|gelp|sariq|🟡",
+    "weiß|vays|oq|⚪",
+    "schwarz|shvarts|qora|⚫",
+    "braun|braun|jigarrang|🟤",
+    "die Farbe|di fArbe|rang|🎨",
+    "das Auto|das Auto|mashina|🚗",
+    "die Tasche|di tAshe|sumka|👜",
+    "der Ball|der bal|to‘p|⚽"
+   ],
+   "s": [
+    "Mashina qizil.|Das Auto ist rot.|blau der|das Auto ist rot.",
+    "Sumka qora.|Die Tasche ist schwarz.|weiß das|di tAshe ist shvarts.",
+    "To‘p ko‘k va oq.|Der Ball ist blau und weiß.|gelb die|der bal ist blau unt vays.",
+    "Mening sumkam yashil.|Meine Tasche ist grün.|mein rot|mAyne tAshe ist grün."
+   ],
+   "qa": [
+    "Welche Farbe hat das Auto?|Das Auto ist rot.|Mashina qanday rangda?|Mashina qizil.|Die Tasche ist schwarz.;Ich bin froh.|vElxe fArbe hat das Auto?|das Auto ist rot.",
+    "Ist der Ball gelb?|Nein, der Ball ist blau.|To‘p sariqmi?|Yo‘q, to‘p ko‘k.|Ja, das ist meine Mutter.;Nein, danke.|ist der bal gelp?|nayn, der bal ist blau."
+   ]
+  },
+  {
+   "id": "l8",
+   "t": "Raqamlar 11–100",
+   "e": "Zahlen 11–100",
+   "tip": "13–19: raqam + **zehn**: dreizehn (13), vierzehn (14). Diqqat: **elf** (11), **zwölf** (12), **sechzehn** (16), **siebzehn** (17) — bir harf tushib qoladi.\nO‘nliklar **-zig** bilan: zwanzig (20), vierzig (40), lekin **dreißig** (30). Nemis tilida birlik oldin aytiladi: **einundzwanzig** — «bir va yigirma» = 21.",
+   "w": [
+    "elf|elf|o‘n bir|11",
+    "zwölf|tsvölf|o‘n ikki|12",
+    "dreizehn|drAytsen|o‘n uch|13",
+    "sechzehn|zExtsen|o‘n olti|16",
+    "zwanzig|tsvAntsix|yigirma|20",
+    "einundzwanzig|Aynunttsvantsix|yigirma bir|21",
+    "dreißig|drAysix|o‘ttiz|30",
+    "vierzig|fIrtsix|qirq|40",
+    "fünfzig|fÜnftsix|ellik|50",
+    "hundert|hUndat|yuz|100"
+   ],
+   "s": [
+    "Men yigirma yoshdaman.|Ich bin zwanzig Jahre alt.|elf zehn|ix bin tsvAntsix yAre alt.",
+    "Bu o‘n ikki yevro turadi.|Das kostet zwölf Euro.|elf zwei|das kOstet tsvölf Oyro."
+   ],
+   "qa": [
+    "Wie alt sind Sie?|Ich bin dreißig Jahre alt.|Necha yoshdasiz?|Men o‘ttiz yoshdaman.|Das kostet zwölf Euro.;Ich komme aus Usbekistan.|vi alt zint zi?|ix bin drAysix yAre alt.",
+    "Was kostet das?|Das kostet fünfzig Euro.|Bu necha pul?|Bu ellik yevro turadi.|Ich bin zwanzig Jahre alt.;Ja, bitte.|vas kOstet das?|das kOstet fÜnftsix Oyro."
+   ]
+  },
+  {
+   "id": "l9",
+   "t": "Ovqat va ichimliklar",
+   "e": "Essen und Trinken",
+   "tip": "**Ich möchte...** — Men ... xohlayman (xushmuomala so‘rash). **Ich möchte einen Kaffee, bitte** — Bitta qahva, iltimos.\n«Bitta»: der so‘zlari bilan — **einen** (einen Tee), das so‘zlari bilan — **ein** (ein Brot), die so‘zlari bilan — **eine** (eine Suppe). Fe’ldan keyin der so‘zlari shunday o‘zgaradi.",
+   "w": [
+    "das Brot|das brot|non|🍞",
+    "das Wasser|das vAsa|suv|💧",
+    "der Tee|der te|choy|🍵",
+    "der Kaffee|der kAfe|qahva|☕",
+    "die Milch|di milx|sut|🥛",
+    "das Fleisch|das flaysh|go‘sht|🥩",
+    "der Reis|der rays|guruch|🍚",
+    "die Suppe|di zUpe|sho‘rva|🍲",
+    "das Ei|das ay|tuxum|🥚",
+    "der Zucker|der tsUka|shakar|🍬",
+    "essen|Esen|yemoq|🍽️",
+    "trinken|trInken|ichmoq|🥤"
+   ],
+   "s": [
+    "Men choy xohlayman.|Ich möchte einen Tee.|ein Wasser|ix mÖxte Aynen te.",
+    "Bitta qahva, iltimos.|Einen Kaffee, bitte.|eine Milch|Aynen kAfe, bIte.",
+    "Men non va go‘sht yeyman.|Ich esse Brot und Fleisch.|trinke Reis|ix Ese brot unt flaysh.",
+    "U (erkak) suv ichadi.|Er trinkt Wasser.|isst Tee|er trinkt vAsa."
+   ],
+   "qa": [
+    "Was möchten Sie?|Einen Tee, bitte.|Nima xohlaysiz?|Bitta choy, iltimos.|Ich bin froh.;Das ist meine Mutter.|vas mÖxten zi?|Aynen te, bIte.",
+    "Möchten Sie Zucker?|Nein, danke.|Shakar xohlaysizmi?|Yo‘q, rahmat.|Das kostet zwölf Euro.;Ich heiße Anna.|mÖxten zi tsUka?|nayn, dAnke."
+   ]
+  },
+  {
+   "id": "l10",
+   "t": "Uy va buyumlar",
+   "e": "Die Wohnung",
+   "tip": "**Ich wohne in...** — Men ...da yashayman. **Wo wohnen Sie?** — Qayerda yashaysiz?\n**Es gibt...** — ... bor. **Im Zimmer gibt es ein Bett** — Xonada karavot bor. **Wo ist...?** — ... qayerda?",
+   "w": [
+    "die Wohnung|di vOnung|kvartira|🏢",
+    "das Zimmer|das tsIma|xona|🚪",
+    "die Küche|di kÜxe|oshxona|🍳",
+    "das Bad|das bat|vannaxona|🛁",
+    "das Bett|das bet|karavot|🛏️",
+    "der Stuhl|der shtul|stul|🪑",
+    "das Fenster|das fEnsta|deraza|🪟",
+    "die Tür|di tür|eshik|🚪",
+    "der Schlüssel|der shlÜsel|kalit|🔑",
+    "wohnen|vOnen|yashamoq|🏠",
+    "es gibt|es gipt|bor|✔️"
+   ],
+   "s": [
+    "Men Toshkentda yashayman.|Ich wohne in Taschkent.|wohnt Zimmer|ix vOne in tashkEnt.",
+    "Kvartirada ikkita xona bor.|Die Wohnung hat zwei Zimmer.|gibt Küche|di vOnung hat tsvay tsIma.",
+    "Kalit qayerda?|Wo ist der Schlüssel?|die Tür|vo ist der shlÜsel?",
+    "Xonada karavot bor.|Im Zimmer gibt es ein Bett.|Küche Tür|im tsIma gipt es ayn bet."
+   ],
+   "qa": [
+    "Wo wohnen Sie?|Ich wohne in Berlin.|Qayerda yashaysiz?|Men Berlinda yashayman.|Das ist meine Mutter.;Einen Tee, bitte.|vo vOnen zi?|ix vOne in berlIn.",
+    "Wo ist der Schlüssel?|Der Schlüssel ist in der Küche.|Kalit qayerda?|Kalit oshxonada.|Ich wohne in Berlin.;Nein, danke.|vo ist der shlÜsel?|der shlÜsel ist in der kÜxe."
+   ]
+  },
+  {
+   "id": "l11",
+   "t": "Harakat so‘zlari",
+   "e": "Verben",
+   "tip": "Nemis fe’llari **-en** bilan tugaydi: machen (qilmoq), arbeiten (ishlamoq). Hozirgi zamonda oxiri o‘zgaradi: **ich mache, du machst, er macht, wir machen**.\nGapda fe’l doim **ikkinchi** o‘rinda turadi: **Ich arbeite heute** — Men bugun ishlayman. **Heute arbeite ich** — Bugun men ishlayman.",
+   "w": [
+    "machen|mAxen|qilmoq|🛠️",
+    "arbeiten|Arbayten|ishlamoq|💼",
+    "lernen|lErnen|o‘rganmoq|📚",
+    "sprechen|shprExen|gapirmoq|🗣️",
+    "gehen|gEen|bormoq (piyoda)|🚶",
+    "kommen|kOmen|kelmoq|🏃",
+    "schlafen|shlAfen|uxlamoq|😴",
+    "lesen|lEzen|o‘qimoq|📖",
+    "schreiben|shrAyben|yozmoq|✍️",
+    "kaufen|kAufen|sotib olmoq|🛒",
+    "verstehen|fershtEen|tushunmoq|💡",
+    "helfen|hElfen|yordam bermoq|🤝"
+   ],
+   "s": [
+    "Men nemis tilini o‘rganyapman.|Ich lerne Deutsch.|lernst Russisch|ix lErne doych.",
+    "U (erkak) qurilishda ishlaydi.|Er arbeitet auf dem Bau.|arbeite im|er Arbaytet auf dem bau.",
+    "Siz nemischa gapirasizmi?|Sprechen Sie Deutsch?|spricht du|shprExen zi doych?",
+    "Men tushunmayapman.|Ich verstehe nicht.|gut kaufe|ix fershtEe nixt.",
+    "Biz bugun ishlaymiz.|Wir arbeiten heute.|arbeitet ich|vir Arbayten hOyte."
+   ],
+   "qa": [
+    "Was machen Sie?|Ich lerne Deutsch.|Nima qilyapsiz?|Men nemis tilini o‘rganyapman.|Ich wohne in Berlin.;Das kostet fünfzig Euro.|vas mAxen zi?|ix lErne doych.",
+    "Verstehen Sie Deutsch?|Ja, ein bisschen.|Nemischani tushunasizmi?|Ha, ozgina.|Ja, das ist meine Mutter.;Nein, der Ball ist blau.|fershtEen zi doych?|ya, ayn bIsxen."
+   ]
+  },
+  {
+   "id": "l12",
+   "t": "Kunlar va vaqt",
+   "e": "Tage und Zeit",
+   "tip": "Hafta kunlari katta harf bilan yoziladi va hammasi **der** so‘zlari: Montag, Dienstag... «Dushanba kuni» — **am Montag**.\n**heute** — bugun, **morgen** — ertaga, **gestern** — kecha. Diqqat: **morgen** (ertaga) va **der Morgen** (tong) — boshqa-boshqa so‘zlar!",
+   "w": [
+    "Montag|mOntak|dushanba|1",
+    "Dienstag|dInstak|seshanba|2",
+    "Mittwoch|mItvox|chorshanba|3",
+    "Donnerstag|dOnastak|payshanba|4",
+    "Freitag|frAytak|juma|5",
+    "Samstag|zAmstak|shanba|6",
+    "Sonntag|zOntak|yakshanba|7",
+    "heute|hOyte|bugun|📅",
+    "morgen|mOrgen|ertaga|➡️",
+    "gestern|gEstan|kecha|⬅️",
+    "die Woche|di vOxe|hafta|🗓️"
+   ],
+   "s": [
+    "Bugun dushanba.|Heute ist Montag.|morgen Freitag|hOyte ist mOntak.",
+    "Ertaga men ishlayman.|Morgen arbeite ich.|gestern heute|mOrgen Arbayte ix.",
+    "Shanba kuni men uydaman.|Am Samstag bin ich zu Hause.|Sonntag ist|am zAmstak bin ix tsu hAuze.",
+    "Kecha juma edi.|Gestern war Freitag.|heute ist|gEstan var frAytak."
+   ],
+   "qa": [
+    "Welcher Tag ist heute?|Heute ist Mittwoch.|Bugun qaysi kun?|Bugun chorshanba.|Morgen arbeite ich.;Ich lerne Deutsch.|vElxa tak ist hOyte?|hOyte ist mItvox.",
+    "Arbeiten Sie am Sonntag?|Nein, am Sonntag bin ich zu Hause.|Yakshanba kuni ishlaysizmi?|Yo‘q, yakshanba kuni uydaman.|Ja, ein bisschen.;Heute ist Montag.|Arbayten zi am zOntak?|nayn, am zOntak bin ix tsu hAuze."
+   ]
+  },
+  {
+   "id": "l13",
+   "t": "Shahar va transport",
+   "e": "Stadt und Verkehr",
+   "tip": "**Ich fahre mit dem Bus** — Men avtobusda boraman. Transport bilan: **mit dem** (der, das so‘zlari), **mit der** (die so‘zlari): mit der U-Bahn.\n**fahren** — transportda bormoq, **gehen** — piyoda bormoq. **Wo ist der Bahnhof?** — Vokzal qayerda?",
+   "w": [
+    "die Stadt|di shtat|shahar|🏙️",
+    "die Straße|di shtrAse|ko‘cha|🛣️",
+    "der Bus|der bus|avtobus|🚌",
+    "die U-Bahn|di Uban|metro|🚇",
+    "der Zug|der tsuk|poyezd|🚆",
+    "die Haltestelle|di hAlteshtele|bekat|🚏",
+    "der Bahnhof|der bAnhof|vokzal|🚉",
+    "der Flughafen|der flUkhafen|aeroport|✈️",
+    "die Fahrkarte|di fArkarte|chipta (yo‘l)|🎫",
+    "fahren|fAren|bormoq (transportda)|🚗",
+    "links|links|chapga|⬅️",
+    "rechts|rexts|o‘ngga|➡️",
+    "geradeaus|geradeAus|to‘g‘riga|⬆️"
+   ],
+   "s": [
+    "Men avtobusda boraman.|Ich fahre mit dem Bus.|Zug der|ix fAre mit dem bus.",
+    "Vokzal qayerda?|Wo ist der Bahnhof?|die Straße|vo ist der bAnhof?",
+    "Chapga, keyin to‘g‘riga.|Links, dann geradeaus.|rechts Bus|links, dan geradeAus.",
+    "Bekat o‘ng tomonda.|Die Haltestelle ist rechts.|links der|di hAlteshtele ist rexts."
+   ],
+   "qa": [
+    "Wie fahren Sie zur Arbeit?|Ich fahre mit der U-Bahn.|Ishga nima bilan borasiz?|Metroda boraman.|Heute ist Montag.;Ich lerne Deutsch.|vi fAren zi tsur Arbayt?|ix fAre mit der Uban.",
+    "Wo ist die Haltestelle?|Die Haltestelle ist links.|Bekat qayerda?|Bekat chap tomonda.|Ich fahre mit dem Bus.;Nein, danke.|vo ist di hAlteshtele?|di hAlteshtele ist links."
+   ]
+  },
+  {
+   "id": "l14",
+   "t": "Kasblar",
+   "e": "Berufe",
+   "tip": "Kasb aytilganda artikl qo‘yilmaydi: **Ich bin Fahrer** — Men haydovchiman. Ayollar uchun ko‘pincha **-in** qo‘shiladi: der Lehrer — die Lehrerin.\n**Was sind Sie von Beruf?** — Kasbingiz nima? **Ich arbeite als Koch** — Men oshpaz bo‘lib ishlayman.",
+   "w": [
+    "der Beruf|der berUf|kasb|💼",
+    "der Arzt|der artst|shifokor|👨‍⚕️",
+    "die Krankenschwester|di krAnkenshvesta|hamshira|👩‍⚕️",
+    "der Lehrer|der lEra|o‘qituvchi (erkak)|👨‍🏫",
+    "die Lehrerin|di lErerin|o‘qituvchi (ayol)|👩‍🏫",
+    "der Fahrer|der fAra|haydovchi|🚚",
+    "der Koch|der kox|oshpaz|👨‍🍳",
+    "der Bauarbeiter|der bAuarbayta|quruvchi|👷",
+    "der Elektriker|der elEktrika|elektrik|⚡",
+    "der Verkäufer|der ferkOyfa|sotuvchi|🛍️",
+    "der Kellner|der kElna|ofitsiant|🍽️",
+    "der Mechaniker|der mexAnika|mexanik|🔧"
+   ],
+   "s": [
+    "Men haydovchiman.|Ich bin Fahrer.|Koch Arzt|ix bin fAra.",
+    "U (ayol) hamshira.|Sie ist Krankenschwester.|er Lehrer|zi ist krAnkenshvesta.",
+    "Men oshpaz bo‘lib ishlayman.|Ich arbeite als Koch.|bin Kellner|ix Arbayte als kox.",
+    "Akam quruvchi.|Mein Bruder ist Bauarbeiter.|meine Fahrer|mayn brUda ist bAuarbayta."
+   ],
+   "qa": [
+    "Was sind Sie von Beruf?|Ich bin Krankenschwester.|Kasbingiz nima?|Men hamshiraman.|Ich fahre mit dem Bus.;Heute ist Montag.|vas zint zi fon berUf?|ix bin krAnkenshvesta.",
+    "Wo arbeiten Sie?|Ich arbeite in einem Restaurant.|Qayerda ishlaysiz?|Men restoranda ishlayman.|Ich bin zwanzig Jahre alt.;Ja, ein bisschen.|vo Arbayten zi?|ix Arbayte in Aynem restorAn."
+   ]
+  },
+  {
+   "id": "l15",
+   "t": "Savollar",
+   "e": "Fragen",
+   "tip": "Savol so‘zlari **W** bilan boshlanadi: **wer** — kim, **was** — nima, **wo** — qayerda, **woher** — qayerdan, **wohin** — qayerga, **wann** — qachon, **wie** — qanday.\nSavol so‘zidan keyin darhol fe’l keladi: **Wo wohnen Sie?** «Ha yoki yo‘q» savolida esa fe’l birinchi turadi: **Wohnen Sie hier?** — Shu yerda yashaysizmi?",
+   "w": [
+    "wer|ver|kim|❓",
+    "was|vas|nima|❔",
+    "wo|vo|qayerda|📍",
+    "woher|vohEr|qayerdan|🛫",
+    "wohin|vohIn|qayerga|🛬",
+    "wann|van|qachon|⏰",
+    "wie|vi|qanday|🤔",
+    "warum|varUm|nima uchun|🧐",
+    "wie viel|vi fil|qancha|🔢",
+    "welche|vElxe|qaysi|👆"
+   ],
+   "s": [
+    "Siz qayerga borasiz?|Wohin gehen Sie?|woher wo|vohIn gEen zi?",
+    "Bu kim?|Wer ist das?|was wann|ver ist das?",
+    "Do‘kon qachon ochiladi?|Wann öffnet der Laden?|wie wo|van Öfnet der lAden?",
+    "Bu nima?|Was ist das?|wer wie|vas ist das?",
+    "Bu qancha turadi?|Wie viel kostet das?|was wo|vi fil kOstet das?"
+   ],
+   "qa": [
+    "Wohin fahren Sie?|Ich fahre nach Berlin.|Qayerga ketyapsiz?|Men Berlinga ketyapman.|Ich bin Fahrer.;Heute ist Montag.|vohIn fAren zi?|ix fAre nax berlIn.",
+    "Warum lernen Sie Deutsch?|Ich möchte in Deutschland arbeiten.|Nima uchun nemis tilini o‘rganyapsiz?|Men Germaniyada ishlamoqchiman.|Das kostet fünfzig Euro.;Ich wohne in Berlin.|varUm lErnen zi doych?|ix mÖxte in dOychlant Arbayten."
+   ]
+  },
+  {
+   "id": "l16",
+   "t": "Xarid va pul",
+   "e": "Einkaufen",
+   "tip": "**Was kostet das?** — Bu qancha turadi? Javob: **Das kostet zehn Euro** — Bu o‘n yevro turadi. **teuer** — qimmat, **billig** — arzon.\nKassada: **Kann ich mit Karte zahlen?** — Karta bilan to‘lasam bo‘ladimi? **zahlen** va **bezahlen** — ikkalasi ham «to‘lamoq».",
+   "w": [
+    "Was kostet das?|vas kOstet das?|Bu qancha turadi?|💬",
+    "der Euro|der Oyro|yevro|💶",
+    "das Geld|das gelt|pul|💵",
+    "teuer|tOya|qimmat|💎",
+    "billig|bIlix|arzon|🏷️",
+    "bezahlen|betsAlen|to‘lamoq|💳",
+    "die Karte|di kArte|karta|🪪",
+    "bar|bar|naqd|💰",
+    "der Laden|der lAden|do‘kon|🏪",
+    "der Supermarkt|der zUpamarkt|supermarket|🛒",
+    "die Kasse|di kAse|kassa|🧾"
+   ],
+   "s": [
+    "Bu juda qimmat.|Das ist sehr teuer.|billig Geld|das ist zer tOya.",
+    "Karta bilan to‘lasam bo‘ladimi?|Kann ich mit Karte zahlen?|bar Kasse|kan ix mit kArte tsAlen?",
+    "Men naqd to‘layman.|Ich zahle bar.|Karte teuer|ix tsAle bar.",
+    "Supermarket qayerda?|Wo ist der Supermarkt?|Laden die|vo ist der zUpamarkt?"
+   ],
+   "qa": [
+    "Was kostet das?|Das kostet drei Euro.|Bu qancha turadi?|Bu uch yevro turadi.|Ich zahle bar.;Ich bin Fahrer.|vas kOstet das?|das kOstet dray Oyro.",
+    "Zahlen Sie bar oder mit Karte?|Mit Karte, bitte.|Naqd to‘laysizmi yoki karta bilanmi?|Karta bilan, iltimos.|Das ist sehr teuer.;Wo ist der Supermarkt?|tsAlen zi bar Oda mit kArte?|mit kArte, bIte."
+   ]
+  },
+  {
+   "id": "l17",
+   "t": "Sifatlar",
+   "e": "Adjektive",
+   "tip": "Sifat fe’ldan keyin o‘zgarmaydi: **Das Haus ist groß** — Uy katta. **Das Wetter ist schön** — Havo chiroyli.\nQarama-qarshi so‘zlarni juft qilib yodlang: groß — klein, gut — schlecht, neu — alt, warm — kalt, schnell — langsam.",
+   "w": [
+    "groß|gros|katta|🐘",
+    "klein|klayn|kichik|🐭",
+    "gut|gut|yaxshi|👍",
+    "schlecht|shlext|yomon|👎",
+    "neu|noy|yangi|✨",
+    "alt|alt|eski; qari|🕰️",
+    "schön|shön|chiroyli|🌸",
+    "warm|varm|iliq|🌤️",
+    "kalt|kalt|sovuq|❄️",
+    "schnell|shnel|tez|🏎️",
+    "langsam|lAngzam|sekin|🐢",
+    "müde|mÜde|charchagan|😩"
+   ],
+   "s": [
+    "Uy katta.|Das Haus ist groß.|klein die|das haus ist gros.",
+    "Mening kvartiram kichik, lekin yangi.|Meine Wohnung ist klein, aber neu.|alt groß|mAyne vOnung ist klayn, Aba noy.",
+    "Bugun sovuq.|Heute ist es kalt.|warm morgen|hOyte ist es kalt.",
+    "Men charchadim.|Ich bin müde.|du gut|ix bin mÜde.",
+    "Iltimos, sekin gapiring.|Bitte sprechen Sie langsam.|schnell du|bIte shprExen zi lAngzam."
+   ],
+   "qa": [
+    "Wie ist Ihre Wohnung?|Sie ist klein, aber schön.|Kvartirangiz qanday?|U kichik, lekin chiroyli.|Ich bin Fahrer.;Heute ist Montag.|vi ist Ire vOnung?|zi ist klayn, Aba shön.",
+    "Ist das Auto neu?|Nein, es ist alt.|Mashina yangimi?|Yo‘q, u eski.|Ja, ich bin müde.;Ich zahle bar.|ist das Auto noy?|nayn, es ist alt."
+   ]
+  },
+  {
+   "id": "l18",
+   "t": "Foydali iboralar",
+   "e": "Nützliche Sätze",
+   "tip": "Bu iboralar sizni har qanday vaziyatda qutqaradi. Tushunmasangiz, uyalmang: **Ich verstehe nicht** — Tushunmayapman. **Langsamer, bitte** — Sekinroq, iltimos.\n**Noch einmal, bitte** — Yana bir marta, iltimos. **Was bedeutet das?** — Bu nimani anglatadi?",
+   "w": [
+    "Ich verstehe nicht|ix fershtEe nixt|Tushunmayapman|🤷",
+    "Langsamer, bitte|lAngzama, bIte|Sekinroq, iltimos|🐌",
+    "Noch einmal, bitte|nox Aynmal, bIte|Yana bir marta, iltimos|🔁",
+    "Was bedeutet das?|vas bedOytet das?|Bu nimani anglatadi?|💭",
+    "Wie sagt man das auf Deutsch?|vi zakt man das auf doych?|Buni nemischa qanday aytiladi?|🇩🇪",
+    "Ich spreche wenig Deutsch|ix shprExe vEnix doych|Men nemischani kam bilaman|🤏",
+    "Ich weiß nicht|ix vays nixt|Bilmayman|🤷‍♂️",
+    "Hilfe!|hIlfe!|Yordam bering!|🆘",
+    "Alles klar|Ales klar|Hammasi tushunarli|✅",
+    "Moment, bitte|momEnt, bIte|Bir daqiqa, iltimos|⏳"
+   ],
+   "s": [
+    "Kechirasiz, tushunmayapman.|Entschuldigung, ich verstehe nicht.|weiß bitte|entshUldigung, ix fershtEe nixt.",
+    "Yana bir marta, iltimos.|Noch einmal, bitte.|langsam was|nox Aynmal, bIte.",
+    "Men nemischani kam bilaman.|Ich spreche wenig Deutsch.|sprichst viel|ix shprExe vEnix doych.",
+    "Buni nemischa qanday aytiladi?|Wie sagt man das auf Deutsch?|was ich|vi zakt man das auf doych?"
+   ],
+   "qa": [
+    "Verstehen Sie mich?|Nicht ganz. Langsamer, bitte.|Meni tushunyapsizmi?|Unchalik emas. Sekinroq, iltimos.|Ich bin müde.;Das kostet drei Euro.|fershtEen zi mix?|nixt gants. lAngzama, bIte.",
+    "Was bedeutet „Feierabend“?|Das ist das Ende der Arbeit.|«Feierabend» nimani anglatadi?|Bu ish kunining tugashi.|Ich fahre mit dem Bus.;Heute ist Montag.|vas bedOytet „fAyerabent“?|das ist das Ende der Arbayt."
+   ],
+   "who": [
+    "Anvar",
+    "Frau Müller"
+   ],
+   "d": [
+    "A|Entschuldigung, wo ist der Bahnhof?|Kechirasiz, vokzal qayerda?|entshUldigung, vo ist der bAnhof?",
+    "B|Geradeaus und dann links.|To‘g‘riga, keyin chapga.|geradeAus unt dan links.",
+    "A|Langsamer, bitte. Ich spreche wenig Deutsch.|Sekinroq, iltimos. Men nemischani kam bilaman.|lAngzama, bIte. ix shprExe vEnix doych.",
+    "B|Geradeaus — und dann links.|To‘g‘riga — keyin chapga.|geradeAus — unt dan links.",
+    "A|Alles klar. Danke schön!|Hammasi tushunarli. Katta rahmat!|Ales klar. dAnke shön!"
+   ]
+  },
+  {
+   "id": "l19",
+   "t": "Kun tartibi",
+   "e": "Der Tagesablauf",
+   "tip": "Ba’zi fe’llar ikkiga bo‘linadi: **aufstehen** (turmoq) → **Ich stehe um sieben Uhr auf** — Men soat yettida turaman. Old qismi (auf) gap oxiriga ketadi.\nVaqt: **um sieben Uhr** — soat yettida. Tartib: **zuerst** — avval, **dann** — keyin, **am Abend** — kechqurun.",
+   "w": [
+    "aufstehen|Aufshteen|(uyqudan) turmoq|⏰",
+    "frühstücken|frÜshtüken|nonushta qilmoq|🥐",
+    "duschen|dUshen|dush qabul qilmoq|🚿",
+    "zur Arbeit gehen|tsur Arbayt gEen|ishga bormoq|🏢",
+    "zu Mittag essen|tsu mItak Esen|tushlik qilmoq|🍛",
+    "nach Hause kommen|nax hAuze kOmen|uyga kelmoq|🏠",
+    "kochen|kOxen|ovqat pishirmoq|🍳",
+    "fernsehen|fErnzeen|televizor ko‘rmoq|📺",
+    "ins Bett gehen|ins bet gEen|uxlashga yotmoq|🛏️",
+    "um sieben Uhr|um zIben ur|soat yettida|🕖",
+    "zuerst|tsuErst|avval|1️⃣",
+    "dann|dan|keyin|2️⃣"
+   ],
+   "s": [
+    "Men soat oltida turaman.|Ich stehe um sechs Uhr auf.|sieben steht|ix shtEe um zeks ur auf.",
+    "Keyin nonushta qilaman.|Dann frühstücke ich.|zuerst du|dan frÜshtüke ix.",
+    "Soat sakkizda ishga boraman.|Um acht Uhr gehe ich zur Arbeit.|fahre neun|um axt ur gEe ix tsur Arbayt.",
+    "Kechqurun televizor ko‘raman.|Am Abend sehe ich fern.|Morgen kochst|am Abent zEe ix fern."
+   ],
+   "qa": [
+    "Wann stehen Sie auf?|Ich stehe um sieben Uhr auf.|Qachon turasiz?|Soat yettida turaman.|Ich bin Fahrer.;Ich zahle bar.|van shtEen zi auf?|ix shtEe um zIben ur auf.",
+    "Was machen Sie am Abend?|Ich koche und sehe fern.|Kechqurun nima qilasiz?|Ovqat pishiraman va televizor ko‘raman.|Ich stehe um sieben Uhr auf.;Das ist sehr teuer.|vas mAxen zi am Abent?|ix kOxe unt zEe fern."
+   ]
+  },
+  {
+   "id": "l20",
+   "t": "Soat va vaqt",
+   "e": "Wie spät ist es?",
+   "tip": "**Wie spät ist es?** yoki **Wie viel Uhr ist es?** — Soat necha? Javob: **Es ist drei Uhr** — Soat uch.\nYarim soat boshqacha aytiladi: **halb vier** — uch yarim (so‘zma-so‘z: «to‘rtning yarmi»)! **Viertel nach drei** — uchdan o‘n besh daqiqa o‘tdi, **Viertel vor vier** — to‘rtga o‘n besh daqiqa qoldi.",
+   "w": [
+    "Wie spät ist es?|vi shpet ist es?|Soat necha?|⌚",
+    "die Uhr|di ur|soat (asbob)|🕐",
+    "die Stunde|di shtUnde|soat (60 daqiqa)|⏳",
+    "die Minute|di minUte|daqiqa|⏱️",
+    "halb|halp|yarim|🌓",
+    "Viertel nach|fIrtel nax|o‘n besh daqiqa o‘tdi|🕒",
+    "Viertel vor|fIrtel for|o‘n besh daqiqa qoldi|🕘",
+    "früh|frü|erta|🌄",
+    "spät|shpet|kech|🌃",
+    "der Termin|der termIn|uchrashuv vaqti|📆",
+    "pünktlich|pÜnktlix|o‘z vaqtida|🎯"
+   ],
+   "s": [
+    "Soat uch.|Es ist drei Uhr.|halb Minute|es ist dray ur.",
+    "Soat to‘qqiz yarim.|Es ist halb zehn.|neun Viertel|es ist halp tsen.",
+    "Kechirasiz, soat necha?|Entschuldigung, wie spät ist es?|wann Uhr|entshUldigung, vi shpet ist es?",
+    "Soat ikkida uchrashuvim bor.|Ich habe um zwei Uhr einen Termin.|drei Stunde|ix hAbe um tsvay ur Aynen termIn."
+   ],
+   "qa": [
+    "Wie viel Uhr ist es?|Es ist Viertel nach acht.|Soat necha?|Sakkizdan o‘n besh daqiqa o‘tdi.|Ich stehe um sieben Uhr auf.;Ich koche und sehe fern.|vi fil ur ist es?|es ist fIrtel nax axt.",
+    "Wann haben Sie einen Termin?|Um halb elf.|Uchrashuvingiz qachon?|O‘n yarimda.|Das ist sehr teuer.;Ich bin müde.|van hAben zi Aynen termIn?|um halp elf."
+   ]
+  },
+  {
+   "id": "l21",
+   "t": "Inkor: nicht va kein",
+   "e": "Nicht und kein",
+   "tip": "**nicht** — fe’l va sifatni inkor qiladi: **Ich arbeite nicht** — Men ishlamayman. **Das ist nicht teuer** — Bu qimmat emas.\n**kein** — otni inkor qiladi («hech qanday ... yo‘q»): **Ich habe kein Auto** — Mashinam yo‘q. die so‘zlari bilan — **keine** (Ich habe keine Zeit), fe’ldan keyin der so‘zlari bilan — **keinen** (Ich habe keinen Hunger).",
+   "w": [
+    "nicht|nixt|emas; -ma|🚫",
+    "kein|kayn|hech qanday (der, das bilan)|0️⃣",
+    "keine|kAyne|hech qanday (die bilan)|⭕",
+    "haben|hAben|ega bo‘lmoq|🤲",
+    "ich habe|ix hAbe|menda bor|✋",
+    "die Zeit|di tsayt|vaqt|⌛",
+    "der Hunger|der hUnga|ochlik (qorin)|🍽️",
+    "der Durst|der durst|chanqoq|🥤",
+    "das Problem|das problEm|muammo|⚠️",
+    "Keine Ahnung!|kAyne Anung!|Bilmadim!|🤷",
+    "nichts|nixts|hech narsa|🫥"
+   ],
+   "s": [
+    "Mashinam yo‘q.|Ich habe kein Auto.|keine nicht|ix hAbe kayn Auto.",
+    "Vaqtim yo‘q.|Ich habe keine Zeit.|kein nicht|ix hAbe kAyne tsayt.",
+    "Bu qimmat emas.|Das ist nicht teuer.|kein billig|das ist nixt tOya.",
+    "Men bugun ishlamayman.|Ich arbeite heute nicht.|keine morgen|ix Arbayte hOyte nixt.",
+    "Men hech narsani bilmayman.|Ich weiß nichts.|nicht kein|ix vays nixts."
+   ],
+   "qa": [
+    "Haben Sie Hunger?|Nein, ich habe keinen Hunger.|Qorningiz ochmi?|Yo‘q, qornim och emas.|Ich habe kein Auto.;Es ist drei Uhr.|hAben zi hUnga?|nayn, ix hAbe kAynen hUnga.",
+    "Arbeiten Sie heute?|Nein, heute arbeite ich nicht.|Bugun ishlaysizmi?|Yo‘q, bugun ishlamayman.|Das ist nicht teuer.;Ich heiße Anna.|Arbayten zi hOyte?|nayn, hOyte Arbayte ix nixt."
+   ]
+  },
+  {
+   "id": "l22",
+   "t": "Qila olaman: können, müssen",
+   "e": "Können, müssen, dürfen",
+   "tip": "**können** — qila olmoq: **Ich kann Deutsch sprechen** — Men nemischa gapira olaman. Ikkinchi fe’l gap oxiriga ketadi!\n**müssen** — majbur bo‘lmoq: **Ich muss arbeiten** — Men ishlashim kerak. **dürfen** — ruxsat bo‘lmoq: **Darf ich rauchen?** — Chekish mumkinmi? **Hier darf man nicht rauchen** — Bu yerda chekish mumkin emas.",
+   "w": [
+    "können|kÖnen|qila olmoq|💪",
+    "ich kann|ix kan|men qila olaman|👍",
+    "müssen|mÜsen|majbur bo‘lmoq|❗",
+    "ich muss|ix mus|men ...ishim kerak|☝️",
+    "dürfen|dÜrfen|ruxsat bo‘lmoq|🆗",
+    "Darf ich...?|darf ix...?|...sam maylimi?|🙋",
+    "wollen|vOlen|xohlamoq|💭",
+    "Auto fahren|Auto fAren|mashina haydamoq|🚗",
+    "schwimmen|shvImen|suzmoq|🏊",
+    "rauchen|rAuxen|chekmoq|🚬",
+    "warten|vArten|kutmoq|⏳",
+    "fragen|frAgen|so‘ramoq|❓"
+   ],
+   "s": [
+    "Men mashina hayday olaman.|Ich kann Auto fahren.|muss schwimmen|ix kan Auto fAren.",
+    "Men bugun ishlashim kerak.|Ich muss heute arbeiten.|kann morgen|ix mus hOyte Arbayten.",
+    "Bu yerda chekish mumkin emas.|Hier darf man nicht rauchen.|kann ich|hir darf man nixt rAuxen.",
+    "Bir narsa so‘rasam maylimi?|Darf ich etwas fragen?|muss warten|darf ix Etvas frAgen?",
+    "Iltimos, kuting.|Bitte warten Sie.|fragen ich|bIte vArten zi."
+   ],
+   "qa": [
+    "Können Sie Auto fahren?|Ja, ich habe einen Führerschein.|Mashina hayday olasizmi?|Ha, menda haydovchilik guvohnomasi bor.|Ich muss heute arbeiten.;Hier darf man nicht rauchen.|kÖnen zi Auto fAren?|ya, ix hAbe Aynen fÜrashayn.",
+    "Darf ich hier parken?|Nein, hier dürfen Sie nicht parken.|Bu yerda mashina qo‘ysam maylimi?|Yo‘q, bu yerda mashina qo‘yish mumkin emas.|Ja, ich kann schwimmen.;Ich habe keine Zeit.|darf ix hir pArken?|nayn, hir dÜrfen zi nixt pArken."
+   ]
+  },
+  {
+   "id": "l23",
+   "t": "Yaqinda nima bor?",
+   "e": "Was gibt es hier?",
+   "tip": "**Gibt es hier eine Apotheke?** — Bu yerda dorixona bormi? **es gibt** — bor; undan keyin der so‘zlari **einen** bo‘ladi: Es gibt einen Supermarkt.\nJoy: **in der Nähe** — yaqinda, **neben** — yonida, **gegenüber** — qarshisida, **hinter** — orqasida.",
+   "w": [
+    "die Apotheke|di apotEke|dorixona|💊",
+    "die Bank|di bank|bank|🏦",
+    "die Post|di post|pochta|📮",
+    "das Krankenhaus|das krAnkenhaus|kasalxona|🏥",
+    "der Park|der park|bog‘ (park)|🌳",
+    "die Schule|di shUle|maktab|🏫",
+    "das Restaurant|das restorAn|restoran|🍝",
+    "in der Nähe|in der nEe|yaqinda|📍",
+    "neben|nEben|yonida|↔️",
+    "gegenüber|gegenÜba|qarshisida|🔄",
+    "hinter|hInta|orqasida|🔙"
+   ],
+   "s": [
+    "Bu yerda dorixona bormi?|Gibt es hier eine Apotheke?|einen Bank|gipt es hir Ayne apotEke?",
+    "Bank pochtaning yonida.|Die Bank ist neben der Post.|hinter Schule|di bank ist nEben der post.",
+    "Yaqinda supermarket bor.|In der Nähe gibt es einen Supermarkt.|eine Park|in der nEe gipt es Aynen zUpamarkt.",
+    "Maktab parkning qarshisida.|Die Schule ist gegenüber dem Park.|neben Post|di shUle ist gegenÜba dem park."
+   ],
+   "qa": [
+    "Wo ist hier eine Apotheke?|Gegenüber der Bank.|Bu yerda dorixona qayerda?|Bankning qarshisida.|Ich habe keine Zeit.;Es ist halb zehn.|vo ist hir Ayne apotEke?|gegenÜba der bank.",
+    "Wo ist das Krankenhaus?|Hinter dem Park.|Kasalxona qayerda?|Parkning orqasida.|Ich kann Auto fahren.;Ich muss heute arbeiten.|vo ist das krAnkenhaus?|hInta dem park."
+   ]
+  },
+  {
+   "id": "l24",
+   "t": "Yo‘l so‘rash",
+   "e": "Nach dem Weg fragen",
+   "tip": "**Wie komme ich zum Bahnhof?** — Vokzalga qanday boraman? der va das so‘zlari bilan **zum**, die so‘zlari bilan **zur**: zur Post.\nJavobda: **Gehen Sie geradeaus** — To‘g‘riga yuring, **die erste Straße links** — birinchi ko‘chadan chapga, **an der Ampel rechts** — svetoforda o‘ngga.",
+   "w": [
+    "Wie komme ich zum...?|vi kOme ix tsum...?|...ga qanday boraman?|💬",
+    "der Weg|der vek|yo‘l|🛤️",
+    "die Ampel|di Ampel|svetofor|🚦",
+    "die Kreuzung|di krOytsung|chorraha|🔀",
+    "die Ecke|di Eke|burchak|📐",
+    "die erste Straße|di Erste shtrAse|birinchi ko‘cha|1️⃣",
+    "weit|vayt|uzoq|🔭",
+    "nah|na|yaqin|👣",
+    "zu Fuß|tsu fus|piyoda|🚶",
+    "der Stadtplan|der shtatplAn|shahar xaritasi|🗺️",
+    "Ich habe mich verlaufen|ix hAbe mix ferlAufen|Adashib qoldim|😕"
+   ],
+   "s": [
+    "Vokzalga qanday boraman?|Wie komme ich zum Bahnhof?|zur Post|vi kOme ix tsum bAnhof?",
+    "To‘g‘riga yuring, keyin o‘ngga.|Gehen Sie geradeaus, dann rechts.|links fahren|gEen zi geradeAus, dan rexts.",
+    "Svetoforda chapga.|An der Ampel links.|rechts Ecke|an der Ampel links.",
+    "Bu uzoqmi?|Ist das weit?|nah wo|ist das vayt?",
+    "Yo‘q, piyoda besh daqiqa.|Nein, fünf Minuten zu Fuß.|Stunde weit|nayn, fünf minUten tsu fus."
+   ],
+   "qa": [
+    "Wie komme ich zur Post?|Die zweite Straße rechts.|Pochtaga qanday boraman?|Ikkinchi ko‘chadan o‘ngga.|Ich habe keine Zeit.;Es ist halb zehn.|vi kOme ix tsur post?|di tsvAyte shtrAse rexts.",
+    "Wie weit ist es?|Nur zehn Minuten zu Fuß.|Qancha uzoq?|Piyoda atigi o‘n daqiqa.|Gegenüber der Bank.;Ich kann schwimmen.|vi vayt ist es?|nur tsen minUten tsu fus."
+   ],
+   "who": [
+    "Timur",
+    "Frau Weber"
+   ],
+   "d": [
+    "A|Entschuldigung, wie komme ich zum Krankenhaus?|Kechirasiz, kasalxonaga qanday boraman?|entshUldigung, vi kOme ix tsum krAnkenhaus?",
+    "B|Gehen Sie geradeaus bis zur Ampel.|Svetoforgacha to‘g‘riga yuring.|gEen zi geradeAus bis tsur Ampel.",
+    "A|Und dann?|Keyin-chi?|unt dan?",
+    "B|An der Ampel links. Das Krankenhaus ist auf der rechten Seite.|Svetoforda chapga. Kasalxona o‘ng tomonda.|an der Ampel links. das krAnkenhaus ist auf der rExten zAyte.",
+    "A|Ist das weit?|Uzoqmi?|ist das vayt?",
+    "B|Nein, ungefähr fünf Minuten zu Fuß.|Yo‘q, piyoda taxminan besh daqiqa.|nayn, Ungefer fünf minUten tsu fus."
+   ]
+  },
+  {
+   "id": "l25",
+   "t": "Ob-havo va fasllar",
+   "e": "Das Wetter",
+   "tip": "**Wie ist das Wetter?** — Havo qanday? **Es regnet** — Yomg‘ir yog‘yapti, **Es schneit** — Qor yog‘yapti, **Die Sonne scheint** — Quyosh charaqlayapti.\nFasllar: **der Frühling** — bahor, **der Sommer** — yoz, **der Herbst** — kuz, **der Winter** — qish. «Qishda» — **im Winter**. Germaniyada qish O‘zbekistondagidan namroq, kunlar qisqaroq.",
+   "w": [
+    "das Wetter|das vEta|ob-havo|🌦️",
+    "Es regnet|es rEgnet|Yomg‘ir yog‘yapti|🌧️",
+    "Es schneit|es shnayt|Qor yog‘yapti|🌨️",
+    "Die Sonne scheint|di zOne shaynt|Quyosh charaqlayapti|☀️",
+    "der Wind|der vint|shamol|💨",
+    "der Frühling|der frÜling|bahor|🌷",
+    "der Sommer|der zOma|yoz|🏖️",
+    "der Herbst|der herpst|kuz|🍂",
+    "der Winter|der vInta|qish|☃️",
+    "heiß|hays|issiq|🔥",
+    "der Grad|der grat|daraja|🌡️",
+    "der Regenschirm|der rEgenshirm|soyabon|☂️"
+   ],
+   "s": [
+    "Bugun yomg‘ir yog‘yapti.|Heute regnet es.|schneit Sonne|hOyte rEgnet es.",
+    "Yozda issiq bo‘ladi.|Im Sommer ist es heiß.|Winter kalt|im zOma ist es hays.",
+    "Bugun yigirma daraja.|Heute sind es zwanzig Grad.|zehn Wetter|hOyte zint es tsvAntsix grat.",
+    "Soyabonni olib ket!|Nimm den Regenschirm mit!|die Sonne|nim den rEgenshirm mit!"
+   ],
+   "qa": [
+    "Wie ist das Wetter heute?|Es ist kalt und es regnet.|Bugun havo qanday?|Sovuq, yomg‘ir yog‘yapti.|Ich habe keine Zeit.;An der Ampel links.|vi ist das vEta hOyte?|es ist kalt unt es rEgnet.",
+    "Welche Jahreszeit mögen Sie?|Ich mag den Sommer.|Qaysi faslni yaxshi ko‘rasiz?|Men yozni yaxshi ko‘raman.|Heute sind es zwanzig Grad.;Ich wohne in Berlin.|vElxe yArestsayt mÖgen zi?|ix mak den zOma."
+   ]
+  },
+  {
+   "id": "l26",
+   "t": "Kiyimlar",
+   "e": "Kleidung",
+   "tip": "**Ich trage...** — Men ... kiyib yuraman. **anziehen** — kiymoq (ajraladigan fe’l): **Ich ziehe die Jacke an** — Kurtkani kiyaman.\nDo‘konda: **Kann ich das anprobieren?** — Buni kiyib ko‘rsam bo‘ladimi? **Welche Größe haben Sie?** — O‘lchamingiz qanday?",
+   "w": [
+    "die Kleidung|di klAydung|kiyim|👕",
+    "die Hose|di hOze|shim|👖",
+    "das Hemd|das hemt|ko‘ylak (erkaklar)|👔",
+    "das T-Shirt|das tIshört|futbolka|🎽",
+    "der Pullover|der pUlova|sviter|🧶",
+    "die Jacke|di yAke|kurtka|🧥",
+    "der Mantel|der mAntel|palto|🥼",
+    "die Schuhe|di shUe|poyabzal|👞",
+    "die Mütze|di mÜtse|shapka|🧢",
+    "das Kleid|das klayt|ko‘ylak (ayollar)|👗",
+    "die Größe|di grÖse|o‘lcham|📏",
+    "anprobieren|Anprobiren|kiyib ko‘rmoq|🪞"
+   ],
+   "s": [
+    "Men kurtka kiyib yuraman.|Ich trage eine Jacke.|einen Hose|ix trAge Ayne yAke.",
+    "Buni kiyib ko‘rsam bo‘ladimi?|Kann ich das anprobieren?|muss die|kan ix das Anprobiren?",
+    "Bu shim juda katta.|Die Hose ist zu groß.|klein das|di hOze ist tsu gros.",
+    "Qishda men palto kiyaman.|Im Winter trage ich einen Mantel.|Sommer eine|im vInta trAge ix Aynen mAntel."
+   ],
+   "qa": [
+    "Welche Größe haben Sie?|Ich habe Größe vierzig.|O‘lchamingiz qanday?|Mening o‘lchamim qirq.|Es regnet.;Ich mag den Sommer.|vElxe grÖse hAben zi?|ix hAbe grÖse fIrtsix.",
+    "Wo kann ich das anprobieren?|Die Umkleide ist dort hinten.|Buni qayerda kiyib ko‘rsam bo‘ladi?|Kiyinish xonasi ana u yerda.|Nein, es ist kalt.;Ich trage eine Jacke.|vo kan ix das Anprobiren?|di Umklayde ist dort hInten."
+   ]
+  },
+  {
+   "id": "l27",
+   "t": "Hozir nima qilyapsiz?",
+   "e": "Was machen Sie gerade?",
+   "tip": "Nemis tilida «-yapman» degan alohida zamon yo‘q: **Ich lerne** — o‘rganaman ham, o‘rganyapman ham. «Ayni paytda» deyish uchun **gerade** qo‘shiladi: **Ich koche gerade** — Hozir ovqat pishiryapman.\nAjraladigan fe’llarda old qism gap oxiriga ketadi: **einkaufen** → **Heute kaufe ich ein** — Bugun xarid qilaman. **anrufen** → **Ich rufe dich an** — Senga qo‘ng‘iroq qilaman.",
+   "w": [
+    "gerade|gerAde|hozir (ayni paytda)|⏱️",
+    "einkaufen|Aynkaufen|xarid qilmoq|🛍️",
+    "anrufen|Anrufen|qo‘ng‘iroq qilmoq|📞",
+    "aufräumen|Aufroymen|yig‘ishtirmoq|🧹",
+    "abholen|Apholen|kutib olmoq, olib ketmoq|🚙",
+    "mitkommen|mItkomen|birga bormoq|👫",
+    "einsteigen|Aynshtaygen|(transportga) chiqmoq|🚌",
+    "aussteigen|Ausshtaygen|(transportdan) tushmoq|🚏",
+    "spielen|shpIlen|o‘ynamoq|🎮",
+    "telefonieren|telefonIren|telefonda gaplashmoq|📱",
+    "putzen|pUtsen|tozalamoq|🧽"
+   ],
+   "s": [
+    "Men hozir ovqat pishiryapman.|Ich koche gerade.|kochst heute|ix kOxe gerAde.",
+    "Bugun xarid qilaman.|Heute kaufe ich ein.|kaufst an|hOyte kAufe ix ayn.",
+    "Men senga qo‘ng‘iroq qilaman.|Ich rufe dich an.|ein mich|ix rUfe dix an.",
+    "Bolalar o‘ynayapti.|Die Kinder spielen.|spielt der|di kInda shpIlen.",
+    "Biz keyingi bekatda tushamiz.|Wir steigen an der nächsten Haltestelle aus.|ein Bahnhof|vir shtAygen an der nExsten hAlteshtele aus."
+   ],
+   "qa": [
+    "Was machen Sie gerade?|Ich räume die Wohnung auf.|Hozir nima qilyapsiz?|Kvartirani yig‘ishtiryapman.|Ich trage eine Jacke.;Es regnet.|vas mAxen zi gerAde?|ix rOyme di vOnung auf.",
+    "Kommst du mit?|Ja, gern!|Birga borasanmi?|Ha, jonim bilan!|Es ist halb zehn.;Ich habe Größe vierzig.|komst du mit?|ya, gern!"
+   ]
+  },
+  {
+   "id": "l28",
+   "t": "O‘tgan zamon: war, hatte",
+   "e": "War und hatte",
+   "tip": "**sein** va **haben** o‘tgan zamonda: **ich war** — men edim (bo‘ldim), **ich hatte** — menda bor edi. **Gestern war ich krank** — Kecha kasal edim.\n**Ich war in Berlin** — Men Berlinda bo‘ldim. **Wir hatten keine Zeit** — Vaqtimiz yo‘q edi. **Wie war...?** — ... qanday o‘tdi?",
+   "w": [
+    "ich war|ix var|men edim (bo‘ldim)|⬅️",
+    "du warst|du varst|sen eding|👈",
+    "er war|er var|u edi|🧔",
+    "wir waren|vir vAren|biz edik|👬",
+    "ich hatte|ix hAte|menda bor edi|🫴",
+    "krank|krank|kasal|🤒",
+    "gesund|gezUnt|sog‘|💪",
+    "letzte Woche|lEtste vOxe|o‘tgan hafta|📅",
+    "im Urlaub|im Urlaup|ta’tilda|🏝️",
+    "das Wochenende|das vOxenende|dam olish kunlari|🎉",
+    "früher|frÜa|ilgari|🕰️"
+   ],
+   "s": [
+    "Kecha men kasal edim.|Gestern war ich krank.|bin hatte|gEstan var ix krank.",
+    "Biz Berlinda edik.|Wir waren in Berlin.|sind war|vir vAren in berlIn.",
+    "Vaqtim yo‘q edi.|Ich hatte keine Zeit.|habe war|ix hAte kAyne tsayt.",
+    "O‘tgan hafta u ta’tilda edi.|Letzte Woche war er im Urlaub.|ist hatte|lEtste vOxe var er im Urlaup.",
+    "Dam olish kunlari qanday o‘tdi?|Wie war das Wochenende?|ist wo|vi var das vOxenende?"
+   ],
+   "qa": [
+    "Wo waren Sie gestern?|Ich war beim Arzt.|Kecha qayerda edingiz?|Shifokorda edim.|Ich hatte keine Zeit.;Ja, gern!|vo vAren zi gEstan?|ix var baym artst.",
+    "Wie war der Urlaub?|Sehr schön, danke!|Ta’til qanday o‘tdi?|Juda yaxshi, rahmat!|Gestern war ich krank.;Ich rufe dich an.|vi var der Urlaup?|zer shön, dAnke!"
+   ]
+  },
+  {
+   "id": "l29",
+   "t": "O‘tgan zamon: Perfekt",
+   "e": "Was haben Sie gemacht?",
+   "tip": "So‘zlashuvda o‘tgan zamon **haben + ge...t** bilan yasaladi: **Ich habe gearbeitet** — Men ishladim. **Was hast du gemacht?** — Nima qilding?\nHarakat fe’llari (gehen, fahren, kommen) **sein** bilan: **Ich bin nach Hause gegangen** — Uyga bordim. Ba’zi fe’llar boshqacha: essen → **gegessen**, trinken → **getrunken**, schreiben → **geschrieben**.",
+   "w": [
+    "gemacht|gemAxt|qildi (machen)|✔️",
+    "gearbeitet|geArbaytet|ishladi|🧑‍🔧",
+    "gelernt|gelErnt|o‘rgandi|🎓",
+    "gekauft|gekAuft|sotib oldi|🧺",
+    "gegessen|gegEsen|yedi|🍴",
+    "getrunken|getrUnken|ichdi|🧃",
+    "geschlafen|geshlAfen|uxladi|💤",
+    "geschrieben|geshrIben|yozdi|📝",
+    "gegangen|gegAngen|bordi (piyoda)|🚶‍♂️",
+    "gefahren|gefAren|bordi (transportda)|🚘",
+    "gekommen|gekOmen|keldi|🏃‍♂️"
+   ],
+   "s": [
+    "Men kecha ko‘p ishladim.|Ich habe gestern viel gearbeitet.|bin gemacht|ix hAbe gEstan fil geArbaytet.",
+    "Nima qilding?|Was hast du gemacht?|bist gegessen|vas hast du gemAxt?",
+    "Biz pitsa yedik.|Wir haben Pizza gegessen.|sind getrunken|vir hAben pItsa gegEsen.",
+    "U Myunxenga bordi.|Er ist nach München gefahren.|hat gegangen|er ist nax mÜnxen gefAren.",
+    "Men xat yozdim.|Ich habe einen Brief geschrieben.|bin gelesen|ix hAbe Aynen brif geshrIben."
+   ],
+   "qa": [
+    "Was haben Sie am Wochenende gemacht?|Ich habe meine Familie besucht.|Dam olish kunlari nima qildingiz?|Oilamnikiga bordim.|Ich bin krank.;Es regnet.|vas hAben zi am vOxenende gemAxt?|ix hAbe mAyne famIlie bezUxt.",
+    "Haben Sie schon gegessen?|Ja, ich habe schon gegessen.|Ovqatlandingizmi?|Ha, ovqatlandim.|Nein, ich bin nach Hause gegangen.;Keine Ahnung!|hAben zi shon gegEsen?|ya, ix hAbe shon gegEsen."
+   ]
+  },
+  {
+   "id": "l30",
+   "t": "Kelajak va rejalar",
+   "e": "Pläne",
+   "tip": "Kelajak haqida ko‘pincha hozirgi zamon va vaqt so‘zi bilan gapiriladi: **Morgen fahre ich nach Hamburg** — Ertaga Gamburgga ketaman.\nReja: **Ich möchte...** — ...moqchiman, **Ich werde...** — ...aman (kelajak zamon): **Ich werde Deutsch lernen** — Nemis tilini o‘rganaman.",
+   "w": [
+    "der Plan|der plan|reja|📝",
+    "nächste Woche|nExste vOxe|kelasi hafta|⏭️",
+    "nächstes Jahr|nExstes yar|kelasi yil|📆",
+    "bald|balt|tez orada|🔜",
+    "später|shpEta|keyinroq|⏳",
+    "ich werde|ix vErde|men ...aman (kelajak)|🔮",
+    "ich möchte|ix mÖxte|men ...moqchiman|💭",
+    "der Traum|der traum|orzu|🌠",
+    "die Reise|di rAyze|sayohat|🧳",
+    "besuchen|bezUxen|borib ko‘rmoq|🏡",
+    "umziehen|Umtsien|ko‘chib o‘tmoq|📦",
+    "die Zukunft|di tsUkunft|kelajak|🚀"
+   ],
+   "s": [
+    "Ertaga men Gamburgga ketaman.|Morgen fahre ich nach Hamburg.|heute gehe|mOrgen fAre ix nax hAmburk.",
+    "Kelasi yil men Germaniyada ishlayman.|Nächstes Jahr arbeite ich in Deutschland.|letzte Woche|nExstes yar Arbayte ix in dOychlant.",
+    "Men nemis tilini o‘rganaman.|Ich werde Deutsch lernen.|wird gelernt|ix vErde doych lErnen.",
+    "Mening orzuim — o‘z uyim.|Mein Traum ist ein eigenes Haus.|meine Plan|mayn traum ist ayn Aygenes haus.",
+    "Biz tez orada ko‘chib o‘tamiz.|Wir ziehen bald um.|zieht später|vir tsIen balt um."
+   ],
+   "qa": [
+    "Was machen Sie nächste Woche?|Ich besuche meine Eltern.|Kelasi hafta nima qilasiz?|Ota-onamnikiga boraman.|Ich war krank.;Es ist halb zehn.|vas mAxen zi nExste vOxe?|ix bezUxe mAyne Eltan.",
+    "Was ist Ihr Traum?|Ich möchte ein eigenes Restaurant haben.|Orzuingiz nima?|O‘z restoranim bo‘lishini xohlayman.|Ich habe keine Zeit.;Es schneit.|vas ist ir traum?|ix mÖxte ayn Aygenes restorAn hAben."
+   ]
+  },
+  {
+   "id": "l31",
+   "t": "Kafe va restoranda",
+   "e": "Im Café",
+   "tip": "Buyurtma berish: **Ich hätte gern...** yoki **Ich nehme...** — Menga ... bering / Men ... olaman. **Die Speisekarte, bitte** — Menyu, iltimos.\nTo‘lov: **Die Rechnung, bitte** — Hisob, iltimos. Germaniyada choy puli (**Trinkgeld**) odatda 5–10 foiz. **Stimmt so** — Qaytimi kerak emas.",
+   "w": [
+    "die Speisekarte|di shpAyzekarte|menyu|📋",
+    "Ich hätte gern...|ix hEte gern...|Menga ... bering|🙋",
+    "Ich nehme...|ix nEme...|Men ... olaman|👉",
+    "die Rechnung|di rExnung|hisob (to‘lov)|🧾",
+    "das Trinkgeld|das trInkgelt|choy puli|🪙",
+    "der Kuchen|der kUxen|pirog|🍰",
+    "das Glas|das glas|stakan|🥛",
+    "lecker|lEka|mazali|😋",
+    "Guten Appetit!|gUten apetIt!|Yoqimli ishtaha!|🍴",
+    "Stimmt so|shtimt zo|Qaytimi kerak emas|👌",
+    "frei|fray|bo‘sh|🆓"
+   ],
+   "s": [
+    "Menyu, iltimos.|Die Speisekarte, bitte.|Rechnung Kuchen|di shpAyzekarte, bIte.",
+    "Menga bitta qahva va pirog bering.|Ich hätte gern einen Kaffee und Kuchen.|eine Tee|ix hEte gern Aynen kAfe unt kUxen.",
+    "Hisob, iltimos.|Die Rechnung, bitte.|Speisekarte Glas|di rExnung, bIte.",
+    "Bu juda mazali!|Das ist sehr lecker!|teuer Kuchen|das ist zer lEka!",
+    "Bu joy bo‘shmi?|Ist hier frei?|wo Tisch|ist hir fray?"
+   ],
+   "qa": [
+    "Was möchten Sie trinken?|Ein Glas Wasser, bitte.|Nima ichasiz?|Bir stakan suv, iltimos.|Die Rechnung, bitte.;Guten Appetit!|vas mÖxten zi trInken?|ayn glas vAsa, bIte.",
+    "Zusammen oder getrennt?|Zusammen, bitte.|Birga to‘laysizlarmi yoki alohida?|Birga, iltimos.|Ich nehme die Suppe.;Das ist sehr lecker.|tsuzAmen Oda getrEnt?|tsuzAmen, bIte."
+   ],
+   "who": [
+    "Ofitsiant",
+    "Anna"
+   ],
+   "d": [
+    "A|Guten Tag! Was möchten Sie?|Assalomu alaykum! Nima xohlaysiz?|gUten tak! vas mÖxten zi?",
+    "B|Ich hätte gern eine Suppe und ein Wasser.|Menga bitta sho‘rva va suv bering.|ix hEte gern Ayne zUpe unt ayn vAsa.",
+    "A|Gern. Sonst noch etwas?|Xo‘p. Yana biror narsa?|gern. zonst nox Etvas?",
+    "B|Nein, danke. Das ist alles.|Yo‘q, rahmat. Shu xolos.|nayn, dAnke. das ist Ales.",
+    "A|Guten Appetit!|Yoqimli ishtaha!|gUten apetIt!",
+    "B|Die Rechnung, bitte.|Hisob, iltimos.|di rExnung, bIte.",
+    "A|Das macht zwölf Euro fünfzig.|Hammasi o‘n ikki yevro ellik sent.|das maxt tsvölf Oyro fÜnftsix.",
+    "B|Vierzehn Euro. Stimmt so!|O‘n to‘rt yevro. Qaytimi kerak emas!|fIrtsen Oyro. shtimt zo!"
+   ]
+  },
+  {
+   "id": "l32",
+   "t": "Do‘konda xarid",
+   "e": "Im Geschäft",
+   "tip": "**Ich suche...** — Men ... qidiryapman. **Haben Sie...?** — Sizda ... bormi? Sotuvchi so‘raydi: **Kann ich Ihnen helfen?** — Sizga yordam bera olamanmi?\nNarx haqida: **Das ist zu teuer** — Bu juda qimmat. **Haben Sie das billiger?** — Arzonrog‘i bormi? Germaniyada do‘konlarda savdolashilmaydi, narxlar qat’iy.",
+   "w": [
+    "Ich suche...|ix zUxe...|Men ... qidiryapman|🔍",
+    "Haben Sie...?|hAben zi...?|Sizda ... bormi?|❓",
+    "Kann ich Ihnen helfen?|kan ix Inen hElfen?|Sizga yordam bera olamanmi?|🙋‍♀️",
+    "das Angebot|das Angebot|aksiya|🏷️",
+    "der Preis|der prays|narx|💲",
+    "billiger|bIliga|arzonroq|⬇️",
+    "teurer|tOyra|qimmatroq|⬆️",
+    "die Tüte|di tÜte|paket (xalta)|🛍️",
+    "der Kassenbon|der kAsenbon|chek|🧾",
+    "umtauschen|Umtaushen|almashtirmoq (tovarni)|🔄",
+    "geöffnet|geÖfnet|ochiq|🟢",
+    "geschlossen|geshlOsen|yopiq|🔴"
+   ],
+   "s": [
+    "Men qishki kurtka qidiryapman.|Ich suche eine Winterjacke.|einen Hose|ix zUxe Ayne vIntayake.",
+    "Buning kichikrog‘i bormi?|Haben Sie das kleiner?|größer ich|hAben zi das klAyna?",
+    "Bu juda qimmat.|Das ist zu teuer.|sehr billiger|das ist tsu tOya.",
+    "Paket kerakmi?|Brauchen Sie eine Tüte?|einen Preis|brAuxen zi Ayne tÜte?",
+    "Do‘kon yakshanba kuni yopiq.|Der Laden ist am Sonntag geschlossen.|geöffnet Montag|der lAden ist am zOntak geshlOsen."
+   ],
+   "qa": [
+    "Kann ich Ihnen helfen?|Ja, ich suche Schuhe.|Sizga yordam bera olamanmi?|Ha, poyabzal qidiryapman.|Die Rechnung, bitte.;Es schneit.|kan ix Inen hElfen?|ya, ix zUxe shUe.",
+    "Kann ich das umtauschen?|Ja, mit dem Kassenbon.|Buni almashtirsam bo‘ladimi?|Ha, chek bilan.|Ich suche eine Winterjacke.;Zusammen, bitte.|kan ix das Umtaushen?|ya, mit dem kAsenbon."
+   ],
+   "who": [
+    "Sotuvchi",
+    "Laura"
+   ],
+   "d": [
+    "A|Guten Tag! Kann ich Ihnen helfen?|Assalomu alaykum! Yordam bera olamanmi?|gUten tak! kan ix Inen hElfen?",
+    "B|Ja, ich suche eine Winterjacke.|Ha, qishki kurtka qidiryapman.|ya, ix zUxe Ayne vIntayake.",
+    "A|Welche Größe haben Sie?|O‘lchamingiz qanday?|vElxe grÖse hAben zi?",
+    "B|Größe achtunddreißig. Was kostet diese Jacke?|O‘ttiz sakkiz. Bu kurtka qancha turadi?|grÖse Axtundraysix. vas kOstet dIze yAke?",
+    "A|Neunundachtzig Euro. Sie ist im Angebot.|Sakson to‘qqiz yevro. U aksiyada.|nOynundaxtsix Oyro. zi ist im Angebot.",
+    "B|Gut, ich nehme sie. Kann ich mit Karte zahlen?|Yaxshi, olaman. Karta bilan to‘lasam bo‘ladimi?|gut, ix nEme zi. kan ix mit kArte tsAlen?",
+    "A|Ja, natürlich.|Ha, albatta.|ya, natÜrlix."
+   ]
+  },
+  {
+   "id": "l33",
+   "t": "Shifokorda",
+   "e": "Beim Arzt",
+   "tip": "Germaniyada shifokorga avval qabul vaqti olinadi: **Ich möchte einen Termin machen** — Qabulga yozilmoqchiman. Sug‘urta kartangizni (**Krankenkassenkarte**) olib boring.\nOg‘riq: **Ich habe Kopfschmerzen** — Boshim og‘riyapti, **Mein Bauch tut weh** — Qornim og‘riyapti. Shoshilinch holatda — **112** raqamiga qo‘ng‘iroq qiling.",
+   "w": [
+    "einen Termin machen|Aynen termIn mAxen|qabulga yozilmoq|📅",
+    "die Schmerzen|di shmErtsen|og‘riq|🤕",
+    "die Kopfschmerzen|di kOpfshmertsen|bosh og‘rig‘i|🤯",
+    "die Bauchschmerzen|di bAuxshmertsen|qorin og‘rig‘i|🤢",
+    "das Fieber|das fIba|isitma|🌡️",
+    "der Husten|der hUsten|yo‘tal|😷",
+    "die Tablette|di tablEte|tabletka|💊",
+    "das Rezept|das retsEpt|retsept|📄",
+    "die Krankschreibung|di krAnkshraybung|kasallik varaqasi|📝",
+    "Es tut weh|es tut ve|Og‘riyapti|😣",
+    "Gute Besserung!|gUte bEserung!|Tezroq tuzaling!|💐",
+    "der Notarzt|der nOtartst|tez yordam shifokori|🚑"
+   ],
+   "s": [
+    "Boshim og‘riyapti.|Ich habe Kopfschmerzen.|Fieber Husten|ix hAbe kOpfshmertsen.",
+    "Isitmam bor.|Ich habe Fieber.|Husten bin|ix hAbe fIba.",
+    "Qornim og‘riyapti.|Mein Bauch tut weh.|Kopf Fieber|mayn baux tut ve.",
+    "Menga kasallik varaqasi kerak.|Ich brauche eine Krankschreibung.|einen Rezept|ix brAuxe Ayne krAnkshraybung.",
+    "Kuniga uch marta bitta tabletka iching.|Nehmen Sie dreimal täglich eine Tablette.|zweimal Rezept|nEmen zi drAymal tEklix Ayne tablEte."
+   ],
+   "qa": [
+    "Was fehlt Ihnen?|Ich habe Husten und Fieber.|Sizni nima bezovta qilyapti?|Yo‘tal va isitmam bor.|Gute Besserung!;Ich suche Schuhe.|vas felt Inen?|ix hAbe hUsten unt fIba.",
+    "Seit wann haben Sie Schmerzen?|Seit drei Tagen.|Qachondan beri og‘riyapti?|Uch kundan beri.|Ich habe Kopfschmerzen.;Mit dem Kassenbon.|zayt van hAben zi shmErtsen?|zayt dray tAgen."
+   ],
+   "who": [
+    "Shifokor",
+    "Dilnoza"
+   ],
+   "d": [
+    "A|Guten Tag, Frau Karimova. Was fehlt Ihnen?|Assalomu alaykum, Karimova xonim. Sizni nima bezovta qilyapti?|gUten tak, frau karImova. vas felt Inen?",
+    "B|Ich habe seit zwei Tagen Fieber und Husten.|Ikki kundan beri isitmam va yo‘talim bor.|ix hAbe zayt tsvay tAgen fIba unt hUsten.",
+    "A|Haben Sie auch Kopfschmerzen?|Boshingiz ham og‘riyaptimi?|hAben zi aux kOpfshmertsen?",
+    "B|Ja, ein bisschen.|Ha, ozgina.|ya, ayn bIsxen.",
+    "A|Sie haben eine Erkältung. Ich schreibe Ihnen ein Rezept.|Sizda shamollash. Sizga retsept yozib beraman.|zi hAben Ayne erkEltung. ix shrAybe Inen ayn retsEpt.",
+    "B|Brauche ich eine Krankschreibung für die Arbeit?|Ish uchun kasallik varaqasi kerakmi?|brAuxe ix Ayne krAnkshraybung für di Arbayt?",
+    "A|Ja, für drei Tage. Gute Besserung!|Ha, uch kunga. Tezroq tuzaling!|ya, für dray tAge. gUte bEserung!"
+   ]
+  },
+  {
+   "id": "l34",
+   "t": "Telefonda gaplashish",
+   "e": "Am Telefon",
+   "tip": "Germaniyada telefonga ko‘pincha familiya bilan javob beriladi: **Müller, guten Tag!** O‘zingizni tanishtirish: **Hier ist Anvar Karimov** — Men Anvar Karimov.\n**Kann ich mit Herrn Becker sprechen?** — Becker janoblari bilan gaplashsam bo‘ladimi? **Ich rufe später zurück** — Keyinroq qayta qo‘ng‘iroq qilaman. Xayrlashish: **Auf Wiederhören!**",
+   "w": [
+    "Hier ist...|hir ist...|Men ... (telefonda)|☎️",
+    "Kann ich mit... sprechen?|kan ix mit... shprExen?|... bilan gaplashsam bo‘ladimi?|🗣️",
+    "am Apparat|am aparAt|eshitaman (telefonda)|📞",
+    "zurückrufen|tsurÜkrufen|qayta qo‘ng‘iroq qilmoq|🔁",
+    "die Nachricht|di nAxrixt|xabar|💬",
+    "die Telefonnummer|di telefOnuma|telefon raqami|🔢",
+    "besetzt|bezEtst|band (telefon)|📵",
+    "nicht erreichbar|nixt errAyxbar|aloqada emas|📴",
+    "Wie bitte?|vi bIte?|Nima dedingiz?|👂",
+    "Auf Wiederhören!|auf vIdahören!|Xayr! (telefonda)|👋",
+    "leider|lAyda|afsuski|😕"
+   ],
+   "s": [
+    "Men Anvar Karimov.|Hier ist Anvar Karimov.|bin Name|hir ist Anvar karImof.",
+    "Keyinroq qayta qo‘ng‘iroq qilaman.|Ich rufe später zurück.|an morgen|ix rUfe shpEta tsurÜk.",
+    "Raqam band.|Die Nummer ist besetzt.|frei Telefon|di nUma ist bezEtst.",
+    "Xabar qoldirsam bo‘ladimi?|Kann ich eine Nachricht hinterlassen?|muss Nummer|kan ix Ayne nAxrixt hintalAsen?",
+    "Afsuski, u hozir yo‘q.|Er ist leider nicht da.|sie hier|er ist lAyda nixt da."
+   ],
+   "qa": [
+    "Kann ich mit Herrn Becker sprechen?|Einen Moment, bitte.|Becker janoblari bilan gaplashsam bo‘ladimi?|Bir daqiqa, iltimos.|Gute Besserung!;Ich habe Fieber.|kan ix mit hern bEka shprExen?|Aynen momEnt, bIte.",
+    "Wie ist Ihre Telefonnummer?|Null, eins, fünf, sieben...|Telefon raqamingiz qanday?|Nol, bir, besh, yetti...|Ich rufe später zurück.;Die Nummer ist besetzt.|vi ist Ire telefOnuma?|nul, ayns, fünf, zIben..."
+   ],
+   "who": [
+    "Herr Müller",
+    "Dilnoza"
+   ],
+   "d": [
+    "A|Firma Schmidt, Müller am Apparat. Guten Tag!|Shmidt firmasi, Myuller eshitadi. Assalomu alaykum!|fIrma shmit, mÜla am aparAt. gUten tak!",
+    "B|Guten Tag! Hier ist Dilnoza Rahimova. Kann ich mit Herrn Becker sprechen?|Assalomu alaykum! Men Dilnoza Rahimova. Becker janoblari bilan gaplashsam bo‘ladimi?|gUten tak! hir ist dilnOza rahImova. kan ix mit hern bEka shprExen?",
+    "A|Einen Moment, bitte... Herr Becker ist leider nicht da.|Bir daqiqa... Afsuski, Becker janoblari joyida yo‘q.|Aynen momEnt, bIte... her bEka ist lAyda nixt da.",
+    "B|Kann ich eine Nachricht hinterlassen?|Xabar qoldirsam bo‘ladimi?|kan ix Ayne nAxrixt hintalAsen?",
+    "A|Ja, natürlich. Wie ist Ihre Telefonnummer?|Ha, albatta. Telefon raqamingiz qanday?|ya, natÜrlix. vi ist Ire telefOnuma?",
+    "B|Null, eins, fünf, zwei, drei, vier, acht, neun.|Nol, bir, besh, ikki, uch, to‘rt, sakkiz, to‘qqiz.|nul, ayns, fünf, tsvay, dray, fir, axt, noyn.",
+    "A|Danke. Er ruft Sie zurück. Auf Wiederhören!|Rahmat. U sizga qayta qo‘ng‘iroq qiladi. Xayr!|dAnke. er ruft zi tsurÜk. auf vIdahören!"
+   ]
+  },
+  {
+   "id": "l35",
+   "t": "Ish va maosh",
+   "e": "Arbeit und Lohn",
+   "tip": "Ish qidirish: **Ich suche Arbeit** — Ish qidiryapman. **die Stelle** — ish o‘rni, **der Lebenslauf** — rezyume, **die Bewerbung** — ishga ariza.\nMaosh: **brutto** — soliqlar ushlanmasdan oldin, **netto** — qo‘lga tegadigan pul. Germaniyada eng kam ish haqi bor — **der Mindestlohn**. **Wie viele Stunden pro Woche?** — Haftasiga necha soat?",
+   "w": [
+    "die Arbeit|di Arbayt|ish|🛠️",
+    "die Stelle|di shtEle|ish o‘rni|📌",
+    "die Bewerbung|di bevErbung|ishga ariza|📨",
+    "der Lebenslauf|der lEbenslauf|rezyume|📄",
+    "der Lohn|der lon|maosh (soatbay)|💶",
+    "das Gehalt|das gehAlt|maosh (oylik)|💰",
+    "der Chef|der shef|boshliq|👔",
+    "der Kollege|der kolEge|hamkasb|🧑‍🤝‍🧑",
+    "die Schicht|di shixt|smena|🌗",
+    "der Vertrag|der fertrAk|shartnoma|✍️",
+    "die Überstunden|di Übashtunden|qo‘shimcha ish soatlari|⏰",
+    "der Urlaub|der Urlaup|ta’til|🏖️"
+   ],
+   "s": [
+    "Men ish qidiryapman.|Ich suche Arbeit.|Stelle Lohn|ix zUxe Arbayt.",
+    "Men haftasiga qirq soat ishlayman.|Ich arbeite vierzig Stunden pro Woche.|Tage Monat|ix Arbayte fIrtsix shtUnden pro vOxe.",
+    "Maosh qancha?|Wie hoch ist der Lohn?|viel Gehalt|vi hox ist der lon?",
+    "Ertaga ertalabki smenada ishlayman.|Morgen habe ich Frühschicht.|Nacht Abend|mOrgen hAbe ix frÜshixt.",
+    "Shartnomani imzolashim kerak.|Ich muss den Vertrag unterschreiben.|kann die|ix mus den fertrAk untashrAyben."
+   ],
+   "qa": [
+    "Haben Sie Erfahrung?|Ja, ich habe fünf Jahre als Köchin gearbeitet.|Tajribangiz bormi?|Ha, besh yil oshpaz bo‘lib ishlaganman.|Ich habe Fieber.;Einen Moment, bitte.|hAben zi erfArung?|ya, ix hAbe fünf yAre als kÖxin geArbaytet.",
+    "Wann kann ich anfangen?|Am ersten März.|Qachon ish boshlay olaman?|Birinchi martdan.|Ich suche Arbeit.;Die Nummer ist besetzt.|van kan ix Anfangen?|am Ersten merts."
+   ],
+   "who": [
+    "Herr Becker",
+    "Dilnoza"
+   ],
+   "d": [
+    "A|Guten Tag, Frau Rahimova. Erzählen Sie etwas über sich.|Assalomu alaykum, Rahimova xonim. O‘zingiz haqingizda gapirib bering.|gUten tak, frau rahImova. ertsElen zi Etvas Üba zix.",
+    "B|Ich bin Köchin und habe vier Jahre in Taschkent gearbeitet.|Men oshpazman, Toshkentda to‘rt yil ishlaganman.|ix bin kÖxin unt hAbe fir yAre in tashkEnt geArbaytet.",
+    "A|Sehr gut. Können Sie auch am Wochenende arbeiten?|Juda yaxshi. Dam olish kunlari ham ishlay olasizmi?|zer gut. kÖnen zi aux am vOxenende Arbayten?",
+    "B|Ja, das ist kein Problem. Wie hoch ist der Lohn?|Ha, bu muammo emas. Maosh qancha?|ya, das ist kayn problEm. vi hox ist der lon?",
+    "A|Fünfzehn Euro pro Stunde, vierzig Stunden pro Woche.|Soatiga o‘n besh yevro, haftasiga qirq soat.|fÜnftsen Oyro pro shtUnde, fIrtsix shtUnden pro vOxe.",
+    "B|Das klingt gut. Wann kann ich anfangen?|Yaxshi ekan. Qachon ish boshlay olaman?|das klingt gut. van kan ix Anfangen?",
+    "A|Am ersten März. Willkommen im Team!|Birinchi martdan. Jamoaga xush kelibsiz!|am Ersten merts. vilkOmen im tim!"
+   ]
+  },
+  {
+   "id": "l36",
+   "t": "Sayohat: aeroport va mehmonxona",
+   "e": "Reisen",
+   "tip": "Aeroportda: **der Pass** — pasport, **das Gepäck** — yuk, **der Flug** — parvoz, **die Verspätung** — kechikish. **Wo ist der Check-in?** — Ro‘yxatdan o‘tish qayerda?\nMehmonxonada: **Ich habe ein Zimmer reserviert** — Men xona band qilganman. **Ist das Frühstück inklusive?** — Nonushta narxga kiradimi?",
+   "w": [
+    "der Pass|der pas|pasport|🛂",
+    "das Gepäck|das gepEk|yuk|🎒",
+    "der Koffer|der kOfa|chamadon|🧳",
+    "der Flug|der fluk|parvoz, reys|🛫",
+    "das Hotel|das hotEl|mehmonxona|🏨",
+    "reservieren|rezervIren|band qilmoq (bron)|📲",
+    "das Einzelzimmer|das Ayntseltsima|bir kishilik xona|🛏️",
+    "das Doppelzimmer|das dOpeltsima|ikki kishilik xona|🛌",
+    "das Frühstück|das frÜshtük|nonushta|🥐",
+    "die Verspätung|di fershpEtung|kechikish|⌛",
+    "abfliegen|Apfligen|uchib ketmoq|🛩️",
+    "ankommen|Ankomen|yetib kelmoq|🛬"
+   ],
+   "s": [
+    "Men xona band qilganman.|Ich habe ein Zimmer reserviert.|bin Hotel|ix hAbe ayn tsIma rezervIrt.",
+    "Pasportingiz, iltimos.|Ihren Pass, bitte.|Ihr Flug|Iren pas, bIte.",
+    "Parvoz bir soatga kechikyapti.|Der Flug hat eine Stunde Verspätung.|Minute ist|der fluk hat Ayne shtUnde fershpEtung.",
+    "Nonushta narxga kiradimi?|Ist das Frühstück inklusive?|Zimmer wann|ist das frÜshtük inkluzIve?",
+    "Biz soat to‘rtda yetib kelamiz.|Wir kommen um vier Uhr an.|ab fünf|vir kOmen um fir ur an."
+   ],
+   "qa": [
+    "Haben Sie Gepäck?|Ja, einen Koffer.|Yukingiz bormi?|Ha, bitta chamadon.|Ich habe Fieber.;Am ersten März.|hAben zi gepEk?|ya, Aynen kOfa.",
+    "Wie lange bleiben Sie?|Drei Nächte.|Qancha muddat qolasiz?|Uch kecha.|Ja, mit dem Kassenbon.;Ich suche Arbeit.|vi lAnge blAyben zi?|dray nExte."
+   ],
+   "who": [
+    "Administrator",
+    "Anna"
+   ],
+   "d": [
+    "A|Guten Abend! Willkommen im Hotel Berlin.|Xayrli kech! «Berlin» mehmonxonasiga xush kelibsiz.|gUten Abent! vilkOmen im hotEl berlIn.",
+    "B|Guten Abend! Ich habe ein Einzelzimmer reserviert. Mein Name ist Anna Saidova.|Xayrli kech! Men bir kishilik xona band qilganman. Ismim Anna Saidova.|gUten Abent! ix hAbe ayn Ayntseltsima rezervIrt. mayn nAme ist Ana saIdova.",
+    "A|Einen Moment... Ja, für drei Nächte. Ihren Pass, bitte.|Bir daqiqa... Ha, uch kechaga. Pasportingiz, iltimos.|Aynen momEnt... ya, für dray nExte. Iren pas, bIte.",
+    "B|Hier, bitte. Ist das Frühstück inklusive?|Mana, marhamat. Nonushta narxga kiradimi?|hir, bIte. ist das frÜshtük inkluzIve?",
+    "A|Ja, von sieben bis zehn Uhr. Ihr Zimmer ist im dritten Stock.|Ha, soat yettidan o‘ngacha. Xonangiz uchinchi qavatda.|ya, fon zIben bis tsen ur. ir tsIma ist im drIten shtok.",
+    "B|Vielen Dank!|Katta rahmat!|fIlen dank!"
+   ]
+  },
+  {
+   "id": "l37",
+   "t": "Bo‘sh vaqt va qiziqishlar",
+   "e": "Freizeit und Hobbys",
+   "tip": "**Was machen Sie in Ihrer Freizeit?** — Bo‘sh vaqtingizda nima qilasiz? **Ich spiele gern Fußball** — Futbol o‘ynashni yaxshi ko‘raman: **gern** — «yoqtirib, mamnuniyat bilan».\n**Ich interessiere mich für Musik** — Musiqaga qiziqaman. **Hast du Lust, ins Kino zu gehen?** — Kinoga borishni xohlaysanmi?",
+   "w": [
+    "die Freizeit|di frAytsayt|bo‘sh vaqt|🕹️",
+    "das Hobby|das hObi|qiziqish (xobbi)|🎨",
+    "gern|gern|mamnuniyat bilan|😊",
+    "der Fußball|der fUsbal|futbol|⚽",
+    "die Musik|di muzIk|musiqa|🎵",
+    "das Kino|das kIno|kinoteatr|🎬",
+    "tanzen|tAntsen|raqs tushmoq|💃",
+    "reisen|rAyzen|sayohat qilmoq|🌍",
+    "wandern|vAndan|tog‘da sayr qilmoq|🥾",
+    "das Fitnessstudio|das fItnesshtudio|sport zali|🏋️",
+    "Lust haben|lust hAben|ishtiyoqi bo‘lmoq|🤩",
+    "zusammen|tsuzAmen|birga|👯"
+   ],
+   "s": [
+    "Men futbol o‘ynashni yaxshi ko‘raman.|Ich spiele gern Fußball.|spielt Musik|ix shpIle gern fUsbal.",
+    "Bo‘sh vaqtimda kitob o‘qiyman.|In meiner Freizeit lese ich Bücher.|liest Kino|in mAyna frAytsayt lEze ix bÜxa.",
+    "Kinoga borishni xohlaysanmi?|Hast du Lust auf Kino?|Musik gern|hast du lust auf kIno?",
+    "Shanba kuni birga sayr qilamiz.|Am Samstag wandern wir zusammen.|Sonntag allein|am zAmstak vAndan vir tsuzAmen.",
+    "Men musiqaga qiziqaman.|Ich interessiere mich für Musik.|dich Fußball|ix interesIre mix für muzIk."
+   ],
+   "qa": [
+    "Was machen Sie in Ihrer Freizeit?|Ich gehe gern ins Fitnessstudio.|Bo‘sh vaqtingizda nima qilasiz?|Sport zaliga borishni yaxshi ko‘raman.|Drei Nächte.;Ich habe Fieber.|vas mAxen zi in Ira frAytsayt?|ix gEe gern ins fItnesshtudio.",
+    "Hast du am Samstag Zeit?|Ja, warum?|Shanba kuni vaqting bormi?|Ha, nima edi?|Ich spiele gern Fußball.;Am ersten März.|hast du am zAmstak tsayt?|ya, varUm?"
+   ],
+   "who": [
+    "Jonas",
+    "Laura"
+   ],
+   "d": [
+    "A|Hallo Laura! Was machst du am Wochenende?|Salom, Laura! Dam olish kunlari nima qilasan?|hAlo lAura! vas maxst du am vOxenende?",
+    "B|Ich habe noch keine Pläne. Warum?|Hali rejam yo‘q. Nima edi?|ix hAbe nox kAyne plEne. varUm?",
+    "A|Hast du Lust, mit mir ins Kino zu gehen?|Men bilan kinoga borishni xohlaysanmi?|hast du lust, mit mir ins kIno tsu gEen?",
+    "B|Gern! Welchen Film möchtest du sehen?|Jonim bilan! Qaysi filmni ko‘rmoqchisan?|gern! vElxen film mÖxtest du zEen?",
+    "A|Eine Komödie. Sie beginnt um acht Uhr.|Komediya. U soat sakkizda boshlanadi.|Ayne komÖdie. zi begInt um axt ur.",
+    "B|Super! Dann treffen wir uns um halb acht vor dem Kino.|Zo‘r! Unda yetti yarimda kino oldida uchrashamiz.|zUpa! dan trEfen vir uns um halp axt for dem kIno."
+   ]
+  },
+  {
+   "id": "l38",
+   "t": "Fikr va his-tuyg‘ular",
+   "e": "Meinungen und Gefühle",
+   "tip": "Fikr aytish: **Ich finde...** — Menimcha..., **Ich glaube...** — Ishonamanki..., **Meiner Meinung nach...** — Mening fikrimcha... **Ich finde Deutsch interessant** — Menimcha, nemis tili qiziqarli.\nRozilik: **Das stimmt** — To‘g‘ri, **Ich bin einverstanden** — Roziman. Rad etish: **Das finde ich nicht** — Men bunday deb o‘ylamayman. His-tuyg‘u: **Ich bin glücklich / traurig / nervös** — Men baxtliman / xafaman / hayajondaman.",
+   "w": [
+    "Ich finde...|ix fInde...|Menimcha...|💭",
+    "Ich glaube...|ix glAube...|Ishonamanki...|🤔",
+    "die Meinung|di mAynung|fikr|🗨️",
+    "Das stimmt|das shtimt|To‘g‘ri|✅",
+    "einverstanden|Aynfershtanden|rozi|🤝",
+    "glücklich|glÜklix|baxtli|😊",
+    "traurig|trAurix|xafa, g‘amgin|😢",
+    "nervös|nervÖs|hayajonli|😬",
+    "wütend|vÜtent|jahli chiqqan|😠",
+    "interessant|interesAnt|qiziqarli|🤩",
+    "langweilig|lAngvaylix|zerikarli|🥱",
+    "Angst haben|angst hAben|qo‘rqmoq|😨"
+   ],
+   "s": [
+    "Menimcha, nemis tili qiziqarli.|Ich finde Deutsch interessant.|langweilig glaube|ix fInde doych interesAnt.",
+    "Ha, bu to‘g‘ri.|Ja, das stimmt.|nein falsch|ya, das shtimt.",
+    "Men imtihondan oldin hayajondaman.|Vor der Prüfung bin ich nervös.|nach traurig|for der prÜfung bin ix nervÖs.",
+    "U (ayol) bugun juda baxtli.|Sie ist heute sehr glücklich.|traurig er|zi ist hOyte zer glÜklix.",
+    "Men itlardan qo‘rqaman.|Ich habe Angst vor Hunden.|Katzen hast|ix hAbe angst for hUnden."
+   ],
+   "qa": [
+    "Wie finden Sie Berlin?|Ich finde Berlin sehr schön.|Berlin sizga qanday?|Menimcha, Berlin juda chiroyli.|Ja, warum?;Drei Nächte.|vi fInden zi berlIn?|ix fInde berlIn zer shön.",
+    "Wie geht es Ihnen heute?|Sehr gut! Ich habe die Prüfung bestanden.|Bugun ahvolingiz qanday?|Juda yaxshi! Imtihondan o‘tdim.|Ich habe Angst vor Hunden.;Das finde ich nicht.|vi get es Inen hOyte?|zer gut! ix hAbe di prÜfung beshtAnden."
+   ],
+   "who": [
+    "Timur",
+    "Anna"
+   ],
+   "d": [
+    "A|Anna, wie war deine Prüfung?|Anna, imtihoning qanday o‘tdi?|Ana, vi var dAyne prÜfung?",
+    "B|Ich weiß es noch nicht. Ich bin sehr nervös.|Hali bilmayman. Juda hayajondaman.|ix vays es nox nixt. ix bin zer nervÖs.",
+    "A|Keine Angst! Du hast viel gelernt.|Qo‘rqma! Ko‘p o‘qiding.|kAyne angst! du hast fil gelErnt.",
+    "B|Ja, das stimmt. Und wie findest du deinen neuen Job?|Ha, to‘g‘ri. Yangi ishing senga qanday?|ya, das shtimt. unt vi fIndest du dAynen nOyen job?",
+    "A|Ich finde ihn super. Die Kollegen sind sehr nett.|Menimcha zo‘r. Hamkasblar juda yoqimli.|ix fInde in zUpa. di kolEgen zint zer net.",
+    "B|Das freut mich!|Bundan xursandman!|das froyt mix!"
+   ]
+  }
+ ],
+ "abc": [
+  [
+   "A",
+   "a",
+   "der Apfel",
+   "der Apfel",
+   "olma",
+   "🍎"
+  ],
+  [
+   "B",
+   "be",
+   "die Banane",
+   "di banAne",
+   "banan",
+   "🍌"
+  ],
+  [
+   "C",
+   "tse",
+   "der Computer",
+   "der kompyUta",
+   "kompyuter",
+   "💻"
+  ],
+  [
+   "D",
+   "de",
+   "der Delfin",
+   "der delfIn",
+   "delfin",
+   "🐬"
+  ],
+  [
+   "E",
+   "e",
+   "der Elefant",
+   "der elefAnt",
+   "fil",
+   "🐘"
+  ],
+  [
+   "F",
+   "ef",
+   "der Fisch",
+   "der fish",
+   "baliq",
+   "🐟"
+  ],
+  [
+   "G",
+   "ge",
+   "die Gurke",
+   "di gUrke",
+   "bodring",
+   "🥒"
+  ],
+  [
+   "H",
+   "ha",
+   "das Haus",
+   "das haus",
+   "uy",
+   "🏠"
+  ],
+  [
+   "I",
+   "i",
+   "der Igel",
+   "der Igel",
+   "tipratikan",
+   "🦔"
+  ],
+  [
+   "J",
+   "yot",
+   "die Jacke",
+   "di yAke",
+   "kurtka",
+   "🧥"
+  ],
+  [
+   "K",
+   "ka",
+   "die Katze",
+   "di kAtse",
+   "mushuk",
+   "🐱"
+  ],
+  [
+   "L",
+   "el",
+   "die Lampe",
+   "di lAmpe",
+   "chiroq",
+   "💡"
+  ],
+  [
+   "M",
+   "em",
+   "die Maus",
+   "di maus",
+   "sichqon",
+   "🐭"
+  ],
+  [
+   "N",
+   "en",
+   "die Nase",
+   "di nAze",
+   "burun",
+   "👃"
+  ],
+  [
+   "O",
+   "o",
+   "das Ohr",
+   "das or",
+   "quloq",
+   "👂"
+  ],
+  [
+   "P",
+   "pe",
+   "der Pilz",
+   "der pilts",
+   "qo‘ziqorin",
+   "🍄"
+  ],
+  [
+   "Q",
+   "ku",
+   "die Qualle",
+   "di kvAle",
+   "meduza",
+   "🪼"
+  ],
+  [
+   "R",
+   "er",
+   "die Rose",
+   "di rOze",
+   "atirgul",
+   "🌹"
+  ],
+  [
+   "S",
+   "es",
+   "die Sonne",
+   "di zOne",
+   "quyosh",
+   "☀️"
+  ],
+  [
+   "T",
+   "te",
+   "die Tomate",
+   "di tomAte",
+   "pomidor",
+   "🍅"
+  ],
+  [
+   "U",
+   "u",
+   "die Uhr",
+   "di ur",
+   "soat",
+   "⌚"
+  ],
+  [
+   "V",
+   "fau",
+   "der Vogel",
+   "der fOgel",
+   "qush",
+   "🐦"
+  ],
+  [
+   "W",
+   "ve",
+   "das Wasser",
+   "das vAsa",
+   "suv",
+   "💧"
+  ],
+  [
+   "X",
+   "iks",
+   "das Taxi",
+   "das tAksi",
+   "taksi",
+   "🚕"
+  ],
+  [
+   "Y",
+   "üpsilon",
+   "das Yoga",
+   "das yOga",
+   "yoga",
+   "🧘"
+  ],
+  [
+   "Z",
+   "tset",
+   "das Zebra",
+   "das tsEbra",
+   "zebra",
+   "🦓"
+  ],
+  [
+   "Ä",
+   "e (a-umlaut)",
+   "die Äpfel",
+   "di Epfel",
+   "olmalar",
+   "🍏"
+  ],
+  [
+   "Ö",
+   "ö (o-umlaut)",
+   "das Öl",
+   "das öl",
+   "yog‘",
+   "🫒"
+  ],
+  [
+   "Ü",
+   "ü (u-umlaut)",
+   "die Tür",
+   "di tür",
+   "eshik",
+   "🚪"
+  ],
+  [
+   "ß",
+   "estset",
+   "der Fuß",
+   "der fus",
+   "oyoq",
+   "🦶"
+  ]
+ ],
+ "sounds": [
+  {
+   "t": "ei va ie — adashtirmang!",
+   "d": "**ei** «ay» deb o‘qiladi: drei — [dray], mein — [mayn]. **ie** esa cho‘ziq «i»: vier — [fir], Liebe — [lIbe]. Eslab qolish oson: ikkinchi harf qanday o‘qilishini aytadi.",
+   "x": [
+    [
+     "drei",
+     "dray",
+     "uch"
+    ],
+    [
+     "mein",
+     "mayn",
+     "mening"
+    ],
+    [
+     "vier",
+     "fir",
+     "to‘rt"
+    ],
+    [
+     "die Liebe",
+     "di lIbe",
+     "sevgi"
+    ]
+   ]
+  },
+  {
+   "t": "sch, st, sp",
+   "d": "**sch** — o‘zbekcha «sh»: Schule — [shUle]. So‘z boshida **st** — «sht», **sp** — «shp» bo‘lib o‘qiladi: Straße — [shtrAse], sprechen — [shprExen].",
+   "x": [
+    [
+     "die Schule",
+     "di shUle",
+     "maktab"
+    ],
+    [
+     "die Straße",
+     "di shtrAse",
+     "ko‘cha"
+    ],
+    [
+     "sprechen",
+     "shprExen",
+     "gapirmoq"
+    ],
+    [
+     "der Stuhl",
+     "der shtul",
+     "stul"
+    ]
+   ]
+  },
+  {
+   "t": "ch — ikki xil «x»",
+   "d": "**a, o, u, au** dan keyin ch — qattiq «x», o‘zbekcha «xat»dagidek: acht, Buch. **e, i, ä, ö, ü** dan keyin — yumshoq «x»: tilning o‘rtasini tanglayga yaqinlashtirib, «hi» deyishga harakat qiling: ich, Milch. O‘qilishda ikkalasi ham x bilan yoziladi.",
+   "x": [
+    [
+     "acht",
+     "axt",
+     "sakkiz"
+    ],
+    [
+     "das Buch",
+     "das bux",
+     "kitob"
+    ],
+    [
+     "ich",
+     "ix",
+     "men"
+    ],
+    [
+     "die Milch",
+     "di milx",
+     "sut"
+    ]
+   ]
+  },
+  {
+   "t": "ä, ö, ü — umlautlar",
+   "d": "**ä** — o‘zbekcha «e»: Käse — [kEze]. **ö** — lablarni «o» deyishdagidek dumaloq qilib, «e» deng. **ü** — lablarni «u» deyishdagidek dumaloq qilib, «i» deng. O‘zbek tilida ö va ü yo‘q, shuning uchun o‘qilishda ham ular o‘zgarmay yoziladi.",
+   "x": [
+    [
+     "der Käse",
+     "der kEze",
+     "pishloq"
+    ],
+    [
+     "schön",
+     "shön",
+     "chiroyli"
+    ],
+    [
+     "die Tür",
+     "di tür",
+     "eshik"
+    ],
+    [
+     "fünf",
+     "fünf",
+     "besh"
+    ]
+   ]
+  },
+  {
+   "t": "z, v, w, s",
+   "d": "**z** — «ts»: zehn — [tsen]. **v** — ko‘pincha «f»: Vater — [fAta]. **w** — «v»: Wasser — [vAsa]. **s** unli harfdan oldin — «z»: Sonne — [zOne], lekin so‘z oxirida «s»: das — [das].",
+   "x": [
+    [
+     "zehn",
+     "tsen",
+     "o‘n"
+    ],
+    [
+     "der Vater",
+     "der fAta",
+     "ota"
+    ],
+    [
+     "das Wasser",
+     "das vAsa",
+     "suv"
+    ],
+    [
+     "die Sonne",
+     "di zOne",
+     "quyosh"
+    ]
+   ]
+  },
+  {
+   "t": "eu, äu va au",
+   "d": "**eu** va **äu** — «oy»: neun — [noyn], heute — [hOyte], Häuser — [hOyza]. **au** — «au»: Haus — [haus].",
+   "x": [
+    [
+     "neun",
+     "noyn",
+     "to‘qqiz"
+    ],
+    [
+     "heute",
+     "hOyte",
+     "bugun"
+    ],
+    [
+     "die Häuser",
+     "di hOyza",
+     "uylar"
+    ],
+    [
+     "das Haus",
+     "das haus",
+     "uy"
+    ]
+   ]
+  },
+  {
+   "t": "-er va r",
+   "d": "So‘z oxiridagi **-er** deyarli «a» bo‘lib eshitiladi: Lehrer — [lEra], Mutter — [mUta]. **r** harfi tomoq orqasida aytiladi — o‘zbekcha «g‘»ga o‘xshaydi, lekin yumshoqroq.",
+   "x": [
+    [
+     "der Lehrer",
+     "der lEra",
+     "o‘qituvchi"
+    ],
+    [
+     "die Mutter",
+     "di mUta",
+     "ona"
+    ],
+    [
+     "der Bruder",
+     "der brUda",
+     "aka, uka"
+    ],
+    [
+     "das Zimmer",
+     "das tsIma",
+     "xona"
+    ]
+   ]
+  },
+  {
+   "t": "So‘z oxirida jarangsiz",
+   "d": "So‘z oxirida **b, d, g** — «p, t, k» bo‘lib o‘qiladi: Tag — [tak], Hund — [hunt], gelb — [gelp]. O‘zbek tilida ham shunday: «kitob» ko‘pincha «kitop» eshitiladi.",
+   "x": [
+    [
+     "der Tag",
+     "der tak",
+     "kun"
+    ],
+    [
+     "der Hund",
+     "der hunt",
+     "it"
+    ],
+    [
+     "gelb",
+     "gelp",
+     "sariq"
+    ],
+    [
+     "das Kind",
+     "das kint",
+     "bola"
+    ]
+   ]
+  },
+  {
+   "t": "ß va ss",
+   "d": "**ß** (estset) — doim «s»: groß — [gros], Fuß — [fus]. Katta harfda va ba’zi yozuvlarda ß o‘rniga **ss** yoziladi: STRASSE.",
+   "x": [
+    [
+     "groß",
+     "gros",
+     "katta"
+    ],
+    [
+     "der Fuß",
+     "der fus",
+     "oyoq"
+    ],
+    [
+     "heiß",
+     "hays",
+     "issiq"
+    ],
+    [
+     "weiß",
+     "vays",
+     "oq"
+    ]
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "id": "p1",
+   "after": "l10",
+   "t": "Uy jihozlari va xonalar",
+   "e": "Möbel und Zimmer",
+   "tip": "Xonalar: **das Wohnzimmer** — mehmonxona (uydagi xona), **das Schlafzimmer** — yotoqxona, **der Flur** — yo‘lak.\nJoy: **auf** — ustida, **unter** — tagida, **in** — ichida. **Die Lampe steht auf dem Tisch** — Chiroq stol ustida.",
+   "w": [
+    "das Wohnzimmer|das vOntsima|mehmonxona (uydagi xona)|🛋️",
+    "das Schlafzimmer|das shlAftsima|yotoqxona|🛏️",
+    "das Kinderzimmer|das kIndatsima|bolalar xonasi|🧸",
+    "der Flur|der flur|yo‘lak|🚪",
+    "der Balkon|der balkOn|balkon|🌇",
+    "der Tisch|der tish|stol|🍽️",
+    "der Schrank|der shrank|shkaf|🗄️",
+    "das Sofa|das zOfa|divan|🛋️",
+    "das Regal|das regAl|javon|📚",
+    "der Spiegel|der shpIgel|ko‘zgu|🪞",
+    "der Kühlschrank|der kÜlshrank|muzlatgich|🧊",
+    "die Waschmaschine|di vAshmashine|kir yuvish mashinasi|🧺",
+    "der Fernseher|der fErnzea|televizor|📺",
+    "die Heizung|di hAytsung|isitish batareyasi|♨️",
+    "die Treppe|di trEpe|zinapoya|🪜",
+    "der Aufzug|der Auftsuk|lift|🛗"
+   ],
+   "s": [
+    "Chiroq stol ustida.|Die Lampe steht auf dem Tisch.|unter der|di lAmpe shtet auf dem tish.",
+    "Mushuk divan tagida.|Die Katze ist unter dem Sofa.|auf das|di kAtse ist Unta dem zOfa.",
+    "Oshxonada katta muzlatgich bor.|In der Küche gibt es einen großen Kühlschrank.|ein kleinen|in der kÜxe gipt es Aynen grOsen kÜlshrank.",
+    "Men to‘rtinchi qavatda yashayman.|Ich wohne im vierten Stock.|dritten Aufzug|ix vOne im fIrten shtok."
+   ],
+   "qa": [
+    "Wo ist die Lampe?|Sie steht auf dem Tisch.|Chiroq qayerda?|U stol ustida.|Das ist eine Lampe.;Er ist im Flur.|vo ist di lAmpe?|zi shtet auf dem tish.",
+    "Wie viele Zimmer hat Ihre Wohnung?|Zwei Zimmer, Küche und Bad.|Kvartirangizda nechta xona bor?|Ikkita xona, oshxona va vannaxona.|Im dritten Stock.;Ja, es gibt einen Balkon.|vi fIle tsIma hat Ire vOnung?|tsvay tsIma, kÜxe unt bat."
+   ]
+  },
+  {
+   "id": "p2",
+   "after": "l11",
+   "t": "Oshxona va idishlar",
+   "e": "Küche und Geschirr",
+   "tip": "Ovqat pishirish: **kochen** — qaynatib pishirmoq, **braten** — qovurmoq, **backen** — (non, pirog) pishirmoq, **schneiden** — to‘g‘ramoq.\nIdishlar: **der Topf** — qozon, **die Pfanne** — tova, **der Teller** — likopcha. **Kannst du mir helfen?** — Menga yordam bera olasanmi?",
+   "w": [
+    "der Topf|der topf|qozon|🍲",
+    "die Pfanne|di pfAne|tova|🍳",
+    "der Teller|der tEla|likopcha|🍽️",
+    "die Tasse|di tAse|chashka|☕",
+    "der Löffel|der lÖfel|qoshiq|🥄",
+    "die Gabel|di gAbel|sanchqi|🍴",
+    "das Messer|das mEsa|pichoq|🔪",
+    "der Herd|der hert|plita|🔥",
+    "der Backofen|der bAkofen|duxovka|♨️",
+    "braten|brAten|qovurmoq|🥓",
+    "schneiden|shnAyden|to‘g‘ramoq|🥒",
+    "backen|bAken|pishirmoq (non, pirog)|🥖",
+    "das Salz|das zalts|tuz|🧂",
+    "das Öl|das öl|yog‘|🫗",
+    "die Zwiebel|di tsvIbel|piyoz|🧅",
+    "der Knoblauch|der knOblaux|sarimsoq|🧄"
+   ],
+   "s": [
+    "Men piyozni to‘g‘rayman.|Ich schneide die Zwiebel.|schneidet den|ix shnAyde di tsvIbel.",
+    "Go‘shtni tovada qovuring.|Braten Sie das Fleisch in der Pfanne.|Topf dem|brAten zi das flaysh in der pfAne.",
+    "Menga qoshiq bering, iltimos.|Geben Sie mir bitte einen Löffel.|eine Gabel|gEben zi mir bIte Aynen lÖfel.",
+    "Sho‘rvaga tuz kerak.|Die Suppe braucht Salz.|Öl Zucker|di zUpe brauxt zalts."
+   ],
+   "qa": [
+    "Was kochst du heute?|Ich koche Plov mit Fleisch.|Bugun nima pishiryapsan?|Go‘shtli palov pishiryapman.|Ich schneide die Zwiebel.;Mit Messer und Gabel.|vas koxst du hOyte?|ix kOxe plof mit flaysh.",
+    "Wo sind die Teller?|Im Schrank links.|Likopchalar qayerda?|Chap tomondagi shkafda.|Ich habe keinen Hunger.;Das ist ein Topf.|vo zint di tEla?|im shrank links."
+   ]
+  },
+  {
+   "id": "p3",
+   "after": "l13",
+   "t": "Tana a’zolari",
+   "e": "Der Körper",
+   "tip": "**Mir tut ... weh** — ... og‘riyapti: **Mir tut der Rücken weh** — Belim og‘riyapti. Ko‘plikda: **Mir tun die Füße weh** — Oyoqlarim og‘riyapti.\nShifokorda kerak bo‘ladi: **der Kopf** — bosh, **der Bauch** — qorin, **der Hals** — tomoq; bo‘yin.",
+   "w": [
+    "der Körper|der kÖrpa|tana|🧍",
+    "der Kopf|der kopf|bosh|👤",
+    "das Auge|das Auge|ko‘z|👁️",
+    "das Ohr|das or|quloq|👂",
+    "die Nase|di nAze|burun|👃",
+    "der Mund|der munt|og‘iz|👄",
+    "der Zahn|der tsan|tish|🦷",
+    "der Hals|der hals|tomoq; bo‘yin|🧣",
+    "die Schulter|di shUlta|yelka|🤷",
+    "der Arm|der arm|qo‘l (bilak)|💪",
+    "die Hand|di hant|qo‘l (kaft)|✋",
+    "der Finger|der fInga|barmoq|☝️",
+    "der Bauch|der baux|qorin|🫃",
+    "der Rücken|der rÜken|bel, orqa|🦴",
+    "das Bein|das bayn|oyoq (son)|🦵",
+    "der Fuß|der fus|oyoq (panja)|🦶"
+   ],
+   "s": [
+    "Belim og‘riyapti.|Mir tut der Rücken weh.|Bauch tun|mir tut der rÜken ve.",
+    "Tishim og‘riyapti.|Ich habe Zahnschmerzen.|Kopf Fieber|ix hAbe tsAnshmertsen.",
+    "Qo‘llaringizni yuving!|Waschen Sie die Hände!|Füße wäscht|vAshen zi di hEnde!",
+    "Oyoqlarim og‘riyapti.|Mir tun die Füße weh.|tut Hände|mir tun di fÜse ve."
+   ],
+   "qa": [
+    "Was tut Ihnen weh?|Mein Kopf tut weh.|Qayeringiz og‘riyapti?|Boshim og‘riyapti.|Ich habe zwei Hände.;Gute Besserung!|vas tut Inen ve?|mayn kopf tut ve.",
+    "Haben Sie Zahnschmerzen?|Ja, seit gestern.|Tishingiz og‘riyaptimi?|Ha, kechadan beri.|Nein, mein Arm.;Das ist meine Nase.|hAben zi tsAnshmertsen?|ya, zayt gEstan."
+   ]
+  },
+  {
+   "id": "p4",
+   "after": "l14",
+   "t": "Qurilish asboblari",
+   "e": "Werkzeuge",
+   "tip": "Ustaxonada: **Geben Sie mir bitte den Hammer** — Bolg‘ani bering, iltimos. **Wo ist der Schraubenzieher?** — Otvyortka qayerda?\nEhtiyot bo‘ling: **Vorsicht!** — Ehtiyot bo‘ling! Ish joyida himoya ko‘zoynagi (**die Schutzbrille**), qo‘lqop (**die Handschuhe**) va kaska (**der Helm**) kiying.",
+   "w": [
+    "das Werkzeug|das vErktsoyk|asbob|🧰",
+    "der Hammer|der hAma|bolg‘a|🔨",
+    "der Nagel|der nAgel|mix|📌",
+    "die Schraube|di shrAube|vint, shurup|🔩",
+    "der Schraubenzieher|der shrAubentsia|otvyortka|🪛",
+    "die Bohrmaschine|di bOrmashine|drel|🛠️",
+    "die Säge|di zEge|arra|🪚",
+    "der Schraubenschlüssel|der shrAubenshlüsel|gayka kaliti|🔧",
+    "die Leiter|di lAyta|narvon|🪜",
+    "das Maßband|das mAsbant|ruletka|📏",
+    "die Wasserwaage|di vAsavage|uroven (sath o‘lchagich)|📐",
+    "der Pinsel|der pInzel|mo‘yqalam|🖌️",
+    "der Eimer|der Ayma|chelak|🪣",
+    "die Handschuhe|di hAntshue|qo‘lqoplar|🧤",
+    "die Schutzbrille|di shUtsbrile|himoya ko‘zoynagi|🥽",
+    "der Helm|der helm|kaska|⛑️"
+   ],
+   "s": [
+    "Bolg‘ani bering, iltimos.|Geben Sie mir bitte den Hammer.|die Säge|gEben zi mir bIte den hAma.",
+    "Menga uzunroq narvon kerak.|Ich brauche eine längere Leiter.|einen kurze|ix brAuxe Ayne lEngere lAyta.",
+    "Kaskani kiying!|Setzen Sie den Helm auf!|die Brille|zEtsen zi den helm auf!",
+    "Bu yerga ikkita vint kerak.|Hier brauchen wir zwei Schrauben.|Nagel drei|hir brAuxen vir tsvay shrAuben."
+   ],
+   "qa": [
+    "Wo ist der Schraubenzieher?|Er liegt im Werkzeugkasten.|Otvyortka qayerda?|U asboblar qutisida.|Ich brauche eine Leiter.;Vorsicht!|vo ist der shrAubentsia?|er likt im vErktsoykkasten.",
+    "Haben Sie eine Bohrmaschine?|Ja, aber der Akku ist leer.|Sizda drel bormi?|Ha, lekin akkumulyatori o‘tirib qolgan.|Ich trage einen Helm.;Mit dem Hammer.|hAben zi Ayne bOrmashine?|ya, Aba der Aku ist ler."
+   ]
+  },
+  {
+   "id": "p5",
+   "after": "l16",
+   "t": "Meva va sabzavotlar",
+   "e": "Obst und Gemüse",
+   "tip": "**das Obst** — meva (umumiy), **das Gemüse** — sabzavot. Bozorda: **Ein Kilo Tomaten, bitte** — Bir kilo pomidor, iltimos.\nKo‘plik ko‘pincha **-n** yoki **-e** bilan yasaladi: die Tomate — die Tomaten, die Kartoffel — die Kartoffeln.",
+   "w": [
+    "das Obst|das opst|meva|🧺",
+    "das Gemüse|das gemÜze|sabzavot|🥗",
+    "die Kartoffel|di kartOfel|kartoshka|🥔",
+    "die Tomate|di tomAte|pomidor|🍅",
+    "die Gurke|di gUrke|bodring|🥒",
+    "die Karotte|di karOte|sabzi|🥕",
+    "der Kohl|der kol|karam|🥬",
+    "die Paprika|di pAprika|bulg‘or qalampiri|🫑",
+    "die Birne|di bIrne|nok|🍐",
+    "die Orange|di orAngje|apelsin|🍊",
+    "die Zitrone|di tsitrOne|limon|🍋",
+    "die Weintrauben|di vAyntrauben|uzum|🍇",
+    "die Erdbeere|di Ertbere|qulupnay|🍓",
+    "die Wassermelone|di vAsamelone|tarvuz|🍉",
+    "die Melone|di melOne|qovun|🍈",
+    "das Kilo|das kIlo|kilogramm|⚖️"
+   ],
+   "s": [
+    "Bir kilo pomidor, iltimos.|Ein Kilo Tomaten, bitte.|Tomate zwei|ayn kIlo tomAten, bIte.",
+    "Kartoshka arzon.|Die Kartoffeln sind billig.|teuer ist|di kartOfeln zint bIlix.",
+    "Men meva yeyishni yaxshi ko‘raman.|Ich esse gern Obst.|Gemüse isst|ix Ese gern opst.",
+    "Bu qovun juda shirin.|Die Melone ist sehr süß.|sauer Zitrone|di melOne ist zer züs."
+   ],
+   "qa": [
+    "Was kosten die Äpfel?|Zwei Euro das Kilo.|Olmalar qancha turadi?|Kilosi ikki yevro.|Ich esse gern Obst.;Sie sind rot.|vas kOsten di Epfel?|tsvay Oyro das kIlo.",
+    "Haben Sie frische Erdbeeren?|Nein, leider nicht.|Sizda yangi qulupnay bormi?|Yo‘q, afsuski.|Ein Kilo, bitte.;Die Melone ist süß.|hAben zi frIshe Ertberen?|nayn, lAyda nixt."
+   ]
+  },
+  {
+   "id": "p6",
+   "after": "l17",
+   "t": "Qurilish va ta’mir",
+   "e": "Baustelle und Renovierung",
+   "tip": "Qurilishda: **die Baustelle** — qurilish maydoni, **die Wand** — devor, **der Boden** — pol. **Wir streichen die Wand** — Devorni bo‘yayapmiz.\nIshdagi gaplar: **Fertig!** — Tayyor! **Pass auf!** — Ehtiyot bo‘l! **Mach eine Pause** — Dam ol.",
+   "w": [
+    "die Baustelle|di bAushtele|qurilish maydoni|🚧",
+    "die Renovierung|di renovIrung|ta’mirlash|🛠️",
+    "die Wand|di vant|devor|🧱",
+    "der Boden|der bOden|pol|🟫",
+    "die Decke|di dEke|ship (xonaning)|🔝",
+    "das Dach|das dax|tom|🏠",
+    "der Ziegel|der tsIgel|g‘isht|🟥",
+    "der Zement|der tsemEnt|sement|🪨",
+    "der Sand|der zant|qum|🏜️",
+    "die Fliese|di flIze|kafel (plitka)|🔲",
+    "streichen|shtrAyxen|bo‘yamoq|🎨",
+    "bohren|bOren|parmalamoq|🕳️",
+    "messen|mEsen|o‘lchamoq|📏",
+    "der Kran|der kran|kran|🏗️",
+    "der Bauleiter|der bAulayta|prorab (qurilish boshlig‘i)|👷",
+    "die Pause|di pAuze|tanaffus|☕"
+   ],
+   "s": [
+    "Biz devorni bo‘yayapmiz.|Wir streichen die Wand.|streicht den|vir shtrAyxen di vant.",
+    "Bu yerga teshik parmalang.|Bohren Sie hier ein Loch.|da eine|bOren zi hir ayn lox.",
+    "Kafel juda qimmat.|Die Fliesen sind sehr teuer.|billig ist|di flIzen zint zer tOya.",
+    "Soat o‘n ikkida tanaffus.|Um zwölf Uhr ist Pause.|elf Arbeit|um tsvölf ur ist pAuze."
+   ],
+   "qa": [
+    "Wann sind Sie fertig?|Am Freitag ist alles fertig.|Qachon tugatasiz?|Juma kuni hammasi tayyor bo‘ladi.|Wir streichen die Wand.;Der Zement ist teuer.|van zint zi fErtix?|am frAytak ist Ales fErtix.",
+    "Was brauchen Sie noch?|Noch zehn Sack Zement.|Yana nima kerak?|Yana o‘n qop sement.|Um zwölf Uhr.;Die Wand ist weiß.|vas brAuxen zi nox?|nox tsen zak tsemEnt."
+   ]
+  },
+  {
+   "id": "p7",
+   "after": "l18",
+   "t": "Shahar joylari",
+   "e": "Orte in der Stadt",
+   "tip": "**Wo ist hier...?** — Bu yerda ... qayerda? **Ich gehe zum Markt / zur Polizei** — Bozorga / politsiyaga ketyapman.\nGermaniyada ko‘p hujjat ishlari uchun **das Rathaus** yoki **das Bürgeramt**ga borasiz — u yerda yashash joyingizni ro‘yxatdan o‘tkazasiz.",
+   "w": [
+    "das Rathaus|das rAthaus|shahar hokimiyati|🏛️",
+    "das Bürgeramt|das bÜrgeramt|davlat xizmatlari idorasi|🏢",
+    "die Polizei|di politsAy|politsiya|👮",
+    "die Kirche|di kIrxe|cherkov|⛪",
+    "die Moschee|di moshE|masjid|🕌",
+    "der Markt|der markt|bozor|🧺",
+    "das Museum|das muzEum|muzey|🖼️",
+    "die Bibliothek|di bibliotEk|kutubxona|📚",
+    "das Kaufhaus|das kAufhaus|univermag|🏬",
+    "die Tankstelle|di tAnkshtele|yoqilg‘i quyish shoxobchasi|⛽",
+    "der Parkplatz|der pArkplats|avtoturargoh|🅿️",
+    "der Platz|der plats|maydon|⛲",
+    "die Brücke|di brÜke|ko‘prik|🌉",
+    "das Stadion|das shtAdion|stadion|🏟️",
+    "der Friseur|der frizÖr|sartarosh|💇",
+    "die Universität|di univerzitEt|universitet|🎓"
+   ],
+   "s": [
+    "Bu yerda masjid bormi?|Gibt es hier eine Moschee?|einen Kirche|gipt es hir Ayne moshE?",
+    "Men bozorga ketyapman.|Ich gehe zum Markt.|zur Platz|ix gEe tsum markt.",
+    "Avtoturargoh ko‘prik ortida.|Der Parkplatz ist hinter der Brücke.|neben dem|der pArkplats ist hInta der brÜke.",
+    "Shahar hokimiyati maydonda.|Das Rathaus ist am Platz.|im Markt|das rAthaus ist am plats."
+   ],
+   "qa": [
+    "Wo ist das Bürgeramt?|Neben dem Rathaus.|Davlat xizmatlari idorasi qayerda?|Shahar hokimiyatining yonida.|Ich gehe zum Markt.;Es ist geschlossen.|vo ist das bÜrgeramt?|nEben dem rAthaus.",
+    "Wann ist die Bibliothek geöffnet?|Von neun bis achtzehn Uhr.|Kutubxona qachon ochiq?|Soat to‘qqizdan o‘n sakkizgacha.|Neben der Brücke.;Ich lese gern.|van ist di bibliotEk geÖfnet?|fon noyn bis Axtsen ur."
+   ]
+  },
+  {
+   "id": "p8",
+   "after": "l21",
+   "t": "Hujjatlar va viza",
+   "e": "Dokumente und Visum",
+   "tip": "Germaniyaga kelgach birinchi ishlar: yashash joyini ro‘yxatdan o‘tkazish (**die Anmeldung**), bank hisobi va sug‘urta. **Ich brauche einen Termin bei der Ausländerbehörde** — Chet elliklar idorasiga qabul kerak.\nHujjat ishlarida: **das Formular ausfüllen** — anketani to‘ldirmoq, **unterschreiben** — imzolamoq, **die Kopie** — nusxa. Pasport va nusxalarini doim olib yuring.",
+   "w": [
+    "das Visum|das vIzum|viza|🛂",
+    "der Reisepass|der rAyzepas|xorijiy pasport|📘",
+    "der Ausweis|der Ausvays|shaxsiy guvohnoma (ID karta)|🪪",
+    "die Aufenthaltserlaubnis|di Aufenthaltserlaupnis|yashash uchun ruxsatnoma|📄",
+    "die Arbeitserlaubnis|di Arbaytserlaupnis|ishlash uchun ruxsatnoma|📃",
+    "die Anmeldung|di Anmeldung|ro‘yxatdan o‘tish (yashash joyi)|🏠",
+    "die Ausländerbehörde|di Auslendabehörde|chet elliklar idorasi|🏛️",
+    "der Antrag|der Antrak|ariza|📝",
+    "das Formular|das formulAr|anketa (blanka)|📋",
+    "ausfüllen|Ausfülen|to‘ldirmoq|✏️",
+    "unterschreiben|untashrAyben|imzolamoq|✍️",
+    "die Unterschrift|di Untashrift|imzo|🖊️",
+    "die Kopie|di kopI|nusxa|📑",
+    "das Foto|das fOto|surat|📸",
+    "die Krankenversicherung|di krAnkenferzixerung|tibbiy sug‘urta|🏥",
+    "die Steuernummer|di shtOyanuma|soliq raqami|🔢"
+   ],
+   "s": [
+    "Men anketani to‘ldirishim kerak.|Ich muss das Formular ausfüllen.|kann den|ix mus das formulAr Ausfülen.",
+    "Bu yerga imzo qo‘ying, iltimos.|Unterschreiben Sie bitte hier.|da unterschreibt|untashrAyben zi bIte hir.",
+    "Menga ikkita nusxa kerak.|Ich brauche zwei Kopien.|drei Kopie|ix brAuxe tsvay kopIen.",
+    "Vizam bir yilga berilgan.|Mein Visum ist für ein Jahr.|meine Monat|mayn vIzum ist für ayn yar."
+   ],
+   "qa": [
+    "Haben Sie alle Dokumente?|Ja, hier sind mein Pass und die Kopien.|Barcha hujjatlaringiz bormi?|Ha, mana pasportim va nusxalar.|Ich muss das Formular ausfüllen.;Für ein Jahr.|hAben zi Ale dokumEnte?|ya, hir zint mayn pas unt di kopIen.",
+    "Wo kann ich mich anmelden?|Im Bürgeramt.|Qayerda ro‘yxatdan o‘tsam bo‘ladi?|Davlat xizmatlari idorasida.|Mit einem Foto.;Ich habe keinen Termin.|vo kan ix mix Anmelden?|im bÜrgeramt."
+   ]
+  },
+  {
+   "id": "p9",
+   "after": "l23",
+   "t": "Bank va pul",
+   "e": "Bank und Geld",
+   "tip": "Germaniyada maosh bank hisobiga o‘tkaziladi, shuning uchun avval **ein Konto eröffnen** — hisob ochish kerak. **Ich möchte Geld überweisen** — Pul o‘tkazmoqchiman.\nBankomat — **der Geldautomat**. Kartaning PIN kodini (**die Geheimzahl**) hech kimga aytmang! **die Gebühr** — komissiya (xizmat haqi).",
+   "w": [
+    "das Konto|das kOnto|bank hisobi|📒",
+    "ein Konto eröffnen|ayn kOnto erÖfnen|hisob ochmoq|🆕",
+    "die Überweisung|di übavAyzung|pul o‘tkazmasi|💸",
+    "überweisen|übavAyzen|pul o‘tkazmoq|📤",
+    "der Geldautomat|der gEltautomat|bankomat|🏧",
+    "das Bargeld|das bArgelt|naqd pul|💵",
+    "abheben|Apheben|(pul) yechib olmoq|🔽",
+    "einzahlen|Ayntsalen|(pul) qo‘ymoq|🔼",
+    "die Gebühr|di gebÜr|komissiya|➕",
+    "der Kontostand|der kOntoshtant|hisobdagi qoldiq|📊",
+    "die Geheimzahl|di gehAymtsal|PIN kod|🔐",
+    "die Bankkarte|di bAnkarte|bank kartasi|💳",
+    "sparen|shpAren|pul yig‘moq|🐷",
+    "der Kredit|der kredIt|kredit|🏦",
+    "die Zinsen|di tsInzen|foiz (bank foizi)|📈",
+    "der Wechselkurs|der vEkselkurs|valyuta kursi|💱"
+   ],
+   "s": [
+    "Men hisob ochmoqchiman.|Ich möchte ein Konto eröffnen.|eine Karte|ix mÖxte ayn kOnto erÖfnen.",
+    "Bankomat qayerda?|Wo ist ein Geldautomat?|eine Bank|vo ist ayn gEltautomat?",
+    "Men oilamga pul o‘tkazaman.|Ich überweise Geld an meine Familie.|mein Konto|ix übavAyze gelt an mAyne famIlie.",
+    "Komissiya qancha?|Wie hoch ist die Gebühr?|viel Zinsen|vi hox ist di gebÜr?"
+   ],
+   "qa": [
+    "Wie kann ich Ihnen helfen?|Ich möchte Geld abheben.|Sizga qanday yordam bera olaman?|Pul yechib olmoqchiman.|Mein Kontostand ist gut.;Die Gebühr ist hoch.|vi kan ix Inen hElfen?|ix mÖxte gelt Apheben.",
+    "Wie viel kostet eine Überweisung nach Usbekistan?|Fünf Euro Gebühr.|O‘zbekistonga pul o‘tkazish qancha turadi?|Komissiyasi besh yevro.|Mit der Bankkarte.;Ich spare Geld.|vi fil kOstet Ayne übavAyzung nax usbEkistan?|fünf Oyro gebÜr."
+   ]
+  },
+  {
+   "id": "p10",
+   "after": "l26",
+   "t": "Kasalxona va parvarish",
+   "e": "Krankenhaus und Pflege",
+   "tip": "Germaniyada hamshira va parvarishchi (**die Pflegekraft**) kasblari juda kerak. Bemorga murojaat: **Wie geht es Ihnen heute?** — Bugun ahvolingiz qanday?\nParvarishda: **den Blutdruck messen** — qon bosimini o‘lchash, **die Medikamente geben** — dorilarni berish, **beim Anziehen helfen** — kiyinishga yordam berish.",
+   "w": [
+    "die Pflegekraft|di pflEgekraft|parvarishchi (hamshira)|🧑‍⚕️",
+    "der Patient|der patsyEnt|bemor (erkak)|🛌",
+    "die Patientin|di patsyEntin|bemor (ayol)|🙍‍♀️",
+    "die Station|di shtatsyOn|bo‘lim (kasalxonada)|🏥",
+    "der Blutdruck|der blUtdruk|qon bosimi|🩺",
+    "die Spritze|di shprItse|ukol|💉",
+    "das Medikament|das medikamEnt|dori|💊",
+    "das Pflaster|das pflAsta|leykoplastr|🩹",
+    "der Rollstuhl|der rOlshtul|nogironlar aravachasi|🦽",
+    "die Bettwäsche|di bEtveshe|choyshab|🛏️",
+    "waschen|vAshen|yuvmoq|🧼",
+    "anziehen|Antsien|kiydirmoq, kiymoq|👕",
+    "Fieber messen|fIba mEsen|isitmani o‘lchamoq|🌡️",
+    "die Nachtschicht|di nAxtshixt|tungi smena|🌙",
+    "der Notfall|der nOtfal|shoshilinch holat|🚨",
+    "die Visite|di vizIte|shifokor ko‘rigi|📋"
+   ],
+   "s": [
+    "Men qon bosimini o‘lchayman.|Ich messe den Blutdruck.|misst das|ix mEse den blUtdruk.",
+    "Bemor ukol oladi.|Der Patient bekommt eine Spritze.|die einen|der patsyEnt bekOmt Ayne shprItse.",
+    "Bugun men tungi smenadaman.|Heute habe ich Nachtschicht.|Frühschicht hast|hOyte hAbe ix nAxtshixt.",
+    "Dorini ovqatdan keyin iching.|Nehmen Sie das Medikament nach dem Essen.|vor der|nEmen zi das medikamEnt nax dem Esen."
+   ],
+   "qa": [
+    "Haben Sie Schmerzen?|Ja, ein bisschen am Bein.|Og‘riq bormi?|Ha, oyog‘im biroz og‘riyapti.|Ich messe den Blutdruck.;Das ist ein Rollstuhl.|hAben zi shmErtsen?|ya, ayn bIsxen am bayn.",
+    "Brauchen Sie Hilfe beim Anziehen?|Ja, bitte. Danke schön.|Kiyinishga yordam kerakmi?|Ha, iltimos. Katta rahmat.|Heute habe ich Nachtschicht.;Der Arzt kommt um neun.|brAuxen zi hIlfe baym Antsien?|ya, bIte. dAnke shön."
+   ]
+  },
+  {
+   "id": "p11",
+   "after": "l28",
+   "t": "Kvartira ijarasi",
+   "e": "Wohnung mieten",
+   "tip": "E’lonlarda: **die Kaltmiete** — kommunal to‘lovlarsiz ijara, **die Warmmiete** — kommunal to‘lovlar bilan. **die Kaution** — garov puli, odatda 2–3 oylik ijara haqi.\n**Ich suche eine Wohnung** — Kvartira qidiryapman. **Wann kann ich die Wohnung besichtigen?** — Kvartirani qachon ko‘rsam bo‘ladi?",
+   "w": [
+    "mieten|mIten|ijaraga olmoq|🔑",
+    "die Miete|di mIte|ijara to‘lovi|💶",
+    "der Vermieter|der fermIta|uy egasi|🧔",
+    "der Mieter|der mIta|ijarachi|🧑",
+    "die Kaltmiete|di kAltmite|kommunalsiz ijara|❄️",
+    "die Warmmiete|di vArmite|kommunal bilan ijara|🔥",
+    "die Nebenkosten|di nEbenkosten|kommunal to‘lovlar|💡",
+    "die Kaution|di kautsyOn|garov puli|🔒",
+    "der Mietvertrag|der mItfertrak|ijara shartnomasi|📄",
+    "die Anzeige|di Antsayge|e’lon|📰",
+    "besichtigen|bezIxtigen|(uyni) ko‘rib chiqmoq|👀",
+    "möbliert|möblIrt|jihozlangan|🛋️",
+    "der Quadratmeter|der kvadrAtmeta|kvadrat metr|📐",
+    "einziehen|Ayntsien|(uyga) ko‘chib kirmoq|🚚",
+    "ausziehen|Austsien|(uydan) ko‘chib chiqmoq|📤",
+    "der Hausmeister|der hAusmaysta|komendant (uy ustasi)|🧹"
+   ],
+   "s": [
+    "Men kvartira qidiryapman.|Ich suche eine Wohnung.|einen Zimmer|ix zUxe Ayne vOnung.",
+    "Ijara oyiga sakkiz yuz yevro.|Die Miete ist achthundert Euro im Monat.|Woche neun|di mIte ist Axthundat Oyro im mOnat.",
+    "Kvartirani qachon ko‘rsam bo‘ladi?|Wann kann ich die Wohnung besichtigen?|wo muss|van kan ix di vOnung bezIxtigen?",
+    "Kvartira jihozlanganmi?|Ist die Wohnung möbliert?|das groß|ist di vOnung möblIrt?"
+   ],
+   "qa": [
+    "Wie hoch ist die Kaution?|Zwei Monatsmieten.|Garov puli qancha?|Ikki oylik ijara haqi.|Ich suche eine Wohnung.;Am ersten Mai.|vi hox ist di kautsyOn?|tsvay mOnatsmiten.",
+    "Sind die Nebenkosten inklusive?|Nein, die Nebenkosten kommen dazu.|Kommunal to‘lovlar ichidami?|Yo‘q, kommunal to‘lovlar alohida.|Die Wohnung ist möbliert.;Ja, sechzig Quadratmeter.|zint di nEbenkosten inkluzIve?|nayn, di nEbenkosten kOmen datsU."
+   ]
+  }
+ ],
+ "shop": {
+  "free": 10,
+  "tg": "https://t.me/+14xYpjFw0Hs3NDUy",
+  "bot": "https://ingliz-obuna-bot.ingliz-noldan.workers.dev",
+  "price": {
+   "m": 25000,
+   "y": 200000
+  },
+  "tgName": "AI_ÕQUVCHI"
+ }
+}

@@ -1,0 +1,287 @@
+# Word packs: 16 words, 4 sentences, 2 replies each. "@pack p1 l10" = opens after lesson l10.
+
+@pack p1 l10 | Uy jihozlari va xonalar | Möbel und Zimmer
+tip: Xonalar: **das Wohnzimmer** — mehmonxona (uydagi xona), **das Schlafzimmer** — yotoqxona, **der Flur** — yo'lak.
+tip: Joy: **auf** — ustida, **unter** — tagida, **in** — ichida. **Die Lampe steht auf dem Tisch** — Chiroq stol ustida.
+w: das Wohnzimmer | mehmonxona (uydagi xona) | 🛋️
+w: das Schlafzimmer | yotoqxona | 🛏️
+w: das Kinderzimmer | bolalar xonasi | 🧸
+w: der Flur | yo'lak | 🚪
+w: der Balkon | balkon | 🌇
+w: der Tisch | stol | 🍽️
+w: der Schrank | shkaf | 🗄️
+w: das Sofa | divan | 🛋️
+w: das Regal | javon | 📚
+w: der Spiegel | ko'zgu | 🪞
+w: der Kühlschrank | muzlatgich | 🧊
+w: die Waschmaschine | kir yuvish mashinasi | 🧺
+w: der Fernseher | televizor | 📺
+w: die Heizung | isitish batareyasi | ♨️
+w: die Treppe | zinapoya | 🪜
+w: der Aufzug | lift | 🛗
+s: Chiroq stol ustida. | Die Lampe steht auf dem Tisch. | unter der
+s: Mushuk divan tagida. | Die Katze ist unter dem Sofa. | auf das
+s: Oshxonada katta muzlatgich bor. | In der Küche gibt es einen großen Kühlschrank. | ein kleinen
+s: Men to'rtinchi qavatda yashayman. | Ich wohne im vierten Stock. | dritten Aufzug
+qa: Wo ist die Lampe? | Sie steht auf dem Tisch. | Chiroq qayerda? | U stol ustida. | Das ist eine Lampe.;Er ist im Flur.
+qa: Wie viele Zimmer hat Ihre Wohnung? | Zwei Zimmer, Küche und Bad. | Kvartirangizda nechta xona bor? | Ikkita xona, oshxona va vannaxona. | Im dritten Stock.;Ja, es gibt einen Balkon.
+
+@pack p2 l11 | Oshxona va idishlar | Küche und Geschirr
+tip: Ovqat pishirish: **kochen** — qaynatib pishirmoq, **braten** — qovurmoq, **backen** — (non, pirog) pishirmoq, **schneiden** — to'g'ramoq.
+tip: Idishlar: **der Topf** — qozon, **die Pfanne** — tova, **der Teller** — likopcha. **Kannst du mir helfen?** — Menga yordam bera olasanmi?
+w: der Topf | qozon | 🍲
+w: die Pfanne | tova | 🍳
+w: der Teller | likopcha | 🍽️
+w: die Tasse | chashka | ☕
+w: der Löffel | qoshiq | 🥄
+w: die Gabel | sanchqi | 🍴
+w: das Messer | pichoq | 🔪
+w: der Herd | plita | 🔥
+w: der Backofen | duxovka | ♨️
+w: braten | qovurmoq | 🥓
+w: schneiden | to'g'ramoq | 🥒
+w: backen | pishirmoq (non, pirog) | 🥖
+w: das Salz | tuz | 🧂
+w: das Öl | yog' | 🫗
+w: die Zwiebel | piyoz | 🧅
+w: der Knoblauch | sarimsoq | 🧄
+s: Men piyozni to'g'rayman. | Ich schneide die Zwiebel. | schneidet den
+s: Go'shtni tovada qovuring. | Braten Sie das Fleisch in der Pfanne. | Topf dem
+s: Menga qoshiq bering, iltimos. | Geben Sie mir bitte einen Löffel. | eine Gabel
+s: Sho'rvaga tuz kerak. | Die Suppe braucht Salz. | Öl Zucker
+qa: Was kochst du heute? | Ich koche Plov mit Fleisch. | Bugun nima pishiryapsan? | Go'shtli palov pishiryapman. | Ich schneide die Zwiebel.;Mit Messer und Gabel.
+qa: Wo sind die Teller? | Im Schrank links. | Likopchalar qayerda? | Chap tomondagi shkafda. | Ich habe keinen Hunger.;Das ist ein Topf.
+
+@pack p3 l13 | Tana a'zolari | Der Körper
+tip: **Mir tut ... weh** — ... og'riyapti: **Mir tut der Rücken weh** — Belim og'riyapti. Ko'plikda: **Mir tun die Füße weh** — Oyoqlarim og'riyapti.
+tip: Shifokorda kerak bo'ladi: **der Kopf** — bosh, **der Bauch** — qorin, **der Hals** — tomoq; bo'yin.
+w: der Körper | tana | 🧍
+w: der Kopf | bosh | 👤
+w: das Auge | ko'z | 👁️
+w: das Ohr | quloq | 👂
+w: die Nase | burun | 👃
+w: der Mund | og'iz | 👄
+w: der Zahn | tish | 🦷
+w: der Hals | tomoq; bo'yin | 🧣
+w: die Schulter | yelka | 🤷
+w: der Arm | qo'l (bilak) | 💪
+w: die Hand | qo'l (kaft) | ✋
+w: der Finger | barmoq | ☝️
+w: der Bauch | qorin | 🫃
+w: der Rücken | bel, orqa | 🦴
+w: das Bein | oyoq (son) | 🦵
+w: der Fuß | oyoq (panja) | 🦶
+s: Belim og'riyapti. | Mir tut der Rücken weh. | Bauch tun
+s: Tishim og'riyapti. | Ich habe Zahnschmerzen. | Kopf Fieber
+s: Qo'llaringizni yuving! | Waschen Sie die Hände! | Füße wäscht
+s: Oyoqlarim og'riyapti. | Mir tun die Füße weh. | tut Hände
+qa: Was tut Ihnen weh? | Mein Kopf tut weh. | Qayeringiz og'riyapti? | Boshim og'riyapti. | Ich habe zwei Hände.;Gute Besserung!
+qa: Haben Sie Zahnschmerzen? | Ja, seit gestern. | Tishingiz og'riyaptimi? | Ha, kechadan beri. | Nein, mein Arm.;Das ist meine Nase.
+
+@pack p4 l14 | Qurilish asboblari | Werkzeuge
+tip: Ustaxonada: **Geben Sie mir bitte den Hammer** — Bolg'ani bering, iltimos. **Wo ist der Schraubenzieher?** — Otvyortka qayerda?
+tip: Ehtiyot bo'ling: **Vorsicht!** — Ehtiyot bo'ling! Ish joyida himoya ko'zoynagi (**die Schutzbrille**), qo'lqop (**die Handschuhe**) va kaska (**der Helm**) kiying.
+w: das Werkzeug | asbob | 🧰
+w: der Hammer | bolg'a | 🔨
+w: der Nagel | mix | 📌
+w: die Schraube | vint, shurup | 🔩
+w: der Schraubenzieher | otvyortka | 🪛
+w: die Bohrmaschine | drel | 🛠️
+w: die Säge | arra | 🪚
+w: der Schraubenschlüssel | gayka kaliti | 🔧
+w: die Leiter | narvon | 🪜
+w: das Maßband | ruletka | 📏
+w: die Wasserwaage | uroven (sath o'lchagich) | 📐
+w: der Pinsel | mo'yqalam | 🖌️
+w: der Eimer | chelak | 🪣
+w: die Handschuhe | qo'lqoplar | 🧤
+w: die Schutzbrille | himoya ko'zoynagi | 🥽
+w: der Helm | kaska | ⛑️
+s: Bolg'ani bering, iltimos. | Geben Sie mir bitte den Hammer. | die Säge
+s: Menga uzunroq narvon kerak. | Ich brauche eine längere Leiter. | einen kurze
+s: Kaskani kiying! | Setzen Sie den Helm auf! | die Brille
+s: Bu yerga ikkita vint kerak. | Hier brauchen wir zwei Schrauben. | Nagel drei
+qa: Wo ist der Schraubenzieher? | Er liegt im Werkzeugkasten. | Otvyortka qayerda? | U asboblar qutisida. | Ich brauche eine Leiter.;Vorsicht!
+qa: Haben Sie eine Bohrmaschine? | Ja, aber der Akku ist leer. | Sizda drel bormi? | Ha, lekin akkumulyatori o'tirib qolgan. | Ich trage einen Helm.;Mit dem Hammer.
+
+@pack p5 l16 | Meva va sabzavotlar | Obst und Gemüse
+tip: **das Obst** — meva (umumiy), **das Gemüse** — sabzavot. Bozorda: **Ein Kilo Tomaten, bitte** — Bir kilo pomidor, iltimos.
+tip: Ko'plik ko'pincha **-n** yoki **-e** bilan yasaladi: die Tomate — die Tomaten, die Kartoffel — die Kartoffeln.
+w: das Obst | meva | 🧺
+w: das Gemüse | sabzavot | 🥗
+w: die Kartoffel | kartoshka | 🥔
+w: die Tomate | pomidor | 🍅
+w: die Gurke | bodring | 🥒
+w: die Karotte | sabzi | 🥕
+w: der Kohl | karam | 🥬
+w: die Paprika | bulg'or qalampiri | 🫑
+w: die Birne | nok | 🍐
+w: die Orange | apelsin | 🍊
+w: die Zitrone | limon | 🍋
+w: die Weintrauben | uzum | 🍇
+w: die Erdbeere | qulupnay | 🍓
+w: die Wassermelone | tarvuz | 🍉
+w: die Melone | qovun | 🍈
+w: das Kilo | kilogramm | ⚖️
+s: Bir kilo pomidor, iltimos. | Ein Kilo Tomaten, bitte. | Tomate zwei
+s: Kartoshka arzon. | Die Kartoffeln sind billig. | teuer ist
+s: Men meva yeyishni yaxshi ko'raman. | Ich esse gern Obst. | Gemüse isst
+s: Bu qovun juda shirin. | Die Melone ist sehr süß. | sauer Zitrone
+qa: Was kosten die Äpfel? | Zwei Euro das Kilo. | Olmalar qancha turadi? | Kilosi ikki yevro. | Ich esse gern Obst.;Sie sind rot.
+qa: Haben Sie frische Erdbeeren? | Nein, leider nicht. | Sizda yangi qulupnay bormi? | Yo'q, afsuski. | Ein Kilo, bitte.;Die Melone ist süß.
+
+@pack p6 l17 | Qurilish va ta'mir | Baustelle und Renovierung
+tip: Qurilishda: **die Baustelle** — qurilish maydoni, **die Wand** — devor, **der Boden** — pol. **Wir streichen die Wand** — Devorni bo'yayapmiz.
+tip: Ishdagi gaplar: **Fertig!** — Tayyor! **Pass auf!** — Ehtiyot bo'l! **Mach eine Pause** — Dam ol.
+w: die Baustelle | qurilish maydoni | 🚧
+w: die Renovierung | ta'mirlash | 🛠️
+w: die Wand | devor | 🧱
+w: der Boden | pol | 🟫
+w: die Decke | ship (xonaning) | 🔝
+w: das Dach | tom | 🏠
+w: der Ziegel | g'isht | 🟥
+w: der Zement | sement | 🪨
+w: der Sand | qum | 🏜️
+w: die Fliese | kafel (plitka) | 🔲
+w: streichen | bo'yamoq | 🎨
+w: bohren | parmalamoq | 🕳️
+w: messen | o'lchamoq | 📏
+w: der Kran | kran | 🏗️
+w: der Bauleiter | prorab (qurilish boshlig'i) | 👷
+w: die Pause | tanaffus | ☕
+s: Biz devorni bo'yayapmiz. | Wir streichen die Wand. | streicht den
+s: Bu yerga teshik parmalang. | Bohren Sie hier ein Loch. | da eine
+s: Kafel juda qimmat. | Die Fliesen sind sehr teuer. | billig ist
+s: Soat o'n ikkida tanaffus. | Um zwölf Uhr ist Pause. | elf Arbeit
+qa: Wann sind Sie fertig? | Am Freitag ist alles fertig. | Qachon tugatasiz? | Juma kuni hammasi tayyor bo'ladi. | Wir streichen die Wand.;Der Zement ist teuer.
+qa: Was brauchen Sie noch? | Noch zehn Sack Zement. | Yana nima kerak? | Yana o'n qop sement. | Um zwölf Uhr.;Die Wand ist weiß.
+
+@pack p7 l18 | Shahar joylari | Orte in der Stadt
+tip: **Wo ist hier...?** — Bu yerda ... qayerda? **Ich gehe zum Markt / zur Polizei** — Bozorga / politsiyaga ketyapman.
+tip: Germaniyada ko'p hujjat ishlari uchun **das Rathaus** yoki **das Bürgeramt**ga borasiz — u yerda yashash joyingizni ro'yxatdan o'tkazasiz.
+w: das Rathaus | shahar hokimiyati | 🏛️
+w: das Bürgeramt | davlat xizmatlari idorasi | 🏢
+w: die Polizei | politsiya | 👮
+w: die Kirche | cherkov | ⛪
+w: die Moschee | masjid | 🕌
+w: der Markt | bozor | 🧺
+w: das Museum | muzey | 🖼️
+w: die Bibliothek | kutubxona | 📚
+w: das Kaufhaus | univermag | 🏬
+w: die Tankstelle | yoqilg'i quyish shoxobchasi | ⛽
+w: der Parkplatz | avtoturargoh | 🅿️
+w: der Platz | maydon | ⛲
+w: die Brücke | ko'prik | 🌉
+w: das Stadion | stadion | 🏟️
+w: der Friseur | sartarosh | 💇
+w: die Universität | universitet | 🎓
+s: Bu yerda masjid bormi? | Gibt es hier eine Moschee? | einen Kirche
+s: Men bozorga ketyapman. | Ich gehe zum Markt. | zur Platz
+s: Avtoturargoh ko'prik ortida. | Der Parkplatz ist hinter der Brücke. | neben dem
+s: Shahar hokimiyati maydonda. | Das Rathaus ist am Platz. | im Markt
+qa: Wo ist das Bürgeramt? | Neben dem Rathaus. | Davlat xizmatlari idorasi qayerda? | Shahar hokimiyatining yonida. | Ich gehe zum Markt.;Es ist geschlossen.
+qa: Wann ist die Bibliothek geöffnet? | Von neun bis achtzehn Uhr. | Kutubxona qachon ochiq? | Soat to'qqizdan o'n sakkizgacha. | Neben der Brücke.;Ich lese gern.
+
+@pack p8 l21 | Hujjatlar va viza | Dokumente und Visum
+tip: Germaniyaga kelgach birinchi ishlar: yashash joyini ro'yxatdan o'tkazish (**die Anmeldung**), bank hisobi va sug'urta. **Ich brauche einen Termin bei der Ausländerbehörde** — Chet elliklar idorasiga qabul kerak.
+tip: Hujjat ishlarida: **das Formular ausfüllen** — anketani to'ldirmoq, **unterschreiben** — imzolamoq, **die Kopie** — nusxa. Pasport va nusxalarini doim olib yuring.
+w: das Visum | viza | 🛂
+w: der Reisepass | xorijiy pasport | 📘
+w: der Ausweis | shaxsiy guvohnoma (ID karta) | 🪪
+w: die Aufenthaltserlaubnis | yashash uchun ruxsatnoma | 📄
+w: die Arbeitserlaubnis | ishlash uchun ruxsatnoma | 📃
+w: die Anmeldung | ro'yxatdan o'tish (yashash joyi) | 🏠
+w: die Ausländerbehörde | chet elliklar idorasi | 🏛️
+w: der Antrag | ariza | 📝
+w: das Formular | anketa (blanka) | 📋
+w: ausfüllen | to'ldirmoq | ✏️
+w: unterschreiben | imzolamoq | ✍️
+w: die Unterschrift | imzo | 🖊️
+w: die Kopie | nusxa | 📑
+w: das Foto | surat | 📸
+w: die Krankenversicherung | tibbiy sug'urta | 🏥
+w: die Steuernummer | soliq raqami | 🔢
+s: Men anketani to'ldirishim kerak. | Ich muss das Formular ausfüllen. | kann den
+s: Bu yerga imzo qo'ying, iltimos. | Unterschreiben Sie bitte hier. | da unterschreibt
+s: Menga ikkita nusxa kerak. | Ich brauche zwei Kopien. | drei Kopie
+s: Vizam bir yilga berilgan. | Mein Visum ist für ein Jahr. | meine Monat
+qa: Haben Sie alle Dokumente? | Ja, hier sind mein Pass und die Kopien. | Barcha hujjatlaringiz bormi? | Ha, mana pasportim va nusxalar. | Ich muss das Formular ausfüllen.;Für ein Jahr.
+qa: Wo kann ich mich anmelden? | Im Bürgeramt. | Qayerda ro'yxatdan o'tsam bo'ladi? | Davlat xizmatlari idorasida. | Mit einem Foto.;Ich habe keinen Termin.
+
+@pack p9 l23 | Bank va pul | Bank und Geld
+tip: Germaniyada maosh bank hisobiga o'tkaziladi, shuning uchun avval **ein Konto eröffnen** — hisob ochish kerak. **Ich möchte Geld überweisen** — Pul o'tkazmoqchiman.
+tip: Bankomat — **der Geldautomat**. Kartaning PIN kodini (**die Geheimzahl**) hech kimga aytmang! **die Gebühr** — komissiya (xizmat haqi).
+w: das Konto | bank hisobi | 📒
+w: ein Konto eröffnen | hisob ochmoq | 🆕
+w: die Überweisung | pul o'tkazmasi | 💸
+w: überweisen | pul o'tkazmoq | 📤
+w: der Geldautomat | bankomat | 🏧
+w: das Bargeld | naqd pul | 💵
+w: abheben | (pul) yechib olmoq | 🔽
+w: einzahlen | (pul) qo'ymoq | 🔼
+w: die Gebühr | komissiya | ➕
+w: der Kontostand | hisobdagi qoldiq | 📊
+w: die Geheimzahl | PIN kod | 🔐
+w: die Bankkarte | bank kartasi | 💳
+w: sparen | pul yig'moq | 🐷
+w: der Kredit | kredit | 🏦
+w: die Zinsen | foiz (bank foizi) | 📈
+w: der Wechselkurs | valyuta kursi | 💱
+s: Men hisob ochmoqchiman. | Ich möchte ein Konto eröffnen. | eine Karte
+s: Bankomat qayerda? | Wo ist ein Geldautomat? | eine Bank
+s: Men oilamga pul o'tkazaman. | Ich überweise Geld an meine Familie. | mein Konto
+s: Komissiya qancha? | Wie hoch ist die Gebühr? | viel Zinsen
+qa: Wie kann ich Ihnen helfen? | Ich möchte Geld abheben. | Sizga qanday yordam bera olaman? | Pul yechib olmoqchiman. | Mein Kontostand ist gut.;Die Gebühr ist hoch.
+qa: Wie viel kostet eine Überweisung nach Usbekistan? | Fünf Euro Gebühr. | O'zbekistonga pul o'tkazish qancha turadi? | Komissiyasi besh yevro. | Mit der Bankkarte.;Ich spare Geld.
+
+@pack p10 l26 | Kasalxona va parvarish | Krankenhaus und Pflege
+tip: Germaniyada hamshira va parvarishchi (**die Pflegekraft**) kasblari juda kerak. Bemorga murojaat: **Wie geht es Ihnen heute?** — Bugun ahvolingiz qanday?
+tip: Parvarishda: **den Blutdruck messen** — qon bosimini o'lchash, **die Medikamente geben** — dorilarni berish, **beim Anziehen helfen** — kiyinishga yordam berish.
+w: die Pflegekraft | parvarishchi (hamshira) | 🧑‍⚕️
+w: der Patient | bemor (erkak) | 🛌
+w: die Patientin | bemor (ayol) | 🙍‍♀️
+w: die Station | bo'lim (kasalxonada) | 🏥
+w: der Blutdruck | qon bosimi | 🩺
+w: die Spritze | ukol | 💉
+w: das Medikament | dori | 💊
+w: das Pflaster | leykoplastr | 🩹
+w: der Rollstuhl | nogironlar aravachasi | 🦽
+w: die Bettwäsche | choyshab | 🛏️
+w: waschen | yuvmoq | 🧼
+w: anziehen | kiydirmoq, kiymoq | 👕
+w: Fieber messen | isitmani o'lchamoq | 🌡️
+w: die Nachtschicht | tungi smena | 🌙
+w: der Notfall | shoshilinch holat | 🚨
+w: die Visite | shifokor ko'rigi | 📋
+s: Men qon bosimini o'lchayman. | Ich messe den Blutdruck. | misst das
+s: Bemor ukol oladi. | Der Patient bekommt eine Spritze. | die einen
+s: Bugun men tungi smenadaman. | Heute habe ich Nachtschicht. | Frühschicht hast
+s: Dorini ovqatdan keyin iching. | Nehmen Sie das Medikament nach dem Essen. | vor der
+qa: Haben Sie Schmerzen? | Ja, ein bisschen am Bein. | Og'riq bormi? | Ha, oyog'im biroz og'riyapti. | Ich messe den Blutdruck.;Das ist ein Rollstuhl.
+qa: Brauchen Sie Hilfe beim Anziehen? | Ja, bitte. Danke schön. | Kiyinishga yordam kerakmi? | Ha, iltimos. Katta rahmat. | Heute habe ich Nachtschicht.;Der Arzt kommt um neun.
+
+@pack p11 l28 | Kvartira ijarasi | Wohnung mieten
+tip: E'lonlarda: **die Kaltmiete** — kommunal to'lovlarsiz ijara, **die Warmmiete** — kommunal to'lovlar bilan. **die Kaution** — garov puli, odatda 2–3 oylik ijara haqi.
+tip: **Ich suche eine Wohnung** — Kvartira qidiryapman. **Wann kann ich die Wohnung besichtigen?** — Kvartirani qachon ko'rsam bo'ladi?
+w: mieten | ijaraga olmoq | 🔑
+w: die Miete | ijara to'lovi | 💶
+w: der Vermieter | uy egasi | 🧔
+w: der Mieter | ijarachi | 🧑
+w: die Kaltmiete | kommunalsiz ijara | ❄️
+w: die Warmmiete | kommunal bilan ijara | 🔥
+w: die Nebenkosten | kommunal to'lovlar | 💡
+w: die Kaution | garov puli | 🔒
+w: der Mietvertrag | ijara shartnomasi | 📄
+w: die Anzeige | e'lon | 📰
+w: besichtigen | (uyni) ko'rib chiqmoq | 👀
+w: möbliert | jihozlangan | 🛋️
+w: der Quadratmeter | kvadrat metr | 📐
+w: einziehen | (uyga) ko'chib kirmoq | 🚚
+w: ausziehen | (uydan) ko'chib chiqmoq | 📤
+w: der Hausmeister | komendant (uy ustasi) | 🧹
+s: Men kvartira qidiryapman. | Ich suche eine Wohnung. | einen Zimmer
+s: Ijara oyiga sakkiz yuz yevro. | Die Miete ist achthundert Euro im Monat. | Woche neun
+s: Kvartirani qachon ko'rsam bo'ladi? | Wann kann ich die Wohnung besichtigen? | wo muss
+s: Kvartira jihozlanganmi? | Ist die Wohnung möbliert? | das groß
+qa: Wie hoch ist die Kaution? | Zwei Monatsmieten. | Garov puli qancha? | Ikki oylik ijara haqi. | Ich suche eine Wohnung.;Am ersten Mai.
+qa: Sind die Nebenkosten inklusive? | Nein, die Nebenkosten kommen dazu. | Kommunal to'lovlar ichidami? | Yo'q, kommunal to'lovlar alohida. | Die Wohnung ist möbliert.;Ja, sechzig Quadratmeter.

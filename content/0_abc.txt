@@ -1,0 +1,52 @@
+# Alphabet: letter | reading of the name | example | example reading (~ = automatic) | Uzbek | emoji
+# The voice reads the German letter name from NAMES in tools/make_audio.py, then the example.
+@abc
+A | a | der Apfel | ~ | olma | 🍎
+B | be | die Banane | ~ | banan | 🍌
+C | tse | der Computer | ~ | kompyuter | 💻
+D | de | der Delfin | ~ | delfin | 🐬
+E | e | der Elefant | ~ | fil | 🐘
+F | ef | der Fisch | ~ | baliq | 🐟
+G | ge | die Gurke | ~ | bodring | 🥒
+H | ha | das Haus | ~ | uy | 🏠
+I | i | der Igel | ~ | tipratikan | 🦔
+J | yot | die Jacke | ~ | kurtka | 🧥
+K | ka | die Katze | ~ | mushuk | 🐱
+L | el | die Lampe | ~ | chiroq | 💡
+M | em | die Maus | ~ | sichqon | 🐭
+N | en | die Nase | ~ | burun | 👃
+O | o | das Ohr | ~ | quloq | 👂
+P | pe | der Pilz | ~ | qo'ziqorin | 🍄
+Q | ku | die Qualle | ~ | meduza | 🪼
+R | er | die Rose | ~ | atirgul | 🌹
+S | es | die Sonne | ~ | quyosh | ☀️
+T | te | die Tomate | ~ | pomidor | 🍅
+U | u | die Uhr | ~ | soat | ⌚
+V | fau | der Vogel | ~ | qush | 🐦
+W | ve | das Wasser | ~ | suv | 💧
+X | iks | das Taxi | ~ | taksi | 🚕
+Y | üpsilon | das Yoga | ~ | yoga | 🧘
+Z | tset | das Zebra | ~ | zebra | 🦓
+Ä | e (a-umlaut) | die Äpfel | ~ | olmalar | 🍏
+Ö | ö (o-umlaut) | das Öl | ~ | yog' | 🫒
+Ü | ü (u-umlaut) | die Tür | ~ | eshik | 🚪
+ß | estset | der Fuß | ~ | oyoq | 🦶
+
+# Hard sounds: title | Uzbek explanation | examples "de ~ uz" separated by ;
+@sound ei va ie — adashtirmang! | **ei** «ay» deb o'qiladi: drei — [dray], mein — [mayn]. **ie** esa cho'ziq «i»: vier — [fir], Liebe — [lIbe]. Eslab qolish oson: ikkinchi harf qanday o'qilishini aytadi. | drei ~ uch ; mein ~ mening ; vier ~ to'rt ; die Liebe ~ sevgi
+@sound sch, st, sp | **sch** — o'zbekcha «sh»: Schule — [shUle]. So'z boshida **st** — «sht», **sp** — «shp» bo'lib o'qiladi: Straße — [shtrAse], sprechen — [shprExen]. | die Schule ~ maktab ; die Straße ~ ko'cha ; sprechen ~ gapirmoq ; der Stuhl ~ stul
+@sound ch — ikki xil «x» | **a, o, u, au** dan keyin ch — qattiq «x», o'zbekcha «xat»dagidek: acht, Buch. **e, i, ä, ö, ü** dan keyin — yumshoq «x»: tilning o'rtasini tanglayga yaqinlashtirib, «hi» deyishga harakat qiling: ich, Milch. O'qilishda ikkalasi ham x bilan yoziladi. | acht ~ sakkiz ; das Buch ~ kitob ; ich ~ men ; die Milch ~ sut
+@sound ä, ö, ü — umlautlar | **ä** — o'zbekcha «e»: Käse — [kEze]. **ö** — lablarni «o» deyishdagidek dumaloq qilib, «e» deng. **ü** — lablarni «u» deyishdagidek dumaloq qilib, «i» deng. O'zbek tilida ö va ü yo'q, shuning uchun o'qilishda ham ular o'zgarmay yoziladi. | der Käse ~ pishloq ; schön ~ chiroyli ; die Tür ~ eshik ; fünf ~ besh
+@sound z, v, w, s | **z** — «ts»: zehn — [tsen]. **v** — ko'pincha «f»: Vater — [fAta]. **w** — «v»: Wasser — [vAsa]. **s** unli harfdan oldin — «z»: Sonne — [zOne], lekin so'z oxirida «s»: das — [das]. | zehn ~ o'n ; der Vater ~ ota ; das Wasser ~ suv ; die Sonne ~ quyosh
+@sound eu, äu va au | **eu** va **äu** — «oy»: neun — [noyn], heute — [hOyte], Häuser — [hOyza]. **au** — «au»: Haus — [haus]. | neun ~ to'qqiz ; heute ~ bugun ; die Häuser ~ uylar ; das Haus ~ uy
+@sound -er va r | So'z oxiridagi **-er** deyarli «a» bo'lib eshitiladi: Lehrer — [lEra], Mutter — [mUta]. **r** harfi tomoq orqasida aytiladi — o'zbekcha «g'»ga o'xshaydi, lekin yumshoqroq. | der Lehrer ~ o'qituvchi ; die Mutter ~ ona ; der Bruder ~ aka, uka ; das Zimmer ~ xona
+@sound So'z oxirida jarangsiz | So'z oxirida **b, d, g** — «p, t, k» bo'lib o'qiladi: Tag — [tak], Hund — [hunt], gelb — [gelp]. O'zbek tilida ham shunday: «kitob» ko'pincha «kitop» eshitiladi. | der Tag ~ kun ; der Hund ~ it ; gelb ~ sariq ; das Kind ~ bola
+@sound ß va ss | **ß** (estset) — doim «s»: groß — [gros], Fuß — [fus]. Katta harfda va ba'zi yozuvlarda ß o'rniga **ss** yoziladi: STRASSE. | groß ~ katta ; der Fuß ~ oyoq ; heiß ~ issiq ; weiß ~ oq
+
+@shop
+free | 10
+tg | https://t.me/+14xYpjFw0Hs3NDUy
+tgName | AI_ÕQUVCHI
+bot | https://ingliz-obuna-bot.ingliz-noldan.workers.dev
+price_m | 25000
+price_y | 200000

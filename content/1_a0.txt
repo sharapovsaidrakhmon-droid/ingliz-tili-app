@@ -1,0 +1,405 @@
+# Units 1-5 (A0): first steps, me and my family, daily life, city and work, life situations
+# Voices: main = a man (words, sentences, questions, dialog A); second = a woman (answers, dialog B)
+@unit Birinchi qadamlar | A0 | l1 l2 l3 l4
+@unit Men va oilam | A0 | l5 l6 l7 l8
+@unit Kundalik hayot | A0 | l9 l10 l11 l12
+@unit Shahar va ish | A0 | l13 l14 l15
+@unit Hayotiy vaziyatlar | A0 | l16 l17 l18
+
+@lesson l1 | Salomlashish | Begrüßungen
+tip: Nemis tilida ikki xil salomlashish bor. **Guten Tag** — hurmat bilan: kattalarga, notanish odamlarga, ishda. **Hallo** — do'stona: do'stlarga, tengdoshlarga, bolalarga.
+tip: Kun vaqtiga qarab: **Guten Morgen** — Xayrli tong, **Guten Tag** — Xayrli kun, **Guten Abend** — Xayrli kech.
+tip: Diqqat: **Gute Nacht** — salom emas! U faqat uxlashdan oldin aytiladi. Xayrlashish: **Auf Wiedersehen** — hurmat bilan, **Tschüss** — do'stona.
+w: Hallo | Salom (do'stona) | 👋
+w: Guten Morgen | Xayrli tong | 🌅
+w: Guten Tag | Assalomu alaykum (hurmat bilan) | 🙂
+w: Guten Abend | Xayrli kech | 🌆
+w: Gute Nacht | Xayrli tun | 🌙
+w: Auf Wiedersehen | Xayr (hurmat bilan) | 🚶
+w: Tschüss | Xayr (do'stona) | ✌️
+w: Wie geht's? | Ishlar qalay? | 🙃
+w: Gut, danke | Yaxshi, rahmat | 👍
+w: Und dir? | O'zing-chi? | 👉
+s: Salom! Ishlar qalay? | Hallo! Wie geht's? | Tschüss Abend
+s: Xayrli tong! | Guten Morgen! | Nacht Tag
+s: Yaxshi, rahmat. O'zing-chi? | Gut, danke. Und dir? | Tschüss Hallo
+s: Xayr! Xayrli tun! | Tschüss! Gute Nacht! | Morgen Tag
+qa: Hallo! Wie geht's? | Hallo! Gut, danke. | Salom! Ishlar qalay? | Salom! Yaxshi, rahmat. | Gute Nacht!;Auf Wiedersehen!
+qa: Guten Morgen! | Guten Morgen! Wie geht's? | Xayrli tong! | Xayrli tong! Ishlar qalay? | Gute Nacht!;Tschüss!
+qa: Auf Wiedersehen! | Auf Wiedersehen! | Xayr! | Xayr! | Guten Abend!;Hallo!
+
+@lesson l2 | Odob so'zlari | Höflichkeit
+tip: **Danke** — rahmat. Javobi: **Bitte** — arzimaydi. Diqqat: **Bitte** ikki ma'noli: «iltimos» va «arzimaydi».
+tip: **Entschuldigung** — kechirasiz: birovga murojaat qilganda ham, uzr so'raganda ham aytiladi. **Ja** — ha, **Nein** — yo'q.
+w: Danke | Rahmat | 🙏
+w: Danke schön | Katta rahmat | 💝
+w: Bitte | Iltimos; Arzimaydi | 🥺
+w: Gern geschehen | Arzimaydi | 😊
+w: Entschuldigung | Kechirasiz | 😔
+w: Es tut mir leid | Uzr, afsusdaman | 🙇
+w: Ja | Ha | ✅
+w: Nein | Yo'q | ❌
+w: In Ordnung | Mayli, xo'p | 👌
+w: Kein Problem | Hechqisi yo'q | 🙂
+s: Ha, iltimos. | Ja, bitte. | nein danke
+s: Yo'q, rahmat. | Nein, danke. | ja bitte
+s: Katta rahmat! | Danke schön! | Entschuldigung ja
+s: Uzr, afsusdaman. | Es tut mir leid. | danke bitte
+qa: Danke! | Bitte! | Rahmat! | Arzimaydi! | Nein.;Tschüss!
+qa: Tee? | Ja, bitte. | Choymi? | Ha, iltimos. | Danke, tschüss.;Hallo!
+qa: Entschuldigung! | Kein Problem. | Kechirasiz! | Hechqisi yo'q. | Guten Morgen!;Ja, bitte.
+
+@lesson l3 | Tanishuv | Kennenlernen
+tip: Ism so'rash: **Wie heißen Sie?** — Ismingiz nima? (hurmat bilan). Do'stona: **Wie heißt du?** — Isming nima? **Sie** — siz (hurmat bilan), **du** — sen.
+tip: Javob: **Ich heiße Anvar** yoki **Mein Name ist Anvar** — Mening ismim Anvar. **Freut mich!** — Tanishganimdan xursandman.
+tip: Qayerdan ekanini aytish: **Ich komme aus Usbekistan** — Men O'zbekistondanman.
+w: Wie heißen Sie? | Ismingiz nima? | 🙋
+w: Ich heiße... | Mening ismim... | 🏷️
+w: Freut mich! | Tanishganimdan xursandman | 🤝
+w: Woher kommen Sie? | Qayerdansiz? | 🌍
+w: Ich komme aus Usbekistan | Men O'zbekistondanman | 🇺🇿
+w: Und Sie? | Siz-chi? | 👉
+w: der Name | ism | 📛
+w: der Nachname | familiya | 📝
+w: der Freund | do'st (erkak) | 👫
+w: die Freundin | do'st (ayol) | 👭
+s: Mening ismim Anvar. | Ich heiße Anvar. | Sie woher
+s: Ismingiz nima? | Wie heißen Sie? | ich kommen
+s: Men O'zbekistondanman. | Ich komme aus Usbekistan. | Sie heiße
+s: Tanishganimdan xursandman! | Freut mich! | danke wie
+qa: Wie heißen Sie? | Ich heiße Laura. | Ismingiz nima? | Mening ismim Laura. | Ich komme aus Usbekistan.;Gut, danke.
+qa: Woher kommen Sie? | Ich komme aus Usbekistan. | Qayerdansiz? | O'zbekistondanman. | Ich heiße Anna.;Freut mich.
+qa: Ich heiße Lukas. | Freut mich! Ich heiße Anna. | Mening ismim Lukas. | Tanishganimdan xursandman! Mening ismim Anna. | Auf Wiedersehen!;Nein, danke.
+who: Anvar | Anna
+d: A | Guten Tag! Ich heiße Anvar. | Assalomu alaykum! Mening ismim Anvar.
+d: B | Freut mich! Ich heiße Anna. | Tanishganimdan xursandman! Mening ismim Anna.
+d: A | Freut mich auch. Woher kommen Sie? | Men ham xursandman. Qayerdansiz?
+d: B | Ich komme aus Deutschland. Und Sie? | Germaniyadanman. Siz-chi?
+d: A | Ich komme aus Usbekistan. | Men O'zbekistondanman.
+
+@lesson l4 | Raqamlar 1–10 | Zahlen 1–10
+tip: Raqamlarni ovoz chiqarib takrorlang: **eins, zwei, drei** — bir, ikki, uch. Telefon raqami, narx va soatni aytishda shular kerak.
+tip: Diqqat: **zwei** — [tsvay], **drei** — [dray] (ei = ay). **sieben** — [zIben] (ie = cho'ziq i). **zehn** — [tsen] (z = ts).
+w: null | nol | 0
+w: eins | bir | 1
+w: zwei | ikki | 2
+w: drei | uch | 3
+w: vier | to'rt | 4
+w: fünf | besh | 5
+w: sechs | olti | 6
+w: sieben | yetti | 7
+w: acht | sakkiz | 8
+w: neun | to'qqiz | 9
+w: zehn | o'n | 10
+s: Bir, ikki, uch. | Eins, zwei, drei. | vier zehn
+s: To'rt, besh, olti. | Vier, fünf, sechs. | acht null
+
+@lesson l5 | Men, sen, u: sein | Ich bin, du bist
+tip: **sein** — «bo'lmoq» fe'li. O'zbekchada «-man, -san» qo'shimchasi qo'shiladi, nemischada esa fe'lning o'zi o'zgaradi: **ich bin** — men ...man, **du bist** — sen ...san, **er/sie ist** — u ...dir.
+tip: **wir sind** — biz ...miz, **sie sind** — ular, **Sie sind** — siz (hurmat bilan; katta harf bilan yoziladi). **Ich bin Student** — Men talabaman. Ayol talaba — **die Studentin**.
+tip: O'zbekcha «u» nemischada uch xil: **er** — erkak, **sie** — ayol, **es** — narsa yoki bola.
+w: ich bin | men ...man | 🙋
+w: du bist | sen ...san | 👉
+w: er ist | u (erkak) ...dir | 👨
+w: sie ist | u (ayol) ...dir | 👩
+w: wir sind | biz ...miz | 👫
+w: Sie sind | siz ...siz | 🤵
+w: der Student | talaba (erkak) | 🎓
+w: zu Hause | uyda | 🏠
+w: froh | xursand | 😄
+s: Men talabaman. | Ich bin Student. | du ist
+s: U (ayol) uyda. | Sie ist zu Hause. | er bist
+s: Biz O'zbekistondanmiz. | Wir kommen aus Usbekistan. | ich bin
+s: Sen uydamisan? | Bist du zu Hause? | ist sind
+s: Men xursandman. | Ich bin froh. | du sie
+qa: Sind Sie Student? | Ja, ich bin Studentin. | Siz talabamisiz? | Ha, men talabaman. | Ja, sie ist zu Hause.;Ja, wir kommen aus Usbekistan.
+qa: Ist er zu Hause? | Ja, er ist zu Hause. | U (erkak) uydami? | Ha, u uyda. | Ja, ich bin Student.;Ja, ich bin froh.
+
+@lesson l6 | Oila | Die Familie
+tip: **Das ist mein Bruder** — Bu mening akam (yoki ukam). Nemis tilida aka va uka — bitta so'z: **der Bruder**, opa va singil — **die Schwester**.
+tip: «Mening»: **der** va **das** so'zlari bilan — **mein** (mein Vater), **die** so'zlari bilan — **meine** (meine Mutter). Uyda ko'pincha **Mama** va **Papa** deyiladi. «Sizning» — **Ihr / Ihre**.
+w: die Familie | oila | 👪
+w: der Vater | ota | 👨‍🦳
+w: die Mutter | ona | 👩‍🦳
+w: der Bruder | aka, uka | 👦
+w: die Schwester | opa, singil | 👧
+w: der Sohn | o'g'il | 👶
+w: die Tochter | qiz (farzand) | 🎀
+w: der Mann | er (turmush o'rtoq); erkak | 🤵
+w: die Frau | xotin, rafiqa; ayol | 👰
+w: die Kinder | bolalar | 🧒
+w: mein | mening (der, das bilan) | mein
+w: meine | mening (die bilan) | meine
+s: Bu mening akam. | Das ist mein Bruder. | meine Schwester
+s: Bu mening onam. | Das ist meine Mutter. | mein Vater
+s: Mening xotinim uyda. | Meine Frau ist zu Hause. | mein Mann
+s: Bizning ikkita bolamiz bor. | Wir haben zwei Kinder. | drei Sohn
+qa: Ist das Ihr Bruder? | Ja, das ist mein Bruder. | Bu sizning akangizmi? | Ha, bu mening akam. | Ja, das ist meine Mutter.;Nein, ich bin Student.
+qa: Haben Sie Kinder? | Ja, ich habe eine Tochter. | Bolalaringiz bormi? | Ha, bitta qizim bor. | Ja, ich bin froh.;Nein, ich komme aus Usbekistan.
+who: Timur | Laura
+d: A | Wer ist das? | Bu kim?
+d: B | Das ist meine Familie. | Bu mening oilam.
+d: A | Ist das Ihr Mann? | Bu sizning eringizmi?
+d: B | Ja, und das sind meine Kinder. | Ha, bular esa mening bolalarim.
+
+@lesson l7 | Ranglar va artikllar | Farben und Artikel
+tip: Nemis tilida har bir otning jinsi bor: **der** — erkak jinsi (der Ball), **die** — ayol jinsi (die Tasche), **das** — o'rta jins (das Auto). Jinsni so'z bilan birga yodlang!
+tip: Rangni aytish oson, u o'zgarmaydi: **Das Auto ist rot** — Mashina qizil. **Die Tasche ist schwarz** — Sumka qora.
+w: rot | qizil | 🔴
+w: blau | ko'k | 🔵
+w: grün | yashil | 🟢
+w: gelb | sariq | 🟡
+w: weiß | oq | ⚪
+w: schwarz | qora | ⚫
+w: braun | jigarrang | 🟤
+w: die Farbe | rang | 🎨
+w: das Auto | mashina | 🚗
+w: die Tasche | sumka | 👜
+w: der Ball | to'p | ⚽
+s: Mashina qizil. | Das Auto ist rot. | blau der
+s: Sumka qora. | Die Tasche ist schwarz. | weiß das
+s: To'p ko'k va oq. | Der Ball ist blau und weiß. | gelb die
+s: Mening sumkam yashil. | Meine Tasche ist grün. | mein rot
+qa: Welche Farbe hat das Auto? | Das Auto ist rot. | Mashina qanday rangda? | Mashina qizil. | Die Tasche ist schwarz.;Ich bin froh.
+qa: Ist der Ball gelb? | Nein, der Ball ist blau. | To'p sariqmi? | Yo'q, to'p ko'k. | Ja, das ist meine Mutter.;Nein, danke.
+
+@lesson l8 | Raqamlar 11–100 | Zahlen 11–100
+tip: 13–19: raqam + **zehn**: dreizehn (13), vierzehn (14). Diqqat: **elf** (11), **zwölf** (12), **sechzehn** (16), **siebzehn** (17) — bir harf tushib qoladi.
+tip: O'nliklar **-zig** bilan: zwanzig (20), vierzig (40), lekin **dreißig** (30). Nemis tilida birlik oldin aytiladi: **einundzwanzig** — «bir va yigirma» = 21.
+w: elf | o'n bir | 11
+w: zwölf | o'n ikki | 12
+w: dreizehn | o'n uch | 13
+w: sechzehn | o'n olti | 16
+w: zwanzig | yigirma | 20
+w: einundzwanzig | yigirma bir | 21
+w: dreißig | o'ttiz | 30
+w: vierzig | qirq | 40
+w: fünfzig | ellik | 50
+w: hundert | yuz | 100
+s: Men yigirma yoshdaman. | Ich bin zwanzig Jahre alt. | elf zehn
+s: Bu o'n ikki yevro turadi. | Das kostet zwölf Euro. | elf zwei
+qa: Wie alt sind Sie? | Ich bin dreißig Jahre alt. | Necha yoshdasiz? | Men o'ttiz yoshdaman. | Das kostet zwölf Euro.;Ich komme aus Usbekistan.
+qa: Was kostet das? | Das kostet fünfzig Euro. | Bu necha pul? | Bu ellik yevro turadi. | Ich bin zwanzig Jahre alt.;Ja, bitte.
+
+@lesson l9 | Ovqat va ichimliklar | Essen und Trinken
+tip: **Ich möchte...** — Men ... xohlayman (xushmuomala so'rash). **Ich möchte einen Kaffee, bitte** — Bitta qahva, iltimos.
+tip: «Bitta»: der so'zlari bilan — **einen** (einen Tee), das so'zlari bilan — **ein** (ein Brot), die so'zlari bilan — **eine** (eine Suppe). Fe'ldan keyin der so'zlari shunday o'zgaradi.
+w: das Brot | non | 🍞
+w: das Wasser | suv | 💧
+w: der Tee | choy | 🍵
+w: der Kaffee | qahva | ☕
+w: die Milch | sut | 🥛
+w: das Fleisch | go'sht | 🥩
+w: der Reis | guruch | 🍚
+w: die Suppe | sho'rva | 🍲
+w: das Ei | tuxum | 🥚
+w: der Zucker | shakar | 🍬
+w: essen | yemoq | 🍽️
+w: trinken | ichmoq | 🥤
+s: Men choy xohlayman. | Ich möchte einen Tee. | ein Wasser
+s: Bitta qahva, iltimos. | Einen Kaffee, bitte. | eine Milch
+s: Men non va go'sht yeyman. | Ich esse Brot und Fleisch. | trinke Reis
+s: U (erkak) suv ichadi. | Er trinkt Wasser. | isst Tee
+qa: Was möchten Sie? | Einen Tee, bitte. | Nima xohlaysiz? | Bitta choy, iltimos. | Ich bin froh.;Das ist meine Mutter.
+qa: Möchten Sie Zucker? | Nein, danke. | Shakar xohlaysizmi? | Yo'q, rahmat. | Das kostet zwölf Euro.;Ich heiße Anna.
+
+@lesson l10 | Uy va buyumlar | Die Wohnung
+tip: **Ich wohne in...** — Men ...da yashayman. **Wo wohnen Sie?** — Qayerda yashaysiz?
+tip: **Es gibt...** — ... bor. **Im Zimmer gibt es ein Bett** — Xonada karavot bor. **Wo ist...?** — ... qayerda?
+w: die Wohnung | kvartira | 🏢
+w: das Zimmer | xona | 🚪
+w: die Küche | oshxona | 🍳
+w: das Bad | vannaxona | 🛁
+w: das Bett | karavot | 🛏️
+w: der Stuhl | stul | 🪑
+w: das Fenster | deraza | 🪟
+w: die Tür | eshik | 🚪
+w: der Schlüssel | kalit | 🔑
+w: wohnen | yashamoq | 🏠
+w: es gibt | bor | ✔️
+s: Men Toshkentda yashayman. | Ich wohne in Taschkent. | wohnt Zimmer
+s: Kvartirada ikkita xona bor. | Die Wohnung hat zwei Zimmer. | gibt Küche
+s: Kalit qayerda? | Wo ist der Schlüssel? | die Tür
+s: Xonada karavot bor. | Im Zimmer gibt es ein Bett. | Küche Tür
+qa: Wo wohnen Sie? | Ich wohne in Berlin. | Qayerda yashaysiz? | Men Berlinda yashayman. | Das ist meine Mutter.;Einen Tee, bitte.
+qa: Wo ist der Schlüssel? | Der Schlüssel ist in der Küche. | Kalit qayerda? | Kalit oshxonada. | Ich wohne in Berlin.;Nein, danke.
+
+@lesson l11 | Harakat so'zlari | Verben
+tip: Nemis fe'llari **-en** bilan tugaydi: machen (qilmoq), arbeiten (ishlamoq). Hozirgi zamonda oxiri o'zgaradi: **ich mache, du machst, er macht, wir machen**.
+tip: Gapda fe'l doim **ikkinchi** o'rinda turadi: **Ich arbeite heute** — Men bugun ishlayman. **Heute arbeite ich** — Bugun men ishlayman.
+w: machen | qilmoq | 🛠️
+w: arbeiten | ishlamoq | 💼
+w: lernen | o'rganmoq | 📚
+w: sprechen | gapirmoq | 🗣️
+w: gehen | bormoq (piyoda) | 🚶
+w: kommen | kelmoq | 🏃
+w: schlafen | uxlamoq | 😴
+w: lesen | o'qimoq | 📖
+w: schreiben | yozmoq | ✍️
+w: kaufen | sotib olmoq | 🛒
+w: verstehen | tushunmoq | 💡
+w: helfen | yordam bermoq | 🤝
+s: Men nemis tilini o'rganyapman. | Ich lerne Deutsch. | lernst Russisch
+s: U (erkak) qurilishda ishlaydi. | Er arbeitet auf dem Bau. | arbeite im
+s: Siz nemischa gapirasizmi? | Sprechen Sie Deutsch? | spricht du
+s: Men tushunmayapman. | Ich verstehe nicht. | gut kaufe
+s: Biz bugun ishlaymiz. | Wir arbeiten heute. | arbeitet ich
+qa: Was machen Sie? | Ich lerne Deutsch. | Nima qilyapsiz? | Men nemis tilini o'rganyapman. | Ich wohne in Berlin.;Das kostet fünfzig Euro.
+qa: Verstehen Sie Deutsch? | Ja, ein bisschen. | Nemischani tushunasizmi? | Ha, ozgina. | Ja, das ist meine Mutter.;Nein, der Ball ist blau.
+
+@lesson l12 | Kunlar va vaqt | Tage und Zeit
+tip: Hafta kunlari katta harf bilan yoziladi va hammasi **der** so'zlari: Montag, Dienstag... «Dushanba kuni» — **am Montag**.
+tip: **heute** — bugun, **morgen** — ertaga, **gestern** — kecha. Diqqat: **morgen** (ertaga) va **der Morgen** (tong) — boshqa-boshqa so'zlar!
+w: Montag | dushanba | 1
+w: Dienstag | seshanba | 2
+w: Mittwoch | chorshanba | 3
+w: Donnerstag | payshanba | 4
+w: Freitag | juma | 5
+w: Samstag | shanba | 6
+w: Sonntag | yakshanba | 7
+w: heute | bugun | 📅
+w: morgen | ertaga | ➡️
+w: gestern | kecha | ⬅️
+w: die Woche | hafta | 🗓️
+s: Bugun dushanba. | Heute ist Montag. | morgen Freitag
+s: Ertaga men ishlayman. | Morgen arbeite ich. | gestern heute
+s: Shanba kuni men uydaman. | Am Samstag bin ich zu Hause. | Sonntag ist
+s: Kecha juma edi. | Gestern war Freitag. | heute ist
+qa: Welcher Tag ist heute? | Heute ist Mittwoch. | Bugun qaysi kun? | Bugun chorshanba. | Morgen arbeite ich.;Ich lerne Deutsch.
+qa: Arbeiten Sie am Sonntag? | Nein, am Sonntag bin ich zu Hause. | Yakshanba kuni ishlaysizmi? | Yo'q, yakshanba kuni uydaman. | Ja, ein bisschen.;Heute ist Montag.
+
+@lesson l13 | Shahar va transport | Stadt und Verkehr
+tip: **Ich fahre mit dem Bus** — Men avtobusda boraman. Transport bilan: **mit dem** (der, das so'zlari), **mit der** (die so'zlari): mit der U-Bahn.
+tip: **fahren** — transportda bormoq, **gehen** — piyoda bormoq. **Wo ist der Bahnhof?** — Vokzal qayerda?
+w: die Stadt | shahar | 🏙️
+w: die Straße | ko'cha | 🛣️
+w: der Bus | avtobus | 🚌
+w: die U-Bahn | metro | 🚇
+w: der Zug | poyezd | 🚆
+w: die Haltestelle | bekat | 🚏
+w: der Bahnhof | vokzal | 🚉
+w: der Flughafen | aeroport | ✈️
+w: die Fahrkarte | chipta (yo'l) | 🎫
+w: fahren | bormoq (transportda) | 🚗
+w: links | chapga | ⬅️
+w: rechts | o'ngga | ➡️
+w: geradeaus | to'g'riga | ⬆️
+s: Men avtobusda boraman. | Ich fahre mit dem Bus. | Zug der
+s: Vokzal qayerda? | Wo ist der Bahnhof? | die Straße
+s: Chapga, keyin to'g'riga. | Links, dann geradeaus. | rechts Bus
+s: Bekat o'ng tomonda. | Die Haltestelle ist rechts. | links der
+qa: Wie fahren Sie zur Arbeit? | Ich fahre mit der U-Bahn. | Ishga nima bilan borasiz? | Metroda boraman. | Heute ist Montag.;Ich lerne Deutsch.
+qa: Wo ist die Haltestelle? | Die Haltestelle ist links. | Bekat qayerda? | Bekat chap tomonda. | Ich fahre mit dem Bus.;Nein, danke.
+
+@lesson l14 | Kasblar | Berufe
+tip: Kasb aytilganda artikl qo'yilmaydi: **Ich bin Fahrer** — Men haydovchiman. Ayollar uchun ko'pincha **-in** qo'shiladi: der Lehrer — die Lehrerin.
+tip: **Was sind Sie von Beruf?** — Kasbingiz nima? **Ich arbeite als Koch** — Men oshpaz bo'lib ishlayman.
+w: der Beruf | kasb | 💼
+w: der Arzt | shifokor | 👨‍⚕️
+w: die Krankenschwester | hamshira | 👩‍⚕️
+w: der Lehrer | o'qituvchi (erkak) | 👨‍🏫
+w: die Lehrerin | o'qituvchi (ayol) | 👩‍🏫
+w: der Fahrer | haydovchi | 🚚
+w: der Koch | oshpaz | 👨‍🍳
+w: der Bauarbeiter | quruvchi | 👷
+w: der Elektriker | elektrik | ⚡
+w: der Verkäufer | sotuvchi | 🛍️
+w: der Kellner | ofitsiant | 🍽️
+w: der Mechaniker | mexanik | 🔧
+s: Men haydovchiman. | Ich bin Fahrer. | Koch Arzt
+s: U (ayol) hamshira. | Sie ist Krankenschwester. | er Lehrer
+s: Men oshpaz bo'lib ishlayman. | Ich arbeite als Koch. | bin Kellner
+s: Akam quruvchi. | Mein Bruder ist Bauarbeiter. | meine Fahrer
+qa: Was sind Sie von Beruf? | Ich bin Krankenschwester. | Kasbingiz nima? | Men hamshiraman. | Ich fahre mit dem Bus.;Heute ist Montag.
+qa: Wo arbeiten Sie? | Ich arbeite in einem Restaurant. | Qayerda ishlaysiz? | Men restoranda ishlayman. | Ich bin zwanzig Jahre alt.;Ja, ein bisschen.
+
+@lesson l15 | Savollar | Fragen
+tip: Savol so'zlari **W** bilan boshlanadi: **wer** — kim, **was** — nima, **wo** — qayerda, **woher** — qayerdan, **wohin** — qayerga, **wann** — qachon, **wie** — qanday.
+tip: Savol so'zidan keyin darhol fe'l keladi: **Wo wohnen Sie?** «Ha yoki yo'q» savolida esa fe'l birinchi turadi: **Wohnen Sie hier?** — Shu yerda yashaysizmi?
+w: wer | kim | ❓
+w: was | nima | ❔
+w: wo | qayerda | 📍
+w: woher | qayerdan | 🛫
+w: wohin | qayerga | 🛬
+w: wann | qachon | ⏰
+w: wie | qanday | 🤔
+w: warum | nima uchun | 🧐
+w: wie viel | qancha | 🔢
+w: welche | qaysi | 👆
+s: Siz qayerga borasiz? | Wohin gehen Sie? | woher wo
+s: Bu kim? | Wer ist das? | was wann
+s: Do'kon qachon ochiladi? | Wann öffnet der Laden? | wie wo
+s: Bu nima? | Was ist das? | wer wie
+s: Bu qancha turadi? | Wie viel kostet das? | was wo
+qa: Wohin fahren Sie? | Ich fahre nach Berlin. | Qayerga ketyapsiz? | Men Berlinga ketyapman. | Ich bin Fahrer.;Heute ist Montag.
+qa: Warum lernen Sie Deutsch? | Ich möchte in Deutschland arbeiten. | Nima uchun nemis tilini o'rganyapsiz? | Men Germaniyada ishlamoqchiman. | Das kostet fünfzig Euro.;Ich wohne in Berlin.
+
+@lesson l16 | Xarid va pul | Einkaufen
+tip: **Was kostet das?** — Bu qancha turadi? Javob: **Das kostet zehn Euro** — Bu o'n yevro turadi. **teuer** — qimmat, **billig** — arzon.
+tip: Kassada: **Kann ich mit Karte zahlen?** — Karta bilan to'lasam bo'ladimi? **zahlen** va **bezahlen** — ikkalasi ham «to'lamoq».
+w: Was kostet das? | Bu qancha turadi? | 💬
+w: der Euro | yevro | 💶
+w: das Geld | pul | 💵
+w: teuer | qimmat | 💎
+w: billig | arzon | 🏷️
+w: bezahlen | to'lamoq | 💳
+w: die Karte | karta | 🪪
+w: bar | naqd | 💰
+w: der Laden | do'kon | 🏪
+w: der Supermarkt | supermarket | 🛒
+w: die Kasse | kassa | 🧾
+s: Bu juda qimmat. | Das ist sehr teuer. | billig Geld
+s: Karta bilan to'lasam bo'ladimi? | Kann ich mit Karte zahlen? | bar Kasse
+s: Men naqd to'layman. | Ich zahle bar. | Karte teuer
+s: Supermarket qayerda? | Wo ist der Supermarkt? | Laden die
+qa: Was kostet das? | Das kostet drei Euro. | Bu qancha turadi? | Bu uch yevro turadi. | Ich zahle bar.;Ich bin Fahrer.
+qa: Zahlen Sie bar oder mit Karte? | Mit Karte, bitte. | Naqd to'laysizmi yoki karta bilanmi? | Karta bilan, iltimos. | Das ist sehr teuer.;Wo ist der Supermarkt?
+
+@lesson l17 | Sifatlar | Adjektive
+tip: Sifat fe'ldan keyin o'zgarmaydi: **Das Haus ist groß** — Uy katta. **Das Wetter ist schön** — Havo chiroyli.
+tip: Qarama-qarshi so'zlarni juft qilib yodlang: groß — klein, gut — schlecht, neu — alt, warm — kalt, schnell — langsam.
+w: groß | katta | 🐘
+w: klein | kichik | 🐭
+w: gut | yaxshi | 👍
+w: schlecht | yomon | 👎
+w: neu | yangi | ✨
+w: alt | eski; qari | 🕰️
+w: schön | chiroyli | 🌸
+w: warm | iliq | 🌤️
+w: kalt | sovuq | ❄️
+w: schnell | tez | 🏎️
+w: langsam | sekin | 🐢
+w: müde | charchagan | 😩
+s: Uy katta. | Das Haus ist groß. | klein die
+s: Mening kvartiram kichik, lekin yangi. | Meine Wohnung ist klein, aber neu. | alt groß
+s: Bugun sovuq. | Heute ist es kalt. | warm morgen
+s: Men charchadim. | Ich bin müde. | du gut
+s: Iltimos, sekin gapiring. | Bitte sprechen Sie langsam. | schnell du
+qa: Wie ist Ihre Wohnung? | Sie ist klein, aber schön. | Kvartirangiz qanday? | U kichik, lekin chiroyli. | Ich bin Fahrer.;Heute ist Montag.
+qa: Ist das Auto neu? | Nein, es ist alt. | Mashina yangimi? | Yo'q, u eski. | Ja, ich bin müde.;Ich zahle bar.
+
+@lesson l18 | Foydali iboralar | Nützliche Sätze
+tip: Bu iboralar sizni har qanday vaziyatda qutqaradi. Tushunmasangiz, uyalmang: **Ich verstehe nicht** — Tushunmayapman. **Langsamer, bitte** — Sekinroq, iltimos.
+tip: **Noch einmal, bitte** — Yana bir marta, iltimos. **Was bedeutet das?** — Bu nimani anglatadi?
+w: Ich verstehe nicht | Tushunmayapman | 🤷
+w: Langsamer, bitte | Sekinroq, iltimos | 🐌
+w: Noch einmal, bitte | Yana bir marta, iltimos | 🔁
+w: Was bedeutet das? | Bu nimani anglatadi? | 💭
+w: Wie sagt man das auf Deutsch? | Buni nemischa qanday aytiladi? | 🇩🇪
+w: Ich spreche wenig Deutsch | Men nemischani kam bilaman | 🤏
+w: Ich weiß nicht | Bilmayman | 🤷‍♂️
+w: Hilfe! | Yordam bering! | 🆘
+w: Alles klar | Hammasi tushunarli | ✅
+w: Moment, bitte | Bir daqiqa, iltimos | ⏳
+s: Kechirasiz, tushunmayapman. | Entschuldigung, ich verstehe nicht. | weiß bitte
+s: Yana bir marta, iltimos. | Noch einmal, bitte. | langsam was
+s: Men nemischani kam bilaman. | Ich spreche wenig Deutsch. | sprichst viel
+s: Buni nemischa qanday aytiladi? | Wie sagt man das auf Deutsch? | was ich
+qa: Verstehen Sie mich? | Nicht ganz. Langsamer, bitte. | Meni tushunyapsizmi? | Unchalik emas. Sekinroq, iltimos. | Ich bin müde.;Das kostet drei Euro.
+qa: Was bedeutet „Feierabend“? | Das ist das Ende der Arbeit. | «Feierabend» nimani anglatadi? | Bu ish kunining tugashi. | Ich fahre mit dem Bus.;Heute ist Montag.
+who: Anvar | Frau Müller
+d: A | Entschuldigung, wo ist der Bahnhof? | Kechirasiz, vokzal qayerda?
+d: B | Geradeaus und dann links. | To'g'riga, keyin chapga.
+d: A | Langsamer, bitte. Ich spreche wenig Deutsch. | Sekinroq, iltimos. Men nemischani kam bilaman.
+d: B | Geradeaus — und dann links. | To'g'riga — keyin chapga.
+d: A | Alles klar. Danke schön! | Hammasi tushunarli. Katta rahmat!

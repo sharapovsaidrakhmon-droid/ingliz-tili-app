@@ -1,0 +1,247 @@
+# Units 9-10 (A2): real-life conversations, free conversation (every lesson has a dialog)
+@unit Hayotiy suhbatlar | A2 | l31 l32 l33 l34 l35 l36
+@unit Erkin muloqot | A2 | l37 l38
+
+@lesson l31 | Kafe va restoranda | Im Café
+tip: Buyurtma berish: **Ich hätte gern...** yoki **Ich nehme...** — Menga ... bering / Men ... olaman. **Die Speisekarte, bitte** — Menyu, iltimos.
+tip: To'lov: **Die Rechnung, bitte** — Hisob, iltimos. Germaniyada choy puli (**Trinkgeld**) odatda 5–10 foiz. **Stimmt so** — Qaytimi kerak emas.
+w: die Speisekarte | menyu | 📋
+w: Ich hätte gern... | Menga ... bering | 🙋
+w: Ich nehme... | Men ... olaman | 👉
+w: die Rechnung | hisob (to'lov) | 🧾
+w: das Trinkgeld | choy puli | 🪙
+w: der Kuchen | pirog | 🍰
+w: das Glas | stakan | 🥛
+w: lecker | mazali | 😋
+w: Guten Appetit! | Yoqimli ishtaha! | 🍴
+w: Stimmt so | Qaytimi kerak emas | 👌
+w: frei | bo'sh | 🆓
+s: Menyu, iltimos. | Die Speisekarte, bitte. | Rechnung Kuchen
+s: Menga bitta qahva va pirog bering. | Ich hätte gern einen Kaffee und Kuchen. | eine Tee
+s: Hisob, iltimos. | Die Rechnung, bitte. | Speisekarte Glas
+s: Bu juda mazali! | Das ist sehr lecker! | teuer Kuchen
+s: Bu joy bo'shmi? | Ist hier frei? | wo Tisch
+qa: Was möchten Sie trinken? | Ein Glas Wasser, bitte. | Nima ichasiz? | Bir stakan suv, iltimos. | Die Rechnung, bitte.;Guten Appetit!
+qa: Zusammen oder getrennt? | Zusammen, bitte. | Birga to'laysizlarmi yoki alohida? | Birga, iltimos. | Ich nehme die Suppe.;Das ist sehr lecker.
+who: Ofitsiant | Anna
+d: A | Guten Tag! Was möchten Sie? | Assalomu alaykum! Nima xohlaysiz?
+d: B | Ich hätte gern eine Suppe und ein Wasser. | Menga bitta sho'rva va suv bering.
+d: A | Gern. Sonst noch etwas? | Xo'p. Yana biror narsa?
+d: B | Nein, danke. Das ist alles. | Yo'q, rahmat. Shu xolos.
+d: A | Guten Appetit! | Yoqimli ishtaha!
+d: B | Die Rechnung, bitte. | Hisob, iltimos.
+d: A | Das macht zwölf Euro fünfzig. | Hammasi o'n ikki yevro ellik sent.
+d: B | Vierzehn Euro. Stimmt so! | O'n to'rt yevro. Qaytimi kerak emas!
+
+@lesson l32 | Do'konda xarid | Im Geschäft
+tip: **Ich suche...** — Men ... qidiryapman. **Haben Sie...?** — Sizda ... bormi? Sotuvchi so'raydi: **Kann ich Ihnen helfen?** — Sizga yordam bera olamanmi?
+tip: Narx haqida: **Das ist zu teuer** — Bu juda qimmat. **Haben Sie das billiger?** — Arzonrog'i bormi? Germaniyada do'konlarda savdolashilmaydi, narxlar qat'iy.
+w: Ich suche... | Men ... qidiryapman | 🔍
+w: Haben Sie...? | Sizda ... bormi? | ❓
+w: Kann ich Ihnen helfen? | Sizga yordam bera olamanmi? | 🙋‍♀️
+w: das Angebot | aksiya | 🏷️
+w: der Preis | narx | 💲
+w: billiger | arzonroq | ⬇️
+w: teurer | qimmatroq | ⬆️
+w: die Tüte | paket (xalta) | 🛍️
+w: der Kassenbon | chek | 🧾
+w: umtauschen | almashtirmoq (tovarni) | 🔄
+w: geöffnet | ochiq | 🟢
+w: geschlossen | yopiq | 🔴
+s: Men qishki kurtka qidiryapman. | Ich suche eine Winterjacke. | einen Hose
+s: Buning kichikrog'i bormi? | Haben Sie das kleiner? | größer ich
+s: Bu juda qimmat. | Das ist zu teuer. | sehr billiger
+s: Paket kerakmi? | Brauchen Sie eine Tüte? | einen Preis
+s: Do'kon yakshanba kuni yopiq. | Der Laden ist am Sonntag geschlossen. | geöffnet Montag
+qa: Kann ich Ihnen helfen? | Ja, ich suche Schuhe. | Sizga yordam bera olamanmi? | Ha, poyabzal qidiryapman. | Die Rechnung, bitte.;Es schneit.
+qa: Kann ich das umtauschen? | Ja, mit dem Kassenbon. | Buni almashtirsam bo'ladimi? | Ha, chek bilan. | Ich suche eine Winterjacke.;Zusammen, bitte.
+who: Sotuvchi | Laura
+d: A | Guten Tag! Kann ich Ihnen helfen? | Assalomu alaykum! Yordam bera olamanmi?
+d: B | Ja, ich suche eine Winterjacke. | Ha, qishki kurtka qidiryapman.
+d: A | Welche Größe haben Sie? | O'lchamingiz qanday?
+d: B | Größe achtunddreißig. Was kostet diese Jacke? | O'ttiz sakkiz. Bu kurtka qancha turadi?
+d: A | Neunundachtzig Euro. Sie ist im Angebot. | Sakson to'qqiz yevro. U aksiyada.
+d: B | Gut, ich nehme sie. Kann ich mit Karte zahlen? | Yaxshi, olaman. Karta bilan to'lasam bo'ladimi?
+d: A | Ja, natürlich. | Ha, albatta.
+
+@lesson l33 | Shifokorda | Beim Arzt
+tip: Germaniyada shifokorga avval qabul vaqti olinadi: **Ich möchte einen Termin machen** — Qabulga yozilmoqchiman. Sug'urta kartangizni (**Krankenkassenkarte**) olib boring.
+tip: Og'riq: **Ich habe Kopfschmerzen** — Boshim og'riyapti, **Mein Bauch tut weh** — Qornim og'riyapti. Shoshilinch holatda — **112** raqamiga qo'ng'iroq qiling.
+w: einen Termin machen | qabulga yozilmoq | 📅
+w: die Schmerzen | og'riq | 🤕
+w: die Kopfschmerzen | bosh og'rig'i | 🤯
+w: die Bauchschmerzen | qorin og'rig'i | 🤢
+w: das Fieber | isitma | 🌡️
+w: der Husten | yo'tal | 😷
+w: die Tablette | tabletka | 💊
+w: das Rezept | retsept | 📄
+w: die Krankschreibung | kasallik varaqasi | 📝
+w: Es tut weh | Og'riyapti | 😣
+w: Gute Besserung! | Tezroq tuzaling! | 💐
+w: der Notarzt | tez yordam shifokori | 🚑
+s: Boshim og'riyapti. | Ich habe Kopfschmerzen. | Fieber Husten
+s: Isitmam bor. | Ich habe Fieber. | Husten bin
+s: Qornim og'riyapti. | Mein Bauch tut weh. | Kopf Fieber
+s: Menga kasallik varaqasi kerak. | Ich brauche eine Krankschreibung. | einen Rezept
+s: Kuniga uch marta bitta tabletka iching. | Nehmen Sie dreimal täglich eine Tablette. | zweimal Rezept
+qa: Was fehlt Ihnen? | Ich habe Husten und Fieber. | Sizni nima bezovta qilyapti? | Yo'tal va isitmam bor. | Gute Besserung!;Ich suche Schuhe.
+qa: Seit wann haben Sie Schmerzen? | Seit drei Tagen. | Qachondan beri og'riyapti? | Uch kundan beri. | Ich habe Kopfschmerzen.;Mit dem Kassenbon.
+who: Shifokor | Dilnoza
+d: A | Guten Tag, Frau Karimova. Was fehlt Ihnen? | Assalomu alaykum, Karimova xonim. Sizni nima bezovta qilyapti?
+d: B | Ich habe seit zwei Tagen Fieber und Husten. | Ikki kundan beri isitmam va yo'talim bor.
+d: A | Haben Sie auch Kopfschmerzen? | Boshingiz ham og'riyaptimi?
+d: B | Ja, ein bisschen. | Ha, ozgina.
+d: A | Sie haben eine Erkältung. Ich schreibe Ihnen ein Rezept. | Sizda shamollash. Sizga retsept yozib beraman.
+d: B | Brauche ich eine Krankschreibung für die Arbeit? | Ish uchun kasallik varaqasi kerakmi?
+d: A | Ja, für drei Tage. Gute Besserung! | Ha, uch kunga. Tezroq tuzaling!
+
+@lesson l34 | Telefonda gaplashish | Am Telefon
+tip: Germaniyada telefonga ko'pincha familiya bilan javob beriladi: **Müller, guten Tag!** O'zingizni tanishtirish: **Hier ist Anvar Karimov** — Men Anvar Karimov.
+tip: **Kann ich mit Herrn Becker sprechen?** — Becker janoblari bilan gaplashsam bo'ladimi? **Ich rufe später zurück** — Keyinroq qayta qo'ng'iroq qilaman. Xayrlashish: **Auf Wiederhören!**
+w: Hier ist... | Men ... (telefonda) | ☎️
+w: Kann ich mit... sprechen? | ... bilan gaplashsam bo'ladimi? | 🗣️
+w: am Apparat | eshitaman (telefonda) | 📞
+w: zurückrufen | qayta qo'ng'iroq qilmoq | 🔁
+w: die Nachricht | xabar | 💬
+w: die Telefonnummer | telefon raqami | 🔢
+w: besetzt | band (telefon) | 📵
+w: nicht erreichbar | aloqada emas | 📴
+w: Wie bitte? | Nima dedingiz? | 👂
+w: Auf Wiederhören! | Xayr! (telefonda) | 👋
+w: leider | afsuski | 😕
+s: Men Anvar Karimov. | Hier ist Anvar Karimov. | bin Name
+s: Keyinroq qayta qo'ng'iroq qilaman. | Ich rufe später zurück. | an morgen
+s: Raqam band. | Die Nummer ist besetzt. | frei Telefon
+s: Xabar qoldirsam bo'ladimi? | Kann ich eine Nachricht hinterlassen? | muss Nummer
+s: Afsuski, u hozir yo'q. | Er ist leider nicht da. | sie hier
+qa: Kann ich mit Herrn Becker sprechen? | Einen Moment, bitte. | Becker janoblari bilan gaplashsam bo'ladimi? | Bir daqiqa, iltimos. | Gute Besserung!;Ich habe Fieber.
+qa: Wie ist Ihre Telefonnummer? | Null, eins, fünf, sieben... | Telefon raqamingiz qanday? | Nol, bir, besh, yetti... | Ich rufe später zurück.;Die Nummer ist besetzt.
+who: Herr Müller | Dilnoza
+d: A | Firma Schmidt, Müller am Apparat. Guten Tag! | Shmidt firmasi, Myuller eshitadi. Assalomu alaykum!
+d: B | Guten Tag! Hier ist Dilnoza Rahimova. Kann ich mit Herrn Becker sprechen? | Assalomu alaykum! Men Dilnoza Rahimova. Becker janoblari bilan gaplashsam bo'ladimi?
+d: A | Einen Moment, bitte... Herr Becker ist leider nicht da. | Bir daqiqa... Afsuski, Becker janoblari joyida yo'q.
+d: B | Kann ich eine Nachricht hinterlassen? | Xabar qoldirsam bo'ladimi?
+d: A | Ja, natürlich. Wie ist Ihre Telefonnummer? | Ha, albatta. Telefon raqamingiz qanday?
+d: B | Null, eins, fünf, zwei, drei, vier, acht, neun. | Nol, bir, besh, ikki, uch, to'rt, sakkiz, to'qqiz.
+d: A | Danke. Er ruft Sie zurück. Auf Wiederhören! | Rahmat. U sizga qayta qo'ng'iroq qiladi. Xayr!
+
+@lesson l35 | Ish va maosh | Arbeit und Lohn
+tip: Ish qidirish: **Ich suche Arbeit** — Ish qidiryapman. **die Stelle** — ish o'rni, **der Lebenslauf** — rezyume, **die Bewerbung** — ishga ariza.
+tip: Maosh: **brutto** — soliqlar ushlanmasdan oldin, **netto** — qo'lga tegadigan pul. Germaniyada eng kam ish haqi bor — **der Mindestlohn**. **Wie viele Stunden pro Woche?** — Haftasiga necha soat?
+w: die Arbeit | ish | 🛠️
+w: die Stelle | ish o'rni | 📌
+w: die Bewerbung | ishga ariza | 📨
+w: der Lebenslauf | rezyume | 📄
+w: der Lohn | maosh (soatbay) | 💶
+w: das Gehalt | maosh (oylik) | 💰
+w: der Chef | boshliq | 👔
+w: der Kollege | hamkasb | 🧑‍🤝‍🧑
+w: die Schicht | smena | 🌗
+w: der Vertrag | shartnoma | ✍️
+w: die Überstunden | qo'shimcha ish soatlari | ⏰
+w: der Urlaub | ta'til | 🏖️
+s: Men ish qidiryapman. | Ich suche Arbeit. | Stelle Lohn
+s: Men haftasiga qirq soat ishlayman. | Ich arbeite vierzig Stunden pro Woche. | Tage Monat
+s: Maosh qancha? | Wie hoch ist der Lohn? | viel Gehalt
+s: Ertaga ertalabki smenada ishlayman. | Morgen habe ich Frühschicht. | Nacht Abend
+s: Shartnomani imzolashim kerak. | Ich muss den Vertrag unterschreiben. | kann die
+qa: Haben Sie Erfahrung? | Ja, ich habe fünf Jahre als Köchin gearbeitet. | Tajribangiz bormi? | Ha, besh yil oshpaz bo'lib ishlaganman. | Ich habe Fieber.;Einen Moment, bitte.
+qa: Wann kann ich anfangen? | Am ersten März. | Qachon ish boshlay olaman? | Birinchi martdan. | Ich suche Arbeit.;Die Nummer ist besetzt.
+who: Herr Becker | Dilnoza
+d: A | Guten Tag, Frau Rahimova. Erzählen Sie etwas über sich. | Assalomu alaykum, Rahimova xonim. O'zingiz haqingizda gapirib bering.
+d: B | Ich bin Köchin und habe vier Jahre in Taschkent gearbeitet. | Men oshpazman, Toshkentda to'rt yil ishlaganman.
+d: A | Sehr gut. Können Sie auch am Wochenende arbeiten? | Juda yaxshi. Dam olish kunlari ham ishlay olasizmi?
+d: B | Ja, das ist kein Problem. Wie hoch ist der Lohn? | Ha, bu muammo emas. Maosh qancha?
+d: A | Fünfzehn Euro pro Stunde, vierzig Stunden pro Woche. | Soatiga o'n besh yevro, haftasiga qirq soat.
+d: B | Das klingt gut. Wann kann ich anfangen? | Yaxshi ekan. Qachon ish boshlay olaman?
+d: A | Am ersten März. Willkommen im Team! | Birinchi martdan. Jamoaga xush kelibsiz!
+
+@lesson l36 | Sayohat: aeroport va mehmonxona | Reisen
+tip: Aeroportda: **der Pass** — pasport, **das Gepäck** — yuk, **der Flug** — parvoz, **die Verspätung** — kechikish. **Wo ist der Check-in?** — Ro'yxatdan o'tish qayerda?
+tip: Mehmonxonada: **Ich habe ein Zimmer reserviert** — Men xona band qilganman. **Ist das Frühstück inklusive?** — Nonushta narxga kiradimi?
+w: der Pass | pasport | 🛂
+w: das Gepäck | yuk | 🎒
+w: der Koffer | chamadon | 🧳
+w: der Flug | parvoz, reys | 🛫
+w: das Hotel | mehmonxona | 🏨
+w: reservieren | band qilmoq (bron) | 📲
+w: das Einzelzimmer | bir kishilik xona | 🛏️
+w: das Doppelzimmer | ikki kishilik xona | 🛌
+w: das Frühstück | nonushta | 🥐
+w: die Verspätung | kechikish | ⌛
+w: abfliegen | uchib ketmoq | 🛩️
+w: ankommen | yetib kelmoq | 🛬
+s: Men xona band qilganman. | Ich habe ein Zimmer reserviert. | bin Hotel
+s: Pasportingiz, iltimos. | Ihren Pass, bitte. | Ihr Flug
+s: Parvoz bir soatga kechikyapti. | Der Flug hat eine Stunde Verspätung. | Minute ist
+s: Nonushta narxga kiradimi? | Ist das Frühstück inklusive? | Zimmer wann
+s: Biz soat to'rtda yetib kelamiz. | Wir kommen um vier Uhr an. | ab fünf
+qa: Haben Sie Gepäck? | Ja, einen Koffer. | Yukingiz bormi? | Ha, bitta chamadon. | Ich habe Fieber.;Am ersten März.
+qa: Wie lange bleiben Sie? | Drei Nächte. | Qancha muddat qolasiz? | Uch kecha. | Ja, mit dem Kassenbon.;Ich suche Arbeit.
+who: Administrator | Anna
+d: A | Guten Abend! Willkommen im Hotel Berlin. | Xayrli kech! «Berlin» mehmonxonasiga xush kelibsiz.
+d: B | Guten Abend! Ich habe ein Einzelzimmer reserviert. Mein Name ist Anna Saidova. | Xayrli kech! Men bir kishilik xona band qilganman. Ismim Anna Saidova.
+d: A | Einen Moment... Ja, für drei Nächte. Ihren Pass, bitte. | Bir daqiqa... Ha, uch kechaga. Pasportingiz, iltimos.
+d: B | Hier, bitte. Ist das Frühstück inklusive? | Mana, marhamat. Nonushta narxga kiradimi?
+d: A | Ja, von sieben bis zehn Uhr. Ihr Zimmer ist im dritten Stock. | Ha, soat yettidan o'ngacha. Xonangiz uchinchi qavatda.
+d: B | Vielen Dank! | Katta rahmat!
+
+@lesson l37 | Bo'sh vaqt va qiziqishlar | Freizeit und Hobbys
+tip: **Was machen Sie in Ihrer Freizeit?** — Bo'sh vaqtingizda nima qilasiz? **Ich spiele gern Fußball** — Futbol o'ynashni yaxshi ko'raman: **gern** — «yoqtirib, mamnuniyat bilan».
+tip: **Ich interessiere mich für Musik** — Musiqaga qiziqaman. **Hast du Lust, ins Kino zu gehen?** — Kinoga borishni xohlaysanmi?
+w: die Freizeit | bo'sh vaqt | 🕹️
+w: das Hobby | qiziqish (xobbi) | 🎨
+w: gern | mamnuniyat bilan | 😊
+w: der Fußball | futbol | ⚽
+w: die Musik | musiqa | 🎵
+w: das Kino | kinoteatr | 🎬
+w: tanzen | raqs tushmoq | 💃
+w: reisen | sayohat qilmoq | 🌍
+w: wandern | tog'da sayr qilmoq | 🥾
+w: das Fitnessstudio | sport zali | 🏋️
+w: Lust haben | ishtiyoqi bo'lmoq | 🤩
+w: zusammen | birga | 👯
+s: Men futbol o'ynashni yaxshi ko'raman. | Ich spiele gern Fußball. | spielt Musik
+s: Bo'sh vaqtimda kitob o'qiyman. | In meiner Freizeit lese ich Bücher. | liest Kino
+s: Kinoga borishni xohlaysanmi? | Hast du Lust auf Kino? | Musik gern
+s: Shanba kuni birga sayr qilamiz. | Am Samstag wandern wir zusammen. | Sonntag allein
+s: Men musiqaga qiziqaman. | Ich interessiere mich für Musik. | dich Fußball
+qa: Was machen Sie in Ihrer Freizeit? | Ich gehe gern ins Fitnessstudio. | Bo'sh vaqtingizda nima qilasiz? | Sport zaliga borishni yaxshi ko'raman. | Drei Nächte.;Ich habe Fieber.
+qa: Hast du am Samstag Zeit? | Ja, warum? | Shanba kuni vaqting bormi? | Ha, nima edi? | Ich spiele gern Fußball.;Am ersten März.
+who: Jonas | Laura
+d: A | Hallo Laura! Was machst du am Wochenende? | Salom, Laura! Dam olish kunlari nima qilasan?
+d: B | Ich habe noch keine Pläne. Warum? | Hali rejam yo'q. Nima edi?
+d: A | Hast du Lust, mit mir ins Kino zu gehen? | Men bilan kinoga borishni xohlaysanmi?
+d: B | Gern! Welchen Film möchtest du sehen? | Jonim bilan! Qaysi filmni ko'rmoqchisan?
+d: A | Eine Komödie. Sie beginnt um acht Uhr. | Komediya. U soat sakkizda boshlanadi.
+d: B | Super! Dann treffen wir uns um halb acht vor dem Kino. | Zo'r! Unda yetti yarimda kino oldida uchrashamiz.
+
+@lesson l38 | Fikr va his-tuyg'ular | Meinungen und Gefühle
+tip: Fikr aytish: **Ich finde...** — Menimcha..., **Ich glaube...** — Ishonamanki..., **Meiner Meinung nach...** — Mening fikrimcha... **Ich finde Deutsch interessant** — Menimcha, nemis tili qiziqarli.
+tip: Rozilik: **Das stimmt** — To'g'ri, **Ich bin einverstanden** — Roziman. Rad etish: **Das finde ich nicht** — Men bunday deb o'ylamayman. His-tuyg'u: **Ich bin glücklich / traurig / nervös** — Men baxtliman / xafaman / hayajondaman.
+w: Ich finde... | Menimcha... | 💭
+w: Ich glaube... | Ishonamanki... | 🤔
+w: die Meinung | fikr | 🗨️
+w: Das stimmt | To'g'ri | ✅
+w: einverstanden | rozi | 🤝
+w: glücklich | baxtli | 😊
+w: traurig | xafa, g'amgin | 😢
+w: nervös | hayajonli | 😬
+w: wütend | jahli chiqqan | 😠
+w: interessant | qiziqarli | 🤩
+w: langweilig | zerikarli | 🥱
+w: Angst haben | qo'rqmoq | 😨
+s: Menimcha, nemis tili qiziqarli. | Ich finde Deutsch interessant. | langweilig glaube
+s: Ha, bu to'g'ri. | Ja, das stimmt. | nein falsch
+s: Men imtihondan oldin hayajondaman. | Vor der Prüfung bin ich nervös. | nach traurig
+s: U (ayol) bugun juda baxtli. | Sie ist heute sehr glücklich. | traurig er
+s: Men itlardan qo'rqaman. | Ich habe Angst vor Hunden. | Katzen hast
+qa: Wie finden Sie Berlin? | Ich finde Berlin sehr schön. | Berlin sizga qanday? | Menimcha, Berlin juda chiroyli. | Ja, warum?;Drei Nächte.
+qa: Wie geht es Ihnen heute? | Sehr gut! Ich habe die Prüfung bestanden. | Bugun ahvolingiz qanday? | Juda yaxshi! Imtihondan o'tdim. | Ich habe Angst vor Hunden.;Das finde ich nicht.
+who: Timur | Anna
+d: A | Anna, wie war deine Prüfung? | Anna, imtihoning qanday o'tdi?
+d: B | Ich weiß es noch nicht. Ich bin sehr nervös. | Hali bilmayman. Juda hayajondaman.
+d: A | Keine Angst! Du hast viel gelernt. | Qo'rqma! Ko'p o'qiding.
+d: B | Ja, das stimmt. Und wie findest du deinen neuen Job? | Ha, to'g'ri. Yangi ishing senga qanday?
+d: A | Ich finde ihn super. Die Kollegen sind sehr nett. | Menimcha zo'r. Hamkasblar juda yoqimli.
+d: B | Das freut mich! | Bundan xursandman!
