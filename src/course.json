@@ -2049,6 +2049,41 @@
     "How much are the peaches?|Ten thousand sum a kilo.|Shaftoli qancha turadi?|Kilosi o‘n ming so‘m.|I like peaches.;Yes, they are.",
     "Is the watermelon sweet?|Yes, it's very sweet.|Tarvuz shirinmi?|Ha, juda shirin.|It's a big melon.;No, I'm not."
    ]
+  },
+  {
+   "id": "p12",
+   "after": "l21",
+   "t": "Bank va pul",
+   "e": "Bank and money",
+   "tip": "Bankda: **I want to transfer money** — Men pul o‘tkazmoqchiman. **What is the exchange rate today?** — Bugun valyuta kursi qancha?\nBankomatda: **I want to withdraw money** — Men pul yechib olmoqchiman. **How much is the fee?** — Komissiya qancha?",
+   "w": [
+    "ATM|eyti:em|bankomat|🏧",
+    "wallet|walit|hamyon|👛",
+    "coin|koyn|tanga|🪙",
+    "cashier|keshir|kassir|👩‍💼",
+    "transfer|trensfer|pul o‘tkazmoq|📲",
+    "exchange rate|ikscheynj reyt|valyuta kursi|💱",
+    "save|seyv|tejamoq, pul yig‘moq|💰",
+    "spend|spend|sarflamoq|💸",
+    "borrow|barou|qarz olmoq|🤲",
+    "debt|det|qarz|📒",
+    "loan|loun|kredit (bankdan qarz)|🏦",
+    "interest|intrest|foiz (bankda)|📈",
+    "balance|belens|balans (hisobdagi pul)|🧮",
+    "withdraw|withdro:|pul yechib olmoq|💵",
+    "deposit|dipazit|omonat, depozit|🔐",
+    "fee|fi:|komissiya, xizmat haqi|🧾"
+   ],
+   "s": [
+    "Bankomatdan pul yechib olmoqchiman.|I want to withdraw money from the ATM.|wants transfer",
+    "Bugun valyuta kursi qancha?|What is the exchange rate today?|are tomorrow",
+    "Hamyonimda pul yo‘q.|I don't have money in my wallet.|doesn't your",
+    "Sizda kredit bormi?|Do you have a loan?|Does an"
+   ],
+   "qa": [
+    "Where is the ATM?|It's in the bank.|Bankomat qayerda?|Bank ichida.|It's ten dollars.;Yes, I do.",
+    "How much is the fee?|Two thousand sum.|Komissiya qancha?|Ikki ming so‘m.|It's my wallet.;No, I don't."
+   ]
   }
  ],
  "shop": {
