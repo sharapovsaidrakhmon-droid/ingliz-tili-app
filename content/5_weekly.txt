@@ -1,1 +1,28 @@
 # Weekly packs, added by tools/add_pack.py (see WEEKLY.md)
+
+@pack p12 l20 | Oylar va sanalar | М+есяцы и д+аты
+tip: Qaysi oyda? Oldiga **в**, oxiriga **-е** (**-ь**, **-й** o'rniga): **в м+арте** — martda, **в м+ае** — mayda, **в январ+е** — yanvarda.
+tip: Sana: **Как+ое сег+одня числ+о?** — Bugun nechanchi sana? **Сег+одня восьм+ое м+арта** — Bugun 8-mart. Sanada oy nomi **-а**, **-я** bilan tugaydi.
+tip: Diqqat: yanvar, fevral va sentabr–dekabrda urg'u oxiriga ko'chadi: **январ+е**, **январ+я**.
+w: янв+арь | yanvar | ❄️
+w: февр+аль | fevral | ⛄
+w: март | mart | 🌷
+w: апр+ель | aprel | 🌸
+w: май | may | 🌳
+w: и+юнь | iyun | ☀️
+w: и+юль | iyul | 🏖️
+w: +август | avgust | 🍉
+w: сент+ябрь | sentabr | 🎒
+w: окт+ябрь | oktabr | 🍁
+w: но+ябрь | noyabr | 🍂
+w: дек+абрь | dekabr | 🎄
+w: м+есяц | oy (vaqt) | 🌙
+w: год | yil | 🗓️
+w: числ+о | sana (oyning kuni) | 📅
+w: день рожд+ения | tug'ilgan kun | 🎂
+s: Mening tug'ilgan kunim avgustda. | Мой день рожд+ения в +августе. | +август мо+я
+s: Dekabrda men uyga ketaman. | В декабр+е я +еду дом+ой. | дек+абрь д+ома
+s: Men bu yerda ikki yildan beri ishlayman. | Я раб+отаю здесь два г+ода. | год лет
+s: Bir yilda o'n ikki oy bor. | В год+у двен+адцать м+есяцев. | м+есяц г+оде
+qa: Когд+а у вас день рожд+ения? | В и+юне. | Tug'ilgan kuningiz qachon? | Iyunda. | Мне тр+идцать лет.;Я жив+у в Москв+е.
+qa: Как+ое сег+одня числ+о? | Сег+одня п+ервое декабр+я. | Bugun nechanchi sana? | Bugun birinchi dekabr. | Сейч+ас пять час+ов.;Я раб+отаю в субб+оту.

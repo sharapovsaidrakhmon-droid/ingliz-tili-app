@@ -2200,6 +2200,41 @@
     "Ско́лько сто́ит кварти́ра в ме́сяц?|Три́дцать ты́сяч плюс коммуна́льные.|Kvartira oyiga qancha turadi?|O‘ttiz ming, ustiga kommunal xizmatlar.|Однокомна́тная.;Ря́дом с метро́.|skOl'ka stOit kvartIra v mEsyats?|trItsat' tЫsyach plyus kammunAl'nыye.",
     "Когда́ мо́жно въе́хать?|Хоть за́втра.|Qachon ko‘chib kirsa bo‘ladi?|Hatto ertaga ham.|Вчера́.;Че́рез мост.|kagdA mOjna vyExat'?|xot' zAftra."
    ]
+  },
+  {
+   "id": "p12",
+   "after": "l20",
+   "t": "Oylar va sanalar",
+   "e": "Ме́сяцы и да́ты",
+   "tip": "Qaysi oyda? Oldiga **в**, oxiriga **-е** (**-ь**, **-й** o‘rniga): **в ма́рте** — martda, **в ма́е** — mayda, **в январе́** — yanvarda.\nSana: **Како́е сего́дня число́?** — Bugun nechanchi sana? **Сего́дня восьмо́е ма́рта** — Bugun 8-mart. Sanada oy nomi **-а**, **-я** bilan tugaydi.\nDiqqat: yanvar, fevral va sentabr–dekabrda urg‘u oxiriga ko‘chadi: **январе́**, **января́**.",
+   "w": [
+    "янва́рь|yanvAr'|yanvar|❄️",
+    "февра́ль|fevrAl'|fevral|⛄",
+    "март|mart|mart|🌷",
+    "апре́ль|aprEl'|aprel|🌸",
+    "май|may|may|🌳",
+    "ию́нь|iyUn'|iyun|☀️",
+    "ию́ль|iyUl'|iyul|🏖️",
+    "а́вгуст|Avgust|avgust|🍉",
+    "сентя́брь|sentyAbr'|sentabr|🎒",
+    "октя́брь|aktyAbr'|oktabr|🍁",
+    "ноя́брь|nayAbr'|noyabr|🍂",
+    "дека́брь|dekAbr'|dekabr|🎄",
+    "ме́сяц|mEsyats|oy (vaqt)|🌙",
+    "год|got|yil|🗓️",
+    "число́|chislO|sana (oyning kuni)|📅",
+    "день рожде́ния|den' rajdEniya|tug‘ilgan kun|🎂"
+   ],
+   "s": [
+    "Mening tug‘ilgan kunim avgustda.|Мой день рожде́ния в а́вгусте.|а́вгуст моя́|moy den' rajdEniya v Avguste.",
+    "Dekabrda men uyga ketaman.|В декабре́ я е́ду домо́й.|дека́брь до́ма|v dekabrE ya yEdu damOy.",
+    "Men bu yerda ikki yildan beri ishlayman.|Я рабо́таю здесь два го́да.|год лет|ya rabOtayu zdes' dva gOda.",
+    "Bir yilda o‘n ikki oy bor.|В году́ двена́дцать ме́сяцев.|ме́сяц го́де|v gadU dvenAtsat' mEsyatsef."
+   ],
+   "qa": [
+    "Когда́ у вас день рожде́ния?|В ию́не.|Tug‘ilgan kuningiz qachon?|Iyunda.|Мне три́дцать лет.;Я живу́ в Москве́.|kagdA u vas den' rajdEniya?|v iyUne.",
+    "Како́е сего́дня число́?|Сего́дня пе́рвое декабря́.|Bugun nechanchi sana?|Bugun birinchi dekabr.|Сейча́с пять часо́в.;Я рабо́таю в суббо́ту.|kakOye sevOdnya chislO?|sevOdnya pErvaye dekabryA."
+   ]
   }
  ],
  "shop": {
