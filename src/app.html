@@ -1418,7 +1418,7 @@ function settingsHtml() {
   ${IS_APP ? `<div class="set"><div><b>Obuna</b><span>${esc(subStatus().t)} ID: ${deviceId()}</span></div><button class="chip" data-act="sub">Ochish</button></div>` : ''}
   ${IS_APP ? `<div class="set"><div><b>Yangilanishlar</b><span id="updst">${updText()}</span></div>${UPD.state === 'ready' ? '<button class="chip" data-act="reload">Yangilash</button>' : '<button class="chip" data-act="upd">Tekshirish</button>'}</div>` : ''}
   <div class="set"><div><b>Kunlik maqsad</b><span>Har kuni nechta XP to‘plamoqchisiz</span></div><div class="seg">${[10, 20, 30, 50].map(g => `<button data-act="goal" data-v="${g}" aria-pressed="${S.goal === g}">${g}</button>`).join('')}</div></div>
-  <label class="set"><div><b>Talaffuz yozuvi</b><span>So‘z ostida <span class="pr" style="display:inline;color:var(--ink)">[priv<em>E</em>t]</span> kabi o‘qilishi</span></div><input type="checkbox" class="sw" data-set="pron" ${S.pron ? 'checked' : ''}></label>
+  <label class="set"><div><b>Talaffuz yozuvi</b><span>So‘z ostida <span class="pr" style="display:inline;color:var(--ink)">[g<em>U</em>ten tak]</span> kabi o‘qilishi</span></div><input type="checkbox" class="sw" data-set="pron" ${S.pron ? 'checked' : ''}></label>
   <label class="set"><div><b>Sekin ovoz</b><span>Barcha so‘zlar sekinroq aytiladi</span></div><input type="checkbox" class="sw" data-set="slow" ${S.slow ? 'checked' : ''}></label>
   <p class="mute small">${SYNC === 'cloud' ? 'Natijalaringiz Claude hisobingizda saqlanadi — boshqa qurilmada ham davom ettirishingiz mumkin.' : 'Natijalaringiz shu qurilmada saqlanadi.'}</p>
   <div class="row2"><button class="btn ghost" data-act="backup">Zaxira nusxa</button><button class="btn ghost" data-act="restore">Tiklash</button></div>

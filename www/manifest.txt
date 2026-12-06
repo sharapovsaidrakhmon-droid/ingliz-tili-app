@@ -1,4 +1,4 @@
-version 1
+version 2
 apk 1 https://github.com/sharapovsaidrakhmon-droid/ingliz-tili-app/raw/nemis/apk/Nemis-tili-noldan.apk
 f 5bb34d36a1f683d901f221f0e07406daf193eb4402f670177d93dd0bf0b60c01 693782 audio/abc.js
 f 20a8d7fbaa13fe99c8199c0883874132aec7b5b04c5c3b9727ed4a0f51d163d7 212196 audio/l1.js
@@ -52,4 +52,4 @@ f 1d4ac43a47c5ffccc0a5ce20c27a0779d6f0fb4fb877c59603c235d7d60b5b91 327981 audio/
 f 8301e6f319d87957c3b7b6a4e0a572135d3b5c8079fdcd5088bacd93e8f66817 321931 audio/p9.js
 f 891951df5e8b5b0f0bc760d31375405e795c666b5add70437de12d4a6482b33f 74932 fonts/caveat.woff2
 f 51ca196f49a33e79e7870ff88ebd2829a3f627a51e7d690986618f0e7ad2b52d 35820 fonts/noto-latin.woff2
-f eacdadd069ad1e3c96e141854f1c7a930bd6023d02cabaf073d47ad173ad0a9b 240801 index.html
+f 33fca0b1e2c92d144673e67ed35398a94045aed0e0a630bbdca89d77daaaba7f 240804 index.html
