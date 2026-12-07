@@ -205,7 +205,7 @@ try:
     i = len(CALLS); upd(msg(820, 'AB12-CD99'))
     p = sent_to(since(i), 820)
     kb = p[0]['reply_markup']['inline_keyboard'] if p else []
-    check('a typed ID offers to switch the app', p and 'Ingliz tili — noldan' in p[0]['text'] and kb[-1][0]['callback_data'] == 'prod:ru', p)
+    check('a typed ID offers to switch to each other app', p and 'Ingliz tili — noldan' in p[0]['text'] and [r[0]['callback_data'] for r in kb[-2:]] == ['prod:ru', 'prod:de'], p)
     i = len(CALLS); upd(cb(820, 'prod:ru'))
     p = sent_to(since(i), 820)
     check('switched to the Russian app', p and 'Rus tili — noldan' in p[0]['text'] and all(b['callback_data'].startswith('plan:') for r in p[0]['reply_markup']['inline_keyboard'] for b in r), p)
@@ -214,6 +214,39 @@ try:
     i = len(CALLS); upd(msg(100, '/kod ru ZZZZ-9999 7kun'))
     m = re.search(r'RU1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 100)))
     check('/kod ru makes a Russian gift code', m and decode(m.group(0), pub, RU) == {'exp': TODAY + 7, 'plan': 100, 'did': 'ZZZZ-9999'})
+
+    # ---- the German app: its own deep link, product name and signing context ----
+    DE = b'NEMIS-OBUNA-1'
+    i = len(CALLS); upd(msg(830, '/start de_DE12AB34_m'))
+    p = sent_to(since(i), 830)
+    check('de link: order for «Nemis tili — noldan»', len(p) == 1 and 'Nemis tili — noldan' in p[0]['text'] and '25 000 so‘m' in p[0]['text'] and 'DE12-AB34' in p[0]['text'], p)
+    oid = d1("SELECT id, product FROM orders WHERE uid = 830 AND status = 'new'")
+    check('de order stored with product de', oid and oid[0]['product'] == 'de', oid)
+    i = len(CALLS); upd(msg(830, photo=[{'file_id': 'de1'}]))
+    ph = sent_to(since(i), 100, 'sendPhoto')
+    check('seller sees the receipt is for the German app', ph and 'Nemis tili — noldan' in ph[0]['caption'], ph)
+    i = len(CALLS); upd(cb(100, f"ok:{oid[0]['id']}", {'message_id': 92, 'chat': {'id': 100}, 'photo': [{'file_id': 'de1'}], 'caption': ph[0]['caption']}))
+    t = ''.join(x['text'] for x in sent_to(since(i), 830))
+    m = re.search(r'DE1\.[A-Za-z0-9_-]{98}', t)
+    code_de = m.group(0) if m else ''
+    check('✅ sends a DE1 code signed for the German app', m and 'IT1.' not in t and 'RU1.' not in t and decode(m.group(0), pub, DE) == {'exp': TODAY + 30, 'plan': 1, 'did': 'DE12-AB34'} and 'Nemis tili — noldan' in t, t[:300])
+    cross = []
+    for ctx in (b'INGLIZ-OBUNA-1', RU):
+        try: decode(m.group(0), pub, ctx); cross.append(ctx)
+        except Exception: pass
+    check('a DE1 code opens neither the English nor the Russian app', m and not cross, cross)
+    i = len(CALLS); upd(msg(840, 'DE77-QQ11'))
+    i = len(CALLS); upd(cb(840, 'prod:de'))
+    p = sent_to(since(i), 840)
+    check('a typed ID can be switched to the German app', p and 'Nemis tili — noldan' in p[0]['text'] and all(b['callback_data'].startswith('plan:') for r in p[0]['reply_markup']['inline_keyboard'] for b in r), p)
+    i = len(CALLS); upd(cb(840, 'plan:y'))
+    check('and the order is for the German app', any('Nemis tili — noldan' in x['text'] and '200 000 so‘m' in x['text'] for x in sent_to(since(i), 840)))
+    i = len(CALLS); upd(msg(100, '/kod de ZZZZ-8888 7kun'))
+    m = re.search(r'DE1\.[A-Za-z0-9_-]{98}', ''.join(x['text'] for x in sent_to(since(i), 100)))
+    check('/kod de makes a German gift code', m and decode(m.group(0), pub, DE) == {'exp': TODAY + 7, 'plan': 100, 'did': 'ZZZZ-8888'})
+    i = len(CALLS); upd(msg(100, '/stat'))
+    t = ''.join(x['text'] for x in sent_to(since(i), 100))
+    check('/stat shows the German sales on their own line (the gift code counts, at 0 so‘m)', '«Nemis tili»: 25 000 so‘m (2 ta)' in t, t)
 
     fwd = lambda uid, ch_id, title: msg(uid, 'Kanal posti', forward_origin={'type': 'channel', 'chat': {'id': ch_id, 'title': title, 'type': 'channel'}, 'message_id': 5, 'date': 1})
     chan = lambda: {r['k']: r['v'] for r in d1("SELECT k, v FROM cfg WHERE k IN ('channel_id', 'channel_title', 'channel_ok')")}
@@ -233,7 +266,7 @@ try:
     stop_dev(dev)
     now_ms = int(time.time() * 1000)
     d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src) VALUES({now_ms}, 500, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot'), ({now_ms}, 100, 'WWWW-3333', 'admin', 0, {TODAY + 3}, 'x', 'admin')")
-    d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src, product) VALUES({now_ms}, 501, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot', 'ru')")
+    d1(f"INSERT INTO sales(at, uid, did, plan, amount, exp, code, src, product) VALUES({now_ms}, 501, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot', 'ru'), ({now_ms}, 502, 'QQQQ-2222', 'm', 25000, {TODAY + 3}, 'x', 'bot', 'de')")
     dev = start_dev('/tmp/wrangler2.log')
     i = len(CALLS); print('scheduled:', req('/__scheduled')); time.sleep(2)
     print('calls after cron:', [(c['method'], json.dumps(c['p'], ensure_ascii=False)[:160]) for c in since(i)])
@@ -245,8 +278,10 @@ try:
     check('no reminder for gift codes', not gift)
     r2 = [x for x in sent_to(CALLS, 501) if '3 kun qoldi' in x['text']]
     check('the Russian subscription gets its own reminder', len(r2) == 1 and 'Rus tili — noldan' in r2[0]['text'] and len(r1) == 1 and 'Ingliz tili — noldan' in r1[0]['text'], (r1, r2))
+    r3 = [x for x in sent_to(CALLS, 502) if '3 kun qoldi' in x['text']]
+    check('the German subscription gets its own reminder', len(r3) == 1 and 'Nemis tili — noldan' in r3[0]['text'], r3)
     check('the bot never echoes the token in messages', not any('123456:ABC' in json.dumps(c['p']) for c in CALLS))
-    json.dump({'pub': pub, 'code': code, 'code_ru': code_ru, 'did_ru': 'RQ12-AB34'}, open('/tmp/bot_test_out.json', 'w'))
+    json.dump({'pub': pub, 'code': code, 'code_ru': code_ru, 'did_ru': 'RQ12-AB34', 'code_de': code_de, 'did_de': 'DE12-AB34'}, open('/tmp/bot_test_out.json', 'w'))
 finally:
     stop_dev(dev); srv.shutdown()
 print('ALL PASS' if not FAILS else f'{len(FAILS)} FAILED: {FAILS}')

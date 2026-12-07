@@ -1,5 +1,5 @@
-/* Obuna boti for the seller's apps «Ingliz tili — noldan» and «Rus tili — noldan» — Cloudflare Worker.
-   The customer opens the bot from the app (t.me/<bot>?start=<ID>_<plan>, the Russian app: ?start=ru_<ID>_<plan>),
+/* Obuna boti for the seller's apps «Ingliz tili — noldan», «Rus tili — noldan» and «Nemis tili — noldan» — Cloudflare Worker.
+   The customer opens the bot from the app (t.me/<bot>?start=<ID>_<plan>, the Russian app: ?start=ru_<ID>_<plan>, the German app: ?start=de_<ID>_<plan>),
    picks a tariff, pays to the seller's card and sends the
    receipt photo. The seller gets the receipt with ✅/❌ buttons; ✅ signs a subscription code with the bot's own Ed25519 key
    and sends it to the customer. A daily cron reminds customers 3 days before their subscription ends.
@@ -7,7 +7,8 @@
    Signing uses the runtime's own WebCrypto Ed25519 (fast enough for the free plan's 10 ms CPU limit). */
 const ED = {name: 'Ed25519'};
 /* each app checks codes signed for its own context, so a code bought for one app never opens the other */
-const PRODUCTS = {en: {ctx: 'INGLIZ-OBUNA-1', pre: 'IT1.', name: 'Ingliz tili — noldan'}, ru: {ctx: 'RUS-OBUNA-1', pre: 'RU1.', name: 'Rus tili — noldan'}};
+const PRODUCTS = {en: {ctx: 'INGLIZ-OBUNA-1', pre: 'IT1.', name: 'Ingliz tili — noldan'}, ru: {ctx: 'RUS-OBUNA-1', pre: 'RU1.', name: 'Rus tili — noldan'},
+  de: {ctx: 'NEMIS-OBUNA-1', pre: 'DE1.', name: 'Nemis tili — noldan'}};
 const prod = k => PRODUCTS[k] || PRODUCTS.en, pkey = k => PRODUCTS[k] ? k : 'en';
 const NEVER = 0xFFFF, B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ', DAY = 864e5, EPOCH = Date.UTC(2026, 0, 1);
 const CHANNEL = 'https://t.me/+14xYpjFw0Hs3NDUy';
@@ -23,7 +24,7 @@ const worker = {
       if (url.pathname === '/init') return await init(env, url);
       /* the app asks this for the bot's username, so its buy button can open the bot directly */
       if (url.pathname === '/info') { const c = await cfg(env); return new Response(JSON.stringify({bot: c.bot || null, pub: c.pk || null, ready: !!(c.token && c.bot)}), {headers: {'content-type': 'application/json', 'access-control-allow-origin': '*', 'cache-control': 'max-age=300'}}); }
-      return new Response('Ingliz tili va Rus tili — obuna boti', {headers: {'content-type': 'text/plain; charset=utf-8'}});
+      return new Response('Ingliz, rus va nemis tili — obuna boti', {headers: {'content-type': 'text/plain; charset=utf-8'}});
     } catch (e) {
       console.log('error', e && e.stack || e);
       return new Response('error', {status: 500});
@@ -110,7 +111,7 @@ async function lastExp(env, did, product) {
   return r && r.e != null ? r.e : null;
 }
 const codeMsg = (code, exp, name, product) => `✅ To‘lov tasdiqlandi!\n«${prod(product).name}» obunasi: ${esc(name)}, <b>${fmtDay(exp)}${exp === NEVER ? '' : ' gacha'}</b>.\n\nKodingiz (bosing — nusxalanadi):\n<code>${code}</code>\n\nIlovada «Obuna» bo‘limini oching, kodni joylab «Faollashtirish»ni bosing.`;
-const HELP = 'Buyruqlar:\n/stat — sotuvlar\n/kod ID muddat — qo‘lda kod (masalan: /kod K7Q2-M9XD 7kun, 1oy, 1yil yoki cheksiz; Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy)\n/karta matn — to‘lov kartasini o‘zgartirish\n/yordam — shu ro‘yxat\n📢 Kanalingizdan istalgan postni shu yerga uzating (forward) — bot kanalni eslab qoladi.';
+const HELP = 'Buyruqlar:\n/stat — sotuvlar\n/kod ID muddat — qo‘lda kod (masalan: /kod K7Q2-M9XD 7kun, 1oy, 1yil yoki cheksiz; Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy, Nemis tili ilovasi uchun: /kod de K7Q2-M9XD 1oy)\n/karta matn — to‘lov kartasini o‘zgartirish\n/yordam — shu ro‘yxat\n📢 Kanalingizdan istalgan postni shu yerga uzating (forward) — bot kanalni eslab qoladi.';
 
 /* ---------- Telegram updates ---------- */
 async function webhook(req, env) {
@@ -134,8 +135,8 @@ async function handle(env, c, u) {
   if (am) return makeAdmin(env, c, uid, am[1]);
   if (admin && /^\/(stat|kod|karta|yordam|help)(\s|$)/.test(text)) return adminCmd(env, c, uid, text);
   if (m.photo || (m.document && /^(image\/|application\/pdf)/.test(m.document.mime_type || ''))) return onReceipt(env, c, m, uid);
-  /* from the app: /start <ID>_<plan> (English app) or /start ru_<ID>_<plan> (Russian app); the plan may be missing */
-  const sp = text.match(/^\/start\s+(?:(ru|en)_)?([0-9A-Za-z]{8})(?:_([0-9A-Za-z]{1,8}))?\s*$/), spId = sp && findId(sp[2]);
+  /* from the app: /start <ID>_<plan> (English app), /start ru_<ID>_<plan> (Russian app) or /start de_<ID>_<plan> (German app); the plan may be missing */
+  const sp = text.match(/^\/start\s+(?:(ru|en|de)_)?([0-9A-Za-z]{8})(?:_([0-9A-Za-z]{1,8}))?\s*$/), spId = sp && findId(sp[2]);
   if (spId) {
     const product = pkey(sp[1]);
     if (!sp[3] || !plans(c)[sp[3]]) return askPlan(env, c, uid, uname, spId, product);   /* no tariff or one this bot does not know: let the customer pick */
@@ -146,7 +147,7 @@ async function handle(env, c, u) {
   const id = findId(text);
   if (id) return askPlan(env, c, uid, uname, id, user && user.did === id ? user.product : null);   /* a typed ID: the app is not known for sure */
   if (user && user.did) return send(env, c, uid, `«${prod(user.product).name}»\nID: <code>${esc(user.did)}</code>\nObuna uchun tarifni tanlang. Savolingiz bo‘lsa, kanalimizga yozing: ${CHANNEL}`, planKb(c));
-  return send(env, c, uid, 'Assalomu alaykum! Bu — «Ingliz tili — noldan» va «Rus tili — noldan» ilovalarining obuna boti.\n\nIlovadagi «Obuna» bo‘limidan <b>ID raqamingizni</b> nusxalab, shu yerga yuboring (masalan: <code>K7Q2-M9XD</code>).' + (admin ? '\n\n' + HELP : ''));
+  return send(env, c, uid, 'Assalomu alaykum! Bu — «Ingliz tili — noldan», «Rus tili — noldan» va «Nemis tili — noldan» ilovalarining obuna boti.\n\nIlovadagi «Obuna» bo‘limidan <b>ID raqamingizni</b> nusxalab, shu yerga yuboring (masalan: <code>K7Q2-M9XD</code>).' + (admin ? '\n\n' + HELP : ''));
 }
 
 const saveUser = (env, uid, did, uname, product) => env.DB.prepare('INSERT INTO users(uid, did, uname, updated, product) VALUES(?1, ?2, ?3, ?4, ?5) ON CONFLICT(uid) DO UPDATE SET did = excluded.did, uname = excluded.uname, updated = excluded.updated, product = excluded.product').bind(uid, did, uname || '', Date.now(), pkey(product)).run();
@@ -155,12 +156,12 @@ async function renewNote(env, did, product) {
   return last === NEVER ? '\nBu ID’da muddatsiz obuna bor.' : last !== null && last >= today() ? `\nHozirgi obunangiz ${fmtDay(last)} gacha — yangi muddat shundan keyin qo‘shiladi.` : '';
 }
 
-/* product null = the customer typed the ID, so the app is a guess: show a button to switch to the other app */
+/* product null = the customer typed the ID, so the app is a guess: show a button for each of the other apps */
 async function askPlan(env, c, uid, uname, did, product) {
   const known = !!PRODUCTS[product], k = pkey(product);
   await saveUser(env, uid, did, uname, k);
-  const note = await renewNote(env, did, k), other = k === 'ru' ? 'en' : 'ru', kb = planKb(c);
-  if (!known) kb.inline_keyboard.push([{text: `🔄 Bu ID «${prod(other).name}» ilovasidan`, callback_data: 'prod:' + other}]);
+  const note = await renewNote(env, did, k), kb = planKb(c);
+  if (!known) Object.keys(PRODUCTS).filter(o => o !== k).forEach(o => kb.inline_keyboard.push([{text: `🔄 Bu ID «${prod(o).name}» ilovasidan`, callback_data: 'prod:' + o}]));
   return send(env, c, uid, `«${prod(k).name}» obunasi\nID: <code>${esc(did)}</code>${note}\n\nObuna bilan 38 ta dars, barcha so‘z to‘plamlari va har hafta yangi so‘zlar ochiladi.\nTarifni tanlang:`, kb);
 }
 
@@ -272,8 +273,8 @@ async function adminCmd(env, c, uid, text) {
     const mon = await q('WHERE at >= ?1', monthStart), all = await q('WHERE 1 = 1');
     const wait = await env.DB.prepare("SELECT COUNT(*) AS n FROM orders WHERE status = 'check'").first();
     const active = await env.DB.prepare("SELECT COUNT(*) AS n FROM (SELECT did, MAX(exp) AS e FROM sales GROUP BY did, COALESCE(product, 'en')) WHERE e >= ?1").bind(today()).first();
-    const ru = await q("WHERE at >= ?1 AND product = 'ru'", monthStart);
-    return send(env, c, uid, `📊 Shu oy: <b>${som(mon.s)}</b> (${mon.n} ta)\n  shundan «Rus tili»: ${som(ru.s)} (${ru.n} ta)\nJami: <b>${som(all.s)}</b> (${all.n} ta)\nFaol obunalar: ${active.n}\nTekshiruv kutayotgan cheklar: ${wait.n}`);
+    const ru = await q("WHERE at >= ?1 AND product = 'ru'", monthStart), de = await q("WHERE at >= ?1 AND product = 'de'", monthStart);
+    return send(env, c, uid, `📊 Shu oy: <b>${som(mon.s)}</b> (${mon.n} ta)\n  shundan «Rus tili»: ${som(ru.s)} (${ru.n} ta)\n  shundan «Nemis tili»: ${som(de.s)} (${de.n} ta)\nJami: <b>${som(all.s)}</b> (${all.n} ta)\nFaol obunalar: ${active.n}\nTekshiruv kutayotgan cheklar: ${wait.n}`);
   }
   if (cmd === '/karta') {
     if (!arg) return send(env, c, uid, `Hozirgi karta matni:\n<code>${esc(c.card || '—')}</code>\nO‘zgartirish: /karta 8600 0000 0000 0000 — Ism F.`);
@@ -283,7 +284,7 @@ async function adminCmd(env, c, uid, text) {
   if (cmd === '/kod') {
     const k = PRODUCTS[(rest[0] || '').toLowerCase()] ? rest.shift().toLowerCase() : 'en';
     const did = findId(rest[0] || ''), w = (rest[1] || '').toLowerCase();
-    if (!did || !w) return send(env, c, uid, 'Namuna: /kod K7Q2-M9XD 7kun (yoki 1oy, 1yil, cheksiz). Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy');
+    if (!did || !w) return send(env, c, uid, 'Namuna: /kod K7Q2-M9XD 7kun (yoki 1oy, 1yil, cheksiz). Rus tili ilovasi uchun: /kod ru K7Q2-M9XD 1oy, Nemis tili uchun: /kod de K7Q2-M9XD 1oy');
     let days = 0, plan = 100, name = '';
     if (w === 'cheksiz') { name = 'muddatsiz'; }
     else if (/^\d+kun$/.test(w)) { days = Math.min(3650, +w.replace('kun', '')); name = days + ' kun'; }
